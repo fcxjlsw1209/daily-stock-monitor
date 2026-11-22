@@ -1,0 +1,85 @@
+{
+  "execution_version": "causal_replay_v3",
+  "through_session": "2026-11-20",
+  "captured_at_utc": "2026-11-22T06:46:36.492033+00:00",
+  "accounts": {
+    "daily_stock_monitor": {
+      "file": "daily_stock_monitor.json",
+      "sha256": "693f495ef7dd7a80ee99e00932c92bbe2dcf7046fa9febf1575fb95756fe98ed",
+      "source_ledger_sha256": "e076a572167ec7801f09a2c76f03c4972b0178a6880812659baded11d9104b81",
+      "first_session": "2026-09-22",
+      "sessions": 44,
+      "fills": 132,
+      "closed_trades": 65,
+      "open_positions": 2,
+      "frozen_plans": 45,
+      "latest_plan_session": "2026-11-23",
+      "corporate_actions": 1
+    },
+    "pressure_shadow_monitor": {
+      "file": "pressure_shadow_monitor.json",
+      "sha256": "47ef23a662a63caaf32eee449bb1692f5a5dc76bd22b01f9c926e962fd935733",
+      "source_ledger_sha256": "d8f2c0355a7415ecfcc63ab5188ddf6aafa3d94914edfaee38b3aa9031dd3351",
+      "first_session": "2026-09-22",
+      "sessions": 44,
+      "fills": 136,
+      "closed_trades": 67,
+      "open_positions": 2,
+      "frozen_plans": 45,
+      "latest_plan_session": "2026-11-23",
+      "corporate_actions": 1
+    },
+    "resilience_shadow_monitor": {
+      "file": "resilience_shadow_monitor.json",
+      "sha256": "c18388130123f391d2876af15271f69f1f56f2e4de64d33fcc3c3cab097b1daa",
+      "source_ledger_sha256": "0cc55e2042a23bf9b4e6999594fd6158cc74254b903ae2255b4c92af1aba3f7b",
+      "first_session": "2026-09-28",
+      "sessions": 40,
+      "fills": 125,
+      "closed_trades": 62,
+      "open_positions": 1,
+      "frozen_plans": 41,
+      "latest_plan_session": "2026-11-23",
+      "corporate_actions": 0
+    },
+    "accel_shadow_monitor": {
+      "file": "accel_shadow_monitor.json",
+      "sha256": "64034d1910375de4fd45656198789a6d86ac86779a3bee63604cf971a380aaac",
+      "source_ledger_sha256": "ea83d9868102a8fe14f309b4ccffc9c1e18e148bbc8361ed40c18b89a3adc11f",
+      "first_session": "2026-10-05",
+      "sessions": 35,
+      "fills": 15,
+      "closed_trades": 5,
+      "open_positions": 5,
+      "frozen_plans": 36,
+      "latest_plan_session": "2026-11-23",
+      "corporate_actions": 1
+    },
+    "high52_shadow_monitor": {
+      "file": "high52_shadow_monitor.json",
+      "sha256": "2fe309f0c322fdc8b35b4e7bc8a52a40a6415f7b3342ae970a078c07c2eca2ea",
+      "source_ledger_sha256": "d24507efe7d8c53e29eed1808d6110857dd982552bcfe175dc657f1bbd00c36a",
+      "first_session": "2026-10-05",
+      "sessions": 35,
+      "fills": 15,
+      "closed_trades": 5,
+      "open_positions": 5,
+      "frozen_plans": 36,
+      "latest_plan_session": "2026-11-23",
+      "corporate_actions": 0
+    },
+    "accel40_shadow_monitor": {
+      "file": "accel40_shadow_monitor.json",
+      "sha256": "b75cae4ebbd9c87c3ed0f243a95672e72bb6f4abed02e1e17e7c95d7ca116819",
+      "source_ledger_sha256": "9a299afacdd18b695f565d0a8a77103feef471fc59952655eeec18aec70112e2",
+      "first_session": "2026-10-05",
+      "sessions": 35,
+      "fills": 15,
+      "closed_trades": 5,
+      "open_positions": 5,
+      "frozen_plans": 36,
+      "latest_plan_session": "2026-11-23",
+      "corporate_actions": 0
+    }
+  }
+}

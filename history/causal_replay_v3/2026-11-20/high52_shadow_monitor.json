@@ -1,0 +1,3941 @@
+{
+  "account": "high52_shadow_monitor",
+  "sessions": [
+    {
+      "date": "2026-10-05",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261005T202146792699Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-05",
+        "dividends_cumulative": 0.0,
+        "equity": 100363.08475531783,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 100363.08475531783,
+        "positions": 5,
+        "return": 0.003630847553178329
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 100363.08475531783,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-05",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "077119d49b4f7e4fc82048081d1e60d77132fe46a32e2d87d5e84de7da5b20fc"
+    },
+    {
+      "date": "2026-10-06",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261006T202229704554Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-06",
+        "dividends_cumulative": 0.0,
+        "equity": 101224.18176675793,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101224.18176675793,
+        "positions": 5,
+        "return": 0.00857981810283559
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101224.18176675793,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-06",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "15473611025cbcf154815adcda74f7259339387da20cb02fd524928db9ab1106"
+    },
+    {
+      "date": "2026-10-07",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261007T222631630869Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-07",
+        "dividends_cumulative": 0.0,
+        "equity": 100763.48329300873,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 100763.48329300873,
+        "positions": 5,
+        "return": -0.004551268933057462
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 100763.48329300873,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-07",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "678f8e83c3ba10b4178bd61b7a488ef54a4b5789c91524187ce77e94a2fef874"
+    },
+    {
+      "date": "2026-10-08",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261008T202401129348Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-08",
+        "dividends_cumulative": 0.0,
+        "equity": 101041.76496841224,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101041.76496841224,
+        "positions": 5,
+        "return": 0.0027617313962271517
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101041.76496841224,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-08",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "1b27b5f4e3e460b2fba7aca69e1eab3a44e9026ab7328972f214a95d4226fcba"
+    },
+    {
+      "date": "2026-10-09",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261009T204613916359Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-09",
+        "dividends_cumulative": 0.0,
+        "equity": 101273.08228752097,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101273.08228752097,
+        "positions": 5,
+        "return": 0.0022893238175425434
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101273.08228752097,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-09",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "9259a92f95deaa5e21efc92cc4e10b5aaddd1107a244bde88a22f89fcdb45569"
+    },
+    {
+      "date": "2026-10-12",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261012T203704070056Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-12",
+        "dividends_cumulative": 0.0,
+        "equity": 101418.22912141724,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101418.22912141724,
+        "positions": 5,
+        "return": 0.0014332222404784822
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101418.22912141724,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-12",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "15fd5ac76b5fb06dfd5ae9ccf1e38158c6aa3c06ec45ba9296a3e39017fede35"
+    },
+    {
+      "date": "2026-10-13",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261014T174300283903Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-13",
+        "dividends_cumulative": 0.0,
+        "equity": 102357.09345865816,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 102357.09345865816,
+        "positions": 5,
+        "return": 0.0092573528977411
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 102357.09345865816,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-13",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "063ec363b47514879e9bcd59b4513a15df29592c789491d8813172a2ec451a06"
+    },
+    {
+      "date": "2026-10-14",
+      "status": "user_authorized_retrospective_executed",
+      "snapshot_id": "20261014T201536454336Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-14",
+        "dividends_cumulative": 0.0,
+        "equity": 101995.30851490989,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101995.30851490989,
+        "positions": 5,
+        "return": -0.003534537094826651
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101995.30851490989,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-14",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "1621744163c57835db419beb7388ba9a6f2834fd3233b0c80507e92276cb0c41"
+    },
+    {
+      "date": "2026-10-15",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261015T211307822044Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-15",
+        "dividends_cumulative": 0.0,
+        "equity": 101979.03289360947,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101979.03289360947,
+        "positions": 5,
+        "return": -0.00015957225422813526
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101979.03289360947,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-15",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "10719482d5752ad1ff9475457dcf8cba0efb8fc47c5b40295cd4db1ca71fbba1"
+    },
+    {
+      "date": "2026-10-16",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261019T202830213985Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-16",
+        "dividends_cumulative": 0.0,
+        "equity": 101517.78019500071,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101517.78019500071,
+        "positions": 5,
+        "return": -0.004523015030844291
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101517.78019500071,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-16",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "fb9ba2da832244849f0207f349501bca70b69513f4824e3bcb79eaa961b1cc19"
+    },
+    {
+      "date": "2026-10-19",
+      "status": "authorized_causal_replay_executed",
+      "snapshot_id": "20261019T202830213985Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-19",
+        "dividends_cumulative": 0.0,
+        "equity": 100856.70475591935,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 100856.70475591935,
+        "positions": 5,
+        "return": -0.006511917792248245
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 100856.70475591935,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-19",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "62738ab8c3c1b4416e678bcbcdf8066feaf89968a9eea01e7fd5f3c614280fcc"
+    },
+    {
+      "date": "2026-10-20",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261020T205045744184Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-20",
+        "dividends_cumulative": 0.0,
+        "equity": 101459.63389061895,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101459.63389061895,
+        "positions": 5,
+        "return": 0.005978076878069061
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101459.63389061895,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-20",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "c7135b89125934db054036bd9dc6c2da520981a61fc30e808a2bda7cc9fa3f6b"
+    },
+    {
+      "date": "2026-10-21",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261021T202159852889Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-21",
+        "dividends_cumulative": 0.0,
+        "equity": 102036.10046817939,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 102036.10046817939,
+        "positions": 5,
+        "return": 0.00568173327120336
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 102036.10046817939,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-21",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "16e2c11ff538ca7d5207a67d927da52fe7cbbb7b83f1ae4db41e17a5affe4e57"
+    },
+    {
+      "date": "2026-10-22",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261022T203127559135Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-22",
+        "dividends_cumulative": 0.0,
+        "equity": 100263.823446392,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 100263.823446392,
+        "positions": 5,
+        "return": -0.017369117534436596
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 100263.823446392,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-22",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "b566a311f2e6d227c6a5165b975bb217a5bf813146dde8aad4d6b8a565358c48"
+    },
+    {
+      "date": "2026-10-23",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261023T210639629560Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-23",
+        "dividends_cumulative": 0.0,
+        "equity": 101741.21464300588,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 101741.21464300588,
+        "positions": 5,
+        "return": 0.01473503748242555
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101741.21464300588,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-23",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "bed1a8fb28aa4459c92af8cde5dee4fc63506fd2e567ecba19e854118225031e"
+    },
+    {
+      "date": "2026-10-26",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261028T044238342626Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-26",
+        "dividends_cumulative": 0.0,
+        "equity": 103275.1789326215,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 103275.1789326215,
+        "positions": 5,
+        "return": 0.015077117911340698
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 103275.1789326215,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-26",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "3036ddd9a5b049416d2fcffa7f2f6759e1b16a690d0069af43a9676432ed4ec0"
+    },
+    {
+      "date": "2026-10-27",
+      "status": "authorized_causal_replay_executed",
+      "snapshot_id": "20261028T044238342626Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-27",
+        "dividends_cumulative": 0.0,
+        "equity": 104073.35884073375,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 104073.35884073375,
+        "positions": 5,
+        "return": 0.007728671267982046
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 104073.35884073375,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-27",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "1ca91a91a14c03fe58176b413b599618a69903caf2f8f9224b54e778be152af9"
+    },
+    {
+      "date": "2026-10-28",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261102T184853731166Z_verified_scco_secondary",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-28",
+        "dividends_cumulative": 0.0,
+        "equity": 105148.96184852468,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 105148.96184852468,
+        "positions": 5,
+        "return": 0.010335046545744131
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 105148.96184852468,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-28",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "4c4915a6e182731cb443161f6170662c4f12b0a691456fd065c5e9a60236c907"
+    },
+    {
+      "date": "2026-10-29",
+      "status": "authorized_causal_replay_executed",
+      "snapshot_id": "20261102T184853731166Z_verified_scco_secondary",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-29",
+        "dividends_cumulative": 0.0,
+        "equity": 106573.3021976077,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 106573.3021976077,
+        "positions": 5,
+        "return": 0.01354592878562988
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 106573.3021976077,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-29",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "8bf62616eda218367a39b496692550f80dc58f3d215d4105f9a7a29944c64ac2"
+    },
+    {
+      "date": "2026-10-30",
+      "status": "authorized_causal_replay_executed",
+      "snapshot_id": "20261102T184853731166Z_verified_scco_secondary",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-10-30",
+        "dividends_cumulative": 0.0,
+        "equity": 105249.67507246247,
+        "exposure": 1.0,
+        "fees_cumulative": 49.97501249375313,
+        "invested": 105249.67507246247,
+        "positions": 5,
+        "return": -0.012419875314466311
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 105249.67507246247,
+        "fees": 49.97501249375313,
+        "initial": 100000.0,
+        "last_date": "2026-10-30",
+        "positions": {
+          "ADI": {
+            "atr": 10.835002354213161,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 417.8500061035156,
+            "qty": 47.84014528062266
+          },
+          "AMD": {
+            "atr": 25.24142238071986,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 630.60498046875,
+            "qty": 31.699725845238337
+          },
+          "GILD": {
+            "atr": 3.514286586216518,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 143.2100067138672,
+            "qty": 139.58525284787657
+          },
+          "SHEL": {
+            "atr": 1.6682139805385034,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 96.08999633789062,
+            "qty": 208.03419460240636
+          },
+          "XOM": {
+            "atr": 3.5885696411132812,
+            "cost": 20000.0,
+            "dividends": 0.0,
+            "entry_date": "2026-10-05",
+            "entry_fee": 9.995002498750626,
+            "entry_price": 163.75999450683594,
+            "qty": 122.06891590159888
+          }
+        }
+      },
+      "state_sha256": "795873bdc93e8239b673fb509c78f7839009658d85482b6e8bda7f04a719748e"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "authorized_causal_replay_executed",
+      "snapshot_id": "20261103T211809105213Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-02",
+        "dividends_cumulative": 0.0,
+        "equity": 104918.45323552986,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 104918.45323552986,
+        "positions": 5,
+        "return": -0.0031470105414062033
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 104918.45323552986,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-02",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "d0e9c33b9ca0506fe65d9f0c0edfdbf84334f9182418d84549f16db8b1a20e58"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "authorized_causal_replay_executed",
+      "snapshot_id": "20261103T211809105213Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-03",
+        "dividends_cumulative": 0.0,
+        "equity": 105103.66404127682,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 105103.66404127682,
+        "positions": 5,
+        "return": 0.0017652834180770238
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 105103.66404127682,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-03",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "d1190ce57a36ca0354755d3d1518998732b3817b15917caa2b92687c13bb9159"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261104T212813965411Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-04",
+        "dividends_cumulative": 0.0,
+        "equity": 107389.82207976475,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 107389.82207976475,
+        "positions": 5,
+        "return": 0.02175145899376174
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 107389.82207976475,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-04",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "891805a8bf2c97b5a57bfa1bde0169f4953d5594ef1a818128ffbad8ef646dbd"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261105T221004054953Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-05",
+        "dividends_cumulative": 0.0,
+        "equity": 102072.75863302348,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 102072.75863302348,
+        "positions": 5,
+        "return": -0.04951180050183879
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 102072.75863302348,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-05",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "1189517d2b57606a948d3278f35c2f53841c7bf1e900a3bd2afe885bd8f5d0cc"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261106T223002912683Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-06",
+        "dividends_cumulative": 0.0,
+        "equity": 101766.70305419067,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 101766.70305419067,
+        "positions": 5,
+        "return": -0.002998406067706516
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 101766.70305419067,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-06",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "42a5a14645a740b134eed1eaf3ba910d81dbb367f127a22d0f757b30c3ef1b63"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261110T062655331004Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-09",
+        "dividends_cumulative": 0.0,
+        "equity": 102984.23388659325,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 102984.23388659325,
+        "positions": 5,
+        "return": 0.011963941012751889
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 102984.23388659325,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-09",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "99e40511ce418a4246b6ee1a49a7cab95f91df9c0681891ab8a762f9ad3b4762"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261110T213406804077Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-10",
+        "dividends_cumulative": 0.0,
+        "equity": 103452.98263170841,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 103452.98263170841,
+        "positions": 5,
+        "return": 0.004551655408063127
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 103452.98263170841,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-10",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "f0bc298358e612084eadad2a501f2fe2c73642914e103ceac3bbd52b4b5668b1"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261111T215553666263Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-11",
+        "dividends_cumulative": 0.0,
+        "equity": 104582.06165456588,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 104582.06165456588,
+        "positions": 5,
+        "return": 0.010913933983682123
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 104582.06165456588,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-11",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "a81b9b659b6013a2cbffa5034d4712b72126a4b07e55e7647d7e8e2e0ce861ff"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261113T213833336039Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-12",
+        "dividends_cumulative": 0.0,
+        "equity": 104414.7599282409,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 104414.7599282409,
+        "positions": 5,
+        "return": -0.001599717233320308
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 104414.7599282409,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-12",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "0f502a23124d6179deacefb89eb3088fe4ca1137251c267f02e6f65f249202fe"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "authorized_causal_replay_executed",
+      "snapshot_id": "20261113T213833336039Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-13",
+        "dividends_cumulative": 0.0,
+        "equity": 104342.2580527917,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 104342.2580527917,
+        "positions": 5,
+        "return": -0.0006943642402571504
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 104342.2580527917,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-13",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "81bab7ac9369663e316c2fa337ed82c741d0c394fd0a94d425afd6636b191950"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261117T052732116268Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-16",
+        "dividends_cumulative": 0.0,
+        "equity": 103069.93479572257,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 103069.93479572257,
+        "positions": 5,
+        "return": -0.012193748542660532
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 103069.93479572257,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-16",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "2ef6a51551717074ff180d5606ef2e00abe9f9156fb780a8be841a60572782d2"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261117T214230500213Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-17",
+        "dividends_cumulative": 0.0,
+        "equity": 102057.80591806548,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 102057.80591806548,
+        "positions": 5,
+        "return": -0.009819826505790052
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 102057.80591806548,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-17",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "b5016abe819ada09081bd0cf01d63f6c56e557a632e05a2e98c20ed92ce704d1"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261119T053233458166Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-18",
+        "dividends_cumulative": 0.0,
+        "equity": 100418.53650979979,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 100418.53650979979,
+        "positions": 5,
+        "return": -0.016062165882556267
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 100418.53650979979,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-18",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "28ddccb5e44cde2928f47da72a1a00e3a8f9042e8af46d2463e24348c6ffdc7c"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261119T224644235025Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-19",
+        "dividends_cumulative": 0.0,
+        "equity": 98396.71449414414,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 98396.71449414414,
+        "positions": 5,
+        "return": -0.02013395221566827
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 98396.71449414414,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-19",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "adffbdcd6284b56b0faea7a02bd4341a47aa7eb28afe05b8a9972b9a0e650dae"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "recorded_plan_executed",
+      "snapshot_id": "20261120T225923598167Z",
+      "daily": {
+        "cash": 0.0,
+        "date": "2026-11-20",
+        "dividends_cumulative": 0.0,
+        "equity": 96444.88003324048,
+        "exposure": 1.0,
+        "fees_cumulative": 154.8570940353469,
+        "invested": 96444.88003324048,
+        "positions": 5,
+        "return": -0.019836378388628173
+      },
+      "state": {
+        "cash": 0.0,
+        "dividends": 0.0,
+        "equity": 96444.88003324048,
+        "fees": 154.8570940353469,
+        "initial": 100000.0,
+        "last_date": "2026-11-20",
+        "positions": {
+          "ABBV": {
+            "atr": 6.902858189174107,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 290.3800048828125,
+            "qty": 72.45476600680503
+          },
+          "PM": {
+            "atr": 5.841428484235495,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 209.94000244140625,
+            "qty": 100.21632400767038
+          },
+          "TD": {
+            "atr": 2.056428636823379,
+            "cost": 20682.315263103374,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.33598963673332,
+            "entry_price": 125.0199966430664,
+            "qty": 165.34938272703198
+          },
+          "TXN": {
+            "atr": 10.657148088727679,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419543,
+            "entry_price": 304.1000061035156,
+            "qty": 69.18584309293722
+          },
+          "V": {
+            "atr": 7.432856968470982,
+            "cost": 21049.935014492497,
+            "dividends": 0.0,
+            "entry_date": "2026-11-02",
+            "entry_fee": 10.519707653419541,
+            "entry_price": 415.510009765625,
+            "qty": 50.635158750343216
+          }
+        }
+      },
+      "state_sha256": "307227a2c9bb228cf57c323385da8352cbf9f9eb1d972aa9ffe8dbe2e61c2ee5"
+    }
+  ],
+  "fills": [
+    {
+      "id": 1,
+      "fill": {
+        "date": "2026-10-05",
+        "fee": 9.995002498750626,
+        "price": 163.75999450683594,
+        "quantity": 122.06891590159888,
+        "side": "buy",
+        "symbol": "XOM"
+      }
+    },
+    {
+      "id": 2,
+      "fill": {
+        "date": "2026-10-05",
+        "fee": 9.995002498750626,
+        "price": 630.60498046875,
+        "quantity": 31.699725845238337,
+        "side": "buy",
+        "symbol": "AMD"
+      }
+    },
+    {
+      "id": 3,
+      "fill": {
+        "date": "2026-10-05",
+        "fee": 9.995002498750626,
+        "price": 417.8500061035156,
+        "quantity": 47.84014528062266,
+        "side": "buy",
+        "symbol": "ADI"
+      }
+    },
+    {
+      "id": 4,
+      "fill": {
+        "date": "2026-10-05",
+        "fee": 9.995002498750626,
+        "price": 96.08999633789062,
+        "quantity": 208.03419460240636,
+        "side": "buy",
+        "symbol": "SHEL"
+      }
+    },
+    {
+      "id": 5,
+      "fill": {
+        "date": "2026-10-05",
+        "fee": 9.995002498750626,
+        "price": 143.2100067138672,
+        "quantity": 139.58525284787657,
+        "side": "buy",
+        "symbol": "GILD"
+      }
+    },
+    {
+      "id": 6,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 10.177033901151706,
+        "price": 425.4599914550781,
+        "quantity": 47.84014528062266,
+        "side": "sell",
+        "symbol": "ADI"
+      }
+    },
+    {
+      "id": 7,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 8.094683357774995,
+        "price": 510.7099914550781,
+        "quantity": 31.699725845238337,
+        "side": "sell",
+        "symbol": "AMD"
+      }
+    },
+    {
+      "id": 8,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 11.854278024086305,
+        "price": 169.85000610351562,
+        "quantity": 139.58525284787657,
+        "side": "sell",
+        "symbol": "GILD"
+      }
+    },
+    {
+      "id": 9,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 11.112146695148528,
+        "price": 106.83000183105467,
+        "quantity": 208.03419460240636,
+        "side": "sell",
+        "symbol": "SHEL"
+      }
+    },
+    {
+      "id": 10,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 11.229119313020743,
+        "price": 183.97999572753903,
+        "quantity": 122.06891590159888,
+        "side": "sell",
+        "symbol": "XOM"
+      }
+    },
+    {
+      "id": 11,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 10.519707653419543,
+        "price": 304.1000061035156,
+        "quantity": 69.18584309293722,
+        "side": "buy",
+        "symbol": "TXN"
+      }
+    },
+    {
+      "id": 12,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 10.519707653419541,
+        "price": 209.94000244140625,
+        "quantity": 100.21632400767038,
+        "side": "buy",
+        "symbol": "PM"
+      }
+    },
+    {
+      "id": 13,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 10.519707653419541,
+        "price": 415.510009765625,
+        "quantity": 50.635158750343216,
+        "side": "buy",
+        "symbol": "V"
+      }
+    },
+    {
+      "id": 14,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 10.519707653419541,
+        "price": 290.3800048828125,
+        "quantity": 72.45476600680503,
+        "side": "buy",
+        "symbol": "ABBV"
+      }
+    },
+    {
+      "id": 15,
+      "fill": {
+        "date": "2026-11-02",
+        "fee": 10.33598963673332,
+        "price": 125.0199966430664,
+        "quantity": 165.34938272703198,
+        "side": "buy",
+        "symbol": "TD"
+      }
+    }
+  ],
+  "closed_trades": [
+    {
+      "id": 1,
+      "trade": {
+        "dividends": 0.0,
+        "entry_date": "2026-10-05",
+        "entry_fee": 9.995002498750626,
+        "entry_outlay": 20000.0,
+        "entry_price": 417.8500061035156,
+        "exit_date": "2026-11-02",
+        "exit_fee": 10.177033901151706,
+        "exit_price": 425.4599914550781,
+        "net_pnl": 343.8907684022597,
+        "net_return": 0.017194538420112985,
+        "quantity": 47.84014528062266,
+        "reason": "maximum_sessions",
+        "sessions": 20,
+        "symbol": "ADI"
+      }
+    },
+    {
+      "id": 2,
+      "trade": {
+        "dividends": 0.0,
+        "entry_date": "2026-10-05",
+        "entry_fee": 9.995002498750626,
+        "entry_outlay": 20000.0,
+        "entry_price": 630.60498046875,
+        "exit_date": "2026-11-02",
+        "exit_fee": 8.094683357774995,
+        "exit_price": 510.7099914550781,
+        "net_pnl": -3818.727967807785,
+        "net_return": -0.19093639839038923,
+        "quantity": 31.699725845238337,
+        "reason": "maximum_sessions",
+        "sessions": 20,
+        "symbol": "AMD"
+      }
+    },
+    {
+      "id": 3,
+      "trade": {
+        "dividends": 0.0,
+        "entry_date": "2026-10-05",
+        "entry_fee": 9.995002498750626,
+        "entry_outlay": 20000.0,
+        "entry_price": 143.2100067138672,
+        "exit_date": "2026-11-02",
+        "exit_fee": 11.854278024086305,
+        "exit_price": 169.85000610351562,
+        "net_pnl": 3696.701770148524,
+        "net_return": 0.1848350885074262,
+        "quantity": 139.58525284787657,
+        "reason": "maximum_sessions",
+        "sessions": 20,
+        "symbol": "GILD"
+      }
+    },
+    {
+      "id": 4,
+      "trade": {
+        "dividends": 0.0,
+        "entry_date": "2026-10-05",
+        "entry_fee": 9.995002498750626,
+        "entry_outlay": 20000.0,
+        "entry_price": 96.08999633789062,
+        "exit_date": "2026-11-02",
+        "exit_fee": 11.112146695148528,
+        "exit_price": 106.83000183105467,
+        "net_pnl": 2213.1812436019063,
+        "net_return": 0.11065906218009532,
+        "quantity": 208.03419460240636,
+        "reason": "maximum_sessions",
+        "sessions": 20,
+        "symbol": "SHEL"
+      }
+    },
+    {
+      "id": 5,
+      "trade": {
+        "dividends": 0.0,
+        "entry_date": "2026-10-05",
+        "entry_fee": 9.995002498750626,
+        "entry_outlay": 20000.0,
+        "entry_price": 163.75999450683594,
+        "exit_date": "2026-11-02",
+        "exit_fee": 11.229119313020743,
+        "exit_price": 183.97999572753903,
+        "net_pnl": 2447.0095067284637,
+        "net_return": 0.12235047533642318,
+        "quantity": 122.06891590159888,
+        "reason": "maximum_sessions",
+        "sessions": 20,
+        "symbol": "XOM"
+      }
+    }
+  ],
+  "positions_as_of": "2026-11-20",
+  "open_positions": {
+    "ABBV": {
+      "atr": 6.902858189174107,
+      "cost": 21049.935014492497,
+      "dividends": 0.0,
+      "entry_date": "2026-11-02",
+      "entry_fee": 10.519707653419541,
+      "entry_price": 290.3800048828125,
+      "qty": 72.45476600680503
+    },
+    "PM": {
+      "atr": 5.841428484235495,
+      "cost": 21049.935014492497,
+      "dividends": 0.0,
+      "entry_date": "2026-11-02",
+      "entry_fee": 10.519707653419541,
+      "entry_price": 209.94000244140625,
+      "qty": 100.21632400767038
+    },
+    "TD": {
+      "atr": 2.056428636823379,
+      "cost": 20682.315263103374,
+      "dividends": 0.0,
+      "entry_date": "2026-11-02",
+      "entry_fee": 10.33598963673332,
+      "entry_price": 125.0199966430664,
+      "qty": 165.34938272703198
+    },
+    "TXN": {
+      "atr": 10.657148088727679,
+      "cost": 21049.935014492497,
+      "dividends": 0.0,
+      "entry_date": "2026-11-02",
+      "entry_fee": 10.519707653419543,
+      "entry_price": 304.1000061035156,
+      "qty": 69.18584309293722
+    },
+    "V": {
+      "atr": 7.432856968470982,
+      "cost": 21049.935014492497,
+      "dividends": 0.0,
+      "entry_date": "2026-11-02",
+      "entry_fee": 10.519707653419541,
+      "entry_price": 415.510009765625,
+      "qty": 50.635158750343216
+    }
+  },
+  "frozen_plans": [
+    {
+      "session": "2026-10-05",
+      "created_utc": "2026-10-04T21:13:38.621715+00:00",
+      "snapshot_id": "20261003T032914682568Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "1860fc30b226be578fa0c4c0864513989c7d4a54770d9517f28aa3dec635cb60",
+      "payload": {
+        "buys": [
+          {
+            "atr": 3.5885696411132812,
+            "budget": 20000.0,
+            "reference_close": 164.00999450683594,
+            "score": 0.7729591836734694,
+            "symbol": "XOM"
+          },
+          {
+            "atr": 25.24142238071986,
+            "budget": 20000.0,
+            "reference_close": 633.9099731445312,
+            "score": 0.7561224489795919,
+            "symbol": "AMD"
+          },
+          {
+            "atr": 10.835002354213161,
+            "budget": 20000.0,
+            "reference_close": 417.1499938964844,
+            "score": 0.7551020408163265,
+            "symbol": "ADI"
+          },
+          {
+            "atr": 1.6682139805385034,
+            "budget": 20000.0,
+            "reference_close": 96.2300033569336,
+            "score": 0.7423469387755101,
+            "symbol": "SHEL"
+          },
+          {
+            "atr": 3.514286586216518,
+            "budget": 20000.0,
+            "reference_close": 144.74000549316406,
+            "score": 0.7239795918367347,
+            "symbol": "GILD"
+          }
+        ],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-02",
+        "equity_basis": 100000.0,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-05",
+        "signal_date": "2026-10-02",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-06",
+      "created_utc": "2026-10-05T20:21:57.750995+00:00",
+      "snapshot_id": "20261005T202146792699Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "02ab9047c8ad49da5eed2e3da7a797a51ad7e68b20813f576fd8cb1a383cd28b",
+      "payload": {
+        "buys": [],
+        "candidate_count": 19,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-05",
+        "equity_basis": 100363.08475531783,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-06",
+        "signal_date": "2026-10-05",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-07",
+      "created_utc": "2026-10-06T20:22:39.680299+00:00",
+      "snapshot_id": "20261006T202229704554Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "1653f4d611949d0b1ce54489f5ad499cecfa953ac26ff9b00d060019562551c6",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-06",
+        "equity_basis": 101224.18176675793,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-07",
+        "signal_date": "2026-10-06",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-08",
+      "created_utc": "2026-10-07T22:26:40.801451+00:00",
+      "snapshot_id": "20261007T222631630869Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "b6d53426ceac7ff01b3bdec42f7e42af1fd3e47f7af5e3b94b2c3860a189e408",
+      "payload": {
+        "buys": [],
+        "candidate_count": 15,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-07",
+        "equity_basis": 100763.48329300873,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-08",
+        "signal_date": "2026-10-07",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-09",
+      "created_utc": "2026-10-08T20:24:11.447749+00:00",
+      "snapshot_id": "20261008T202401129348Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "1b0bb6fb6eb14ac7ab701324b7e084bfbca6014e9acfb1904226f23f56d4b516",
+      "payload": {
+        "buys": [],
+        "candidate_count": 16,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-08",
+        "equity_basis": 101041.76496841224,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-09",
+        "signal_date": "2026-10-08",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-12",
+      "created_utc": "2026-10-09T20:46:24.041186+00:00",
+      "snapshot_id": "20261009T204613916359Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "0cfa7d08dfdbba5717f3ee8f5577a17f55be18cbc107b6b037fdea5717f05a8a",
+      "payload": {
+        "buys": [],
+        "candidate_count": 15,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-09",
+        "equity_basis": 101273.08228752097,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-12",
+        "signal_date": "2026-10-09",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-13",
+      "created_utc": "2026-10-12T20:37:13.087350+00:00",
+      "snapshot_id": "20261012T203704070056Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "6b862ba7ccf3222412320b809eca51e226d2658481ce4faaeec64c0030374c90",
+      "payload": {
+        "buys": [],
+        "candidate_count": 14,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-12",
+        "equity_basis": 101418.22912141724,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-13",
+        "signal_date": "2026-10-12",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-14",
+      "created_utc": "2026-10-14T18:01:40.135420+00:00",
+      "snapshot_id": "20261014T174300283903Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "145402f8de2ce4798a88f25ae1f7ab05a6ab923f36e2eb48f95f46c799b09270",
+      "payload": {
+        "buys": [],
+        "candidate_count": 16,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-13",
+        "equity_basis": 102357.09345865816,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "origin": "user_authorized_retrospective",
+        "sells": [],
+        "session": "2026-10-14",
+        "signal_date": "2026-10-13",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-15",
+      "created_utc": "2026-10-14T20:15:46.092955+00:00",
+      "snapshot_id": "20261014T201536454336Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "f8e4b5a4f2199fc90db3fd256a58c9ec28eb3ba2124db5ca1e37616650ffa287",
+      "payload": {
+        "buys": [],
+        "candidate_count": 14,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-14",
+        "equity_basis": 101995.30851490989,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-15",
+        "signal_date": "2026-10-14",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-16",
+      "created_utc": "2026-10-15T21:13:18.791581+00:00",
+      "snapshot_id": "20261015T211307822044Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "a86dc7ddf853070ba8432ce7f659e3ae33a205b7428d7b61945f6d25c8ddc0de",
+      "payload": {
+        "buys": [],
+        "candidate_count": 14,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-15",
+        "equity_basis": 101979.03289360947,
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "sells": [],
+        "session": "2026-10-16",
+        "signal_date": "2026-10-15",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-19",
+      "created_utc": "2026-10-19T20:50:40.371265+00:00",
+      "snapshot_id": "20261019T202830213985Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "18e64dc586307902da151ee263ca57a647e21f9b22c0709b408680ec5ab0967b",
+      "payload": {
+        "buys": [],
+        "candidate_count": 15,
+        "cost_bps": 10,
+        "created_utc": "2026-10-19T20:50:40.371265+00:00",
+        "data_as_of": "2026-10-16",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-16",
+        "decision_state_sha256": "fb9ba2da832244849f0207f349501bca70b69513f4824e3bcb79eaa961b1cc19",
+        "equity_basis": 101517.78019500071,
+        "execution_policy": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "authorized_causal_replay",
+        "parent_snapshot": "20261019T202830213985Z",
+        "parent_snapshot_as_of": "2026-10-19",
+        "parent_snapshot_hashes_sha256": "fa3d541b5e6c406a2890394d19bbfbd0b9a0d544968528a963611eec051218fa",
+        "parent_snapshot_retrieved_at_utc": "2026-10-19T20:28:36.186298+00:00",
+        "policy_authorized_at_utc": "2026-10-19T20:43:44.994848+00:00",
+        "sells": [],
+        "session": "2026-10-19",
+        "signal_date": "2026-10-16",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-20",
+      "created_utc": "2026-10-19T20:50:41.255749+00:00",
+      "snapshot_id": "20261019T202830213985Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "fec07962a4d54b5c5110241c71a08c52a51e585459464dc52ee3f38130c16d19",
+      "payload": {
+        "buys": [],
+        "candidate_count": 15,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-19",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-19",
+        "decision_state_sha256": "62738ab8c3c1b4416e678bcbcdf8066feaf89968a9eea01e7fd5f3c614280fcc",
+        "equity_basis": 100856.70475591935,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261019T202830213985Z",
+        "parent_snapshot_as_of": "2026-10-19",
+        "parent_snapshot_hashes_sha256": "fa3d541b5e6c406a2890394d19bbfbd0b9a0d544968528a963611eec051218fa",
+        "parent_snapshot_retrieved_at_utc": "2026-10-19T20:28:36.186298+00:00",
+        "sells": [],
+        "session": "2026-10-20",
+        "signal_date": "2026-10-19",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-21",
+      "created_utc": "2026-10-20T20:51:02.365458+00:00",
+      "snapshot_id": "20261020T205045744184Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "b4b784d67d2d1c969e89ef82e55bffe229a4a82fa8acc498f73ed75f06ab3b2d",
+      "payload": {
+        "buys": [],
+        "candidate_count": 14,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-20",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-20",
+        "decision_state_sha256": "c7135b89125934db054036bd9dc6c2da520981a61fc30e808a2bda7cc9fa3f6b",
+        "equity_basis": 101459.63389061895,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261020T205045744184Z",
+        "parent_snapshot_as_of": "2026-10-20",
+        "parent_snapshot_hashes_sha256": "e9ae7223a9ccc5e728cbc40b073e170ed832dc771c6e4e2a2f72581cb38678b6",
+        "parent_snapshot_retrieved_at_utc": "2026-10-20T20:50:50.065466+00:00",
+        "sells": [],
+        "session": "2026-10-21",
+        "signal_date": "2026-10-20",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-22",
+      "created_utc": "2026-10-21T20:22:15.391361+00:00",
+      "snapshot_id": "20261021T202159852889Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "e2fbb3a00467aae4220d82ca2650888ba408b91350494aaf8393087935371024",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-21",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-21",
+        "decision_state_sha256": "16e2c11ff538ca7d5207a67d927da52fe7cbbb7b83f1ae4db41e17a5affe4e57",
+        "equity_basis": 102036.10046817939,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261021T202159852889Z",
+        "parent_snapshot_as_of": "2026-10-21",
+        "parent_snapshot_hashes_sha256": "395b37e69e95d9b17bd42e64b22d8d1ecd9d01ab5b414d1ec4afbc48bcbc27ee",
+        "parent_snapshot_retrieved_at_utc": "2026-10-21T20:22:03.661283+00:00",
+        "sells": [],
+        "session": "2026-10-22",
+        "signal_date": "2026-10-21",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-23",
+      "created_utc": "2026-10-22T20:31:48.935078+00:00",
+      "snapshot_id": "20261022T203127559135Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "483b33c806b633c047303820b5a5466fe2fe446eac1f0042fa2980b4d7e739ac",
+      "payload": {
+        "buys": [],
+        "candidate_count": 14,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-22",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-22",
+        "decision_state_sha256": "b566a311f2e6d227c6a5165b975bb217a5bf813146dde8aad4d6b8a565358c48",
+        "equity_basis": 100263.823446392,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261022T203127559135Z",
+        "parent_snapshot_as_of": "2026-10-22",
+        "parent_snapshot_hashes_sha256": "664f94a34db50005a47f03e94e4d2e7b706f23b8e7c0a505f92ca40272ecaf0d",
+        "parent_snapshot_retrieved_at_utc": "2026-10-22T20:31:37.502636+00:00",
+        "sells": [],
+        "session": "2026-10-23",
+        "signal_date": "2026-10-22",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-26",
+      "created_utc": "2026-10-23T21:06:54.034816+00:00",
+      "snapshot_id": "20261023T210639629560Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "b6e4fd0da0746d3b50ec50e56744ac043afb907230abbc4b9021f3c25216a64b",
+      "payload": {
+        "buys": [],
+        "candidate_count": 13,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-23",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-23",
+        "decision_state_sha256": "bed1a8fb28aa4459c92af8cde5dee4fc63506fd2e567ecba19e854118225031e",
+        "equity_basis": 101741.21464300588,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261023T210639629560Z",
+        "parent_snapshot_as_of": "2026-10-23",
+        "parent_snapshot_hashes_sha256": "ab378459724e848f96c773da129fbf862cf3f9d7390272e8d3c36f563e74fc88",
+        "parent_snapshot_retrieved_at_utc": "2026-10-23T21:06:43.849898+00:00",
+        "sells": [],
+        "session": "2026-10-26",
+        "signal_date": "2026-10-23",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-27",
+      "created_utc": "2026-10-28T04:42:53.268298+00:00",
+      "snapshot_id": "20261028T044238342626Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "dba8727469f66314f2c22ce799f6c9792a4b3f150172bb35f7ec3c846afa1fbd",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "created_utc": "2026-10-28T04:42:53.268298+00:00",
+        "data_as_of": "2026-10-26",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-26",
+        "decision_state_sha256": "3036ddd9a5b049416d2fcffa7f2f6759e1b16a690d0069af43a9676432ed4ec0",
+        "equity_basis": 103275.1789326215,
+        "execution_policy": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "authorized_causal_replay",
+        "parent_snapshot": "20261028T044238342626Z",
+        "parent_snapshot_as_of": "2026-10-27",
+        "parent_snapshot_hashes_sha256": "98b419c68fc35f5a76213ab19dd641a1c888de0d68eac16bc61f91353398828d",
+        "parent_snapshot_retrieved_at_utc": "2026-10-28T04:42:42.130966+00:00",
+        "policy_authorized_at_utc": "2026-10-19T20:43:44.994848+00:00",
+        "sells": [],
+        "session": "2026-10-27",
+        "signal_date": "2026-10-26",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-28",
+      "created_utc": "2026-10-28T04:42:54.025908+00:00",
+      "snapshot_id": "20261028T044238342626Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "0cb10eb3320bab31eefd7b1904a9178a592e77f0ed69108902c9a3efbdcbd528",
+      "payload": {
+        "buys": [],
+        "candidate_count": 19,
+        "cost_bps": 10,
+        "data_as_of": "2026-10-27",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-27",
+        "decision_state_sha256": "1ca91a91a14c03fe58176b413b599618a69903caf2f8f9224b54e778be152af9",
+        "equity_basis": 104073.35884073375,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261028T044238342626Z",
+        "parent_snapshot_as_of": "2026-10-27",
+        "parent_snapshot_hashes_sha256": "98b419c68fc35f5a76213ab19dd641a1c888de0d68eac16bc61f91353398828d",
+        "parent_snapshot_retrieved_at_utc": "2026-10-28T04:42:42.130966+00:00",
+        "sells": [],
+        "session": "2026-10-28",
+        "signal_date": "2026-10-27",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-29",
+      "created_utc": "2026-11-02T18:49:54.306173+00:00",
+      "snapshot_id": "20261102T184853731166Z_verified_scco_secondary",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "b7df96a68aefa47960a3368decb958ae484c7f200b3fddac5496199f32388b30",
+      "payload": {
+        "buys": [],
+        "candidate_count": 18,
+        "cost_bps": 10,
+        "created_utc": "2026-11-02T18:49:54.306173+00:00",
+        "data_as_of": "2026-10-28",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-28",
+        "decision_state_sha256": "4c4915a6e182731cb443161f6170662c4f12b0a691456fd065c5e9a60236c907",
+        "equity_basis": 105148.96184852468,
+        "execution_policy": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "authorized_causal_replay",
+        "parent_snapshot": "20261102T184853731166Z_verified_scco_secondary",
+        "parent_snapshot_as_of": "2026-10-30",
+        "parent_snapshot_hashes_sha256": "0eb3b7b1000b8ea71778b906a50b4386a1f78168be595d50d43501d0cfb547c9",
+        "parent_snapshot_retrieved_at_utc": "2026-11-02T18:48:53.806348+00:00",
+        "policy_authorized_at_utc": "2026-10-19T20:43:44.994848+00:00",
+        "sells": [],
+        "session": "2026-10-29",
+        "signal_date": "2026-10-28",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-10-30",
+      "created_utc": "2026-11-02T18:49:54.306173+00:00",
+      "snapshot_id": "20261102T184853731166Z_verified_scco_secondary",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "bd60e265d6d21ae488ceb45fef3f34d927de91b7ad6391fc5e1020eeb65f7864",
+      "payload": {
+        "buys": [],
+        "candidate_count": 18,
+        "cost_bps": 10,
+        "created_utc": "2026-11-02T18:49:54.306173+00:00",
+        "data_as_of": "2026-10-29",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-29",
+        "decision_state_sha256": "8bf62616eda218367a39b496692550f80dc58f3d215d4105f9a7a29944c64ac2",
+        "equity_basis": 106573.3021976077,
+        "execution_policy": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "authorized_causal_replay",
+        "parent_snapshot": "20261102T184853731166Z_verified_scco_secondary",
+        "parent_snapshot_as_of": "2026-10-30",
+        "parent_snapshot_hashes_sha256": "0eb3b7b1000b8ea71778b906a50b4386a1f78168be595d50d43501d0cfb547c9",
+        "parent_snapshot_retrieved_at_utc": "2026-11-02T18:48:53.806348+00:00",
+        "policy_authorized_at_utc": "2026-10-19T20:43:44.994848+00:00",
+        "sells": [],
+        "session": "2026-10-30",
+        "signal_date": "2026-10-29",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-02",
+      "created_utc": "2026-11-03T21:18:23.545381+00:00",
+      "snapshot_id": "20261103T211809105213Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "0128dd24ace3ae6bb74a04abc2b3396ee23b6a63913cd044ed483932c55a57bb",
+      "payload": {
+        "buys": [
+          {
+            "atr": 10.657148088727679,
+            "budget": 21049.935014492497,
+            "reference_close": 300.8399963378906,
+            "score": 0.7887755102040817,
+            "symbol": "TXN"
+          },
+          {
+            "atr": 5.841428484235495,
+            "budget": 21049.935014492497,
+            "reference_close": 208.7899932861328,
+            "score": 0.7499999999999999,
+            "symbol": "PM"
+          },
+          {
+            "atr": 7.432856968470982,
+            "budget": 21049.935014492497,
+            "reference_close": 413.5899963378906,
+            "score": 0.7448979591836734,
+            "symbol": "V"
+          },
+          {
+            "atr": 6.902858189174107,
+            "budget": 21049.935014492497,
+            "reference_close": 294.8900146484375,
+            "score": 0.7443877551020408,
+            "symbol": "ABBV"
+          },
+          {
+            "atr": 2.056428636823379,
+            "budget": 21049.935014492497,
+            "reference_close": 124.5,
+            "score": 0.7428571428571429,
+            "symbol": "TD"
+          }
+        ],
+        "candidate_count": 15,
+        "cost_bps": 10,
+        "created_utc": "2026-11-03T21:18:23.545381+00:00",
+        "data_as_of": "2026-10-30",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-10-30",
+        "decision_state_sha256": "795873bdc93e8239b673fb509c78f7839009658d85482b6e8bda7f04a719748e",
+        "equity_basis": 105249.67507246247,
+        "execution_policy": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {
+          "SCCO": 1.0106
+        },
+        "origin": "authorized_causal_replay",
+        "parent_snapshot": "20261103T211809105213Z",
+        "parent_snapshot_as_of": "2026-11-03",
+        "parent_snapshot_hashes_sha256": "008a92f3c44f049a51c40bc55131366f07904f42f3480eb27b4c6b1195934d3c",
+        "parent_snapshot_retrieved_at_utc": "2026-11-03T21:18:12.898194+00:00",
+        "policy_authorized_at_utc": "2026-10-19T20:43:44.994848+00:00",
+        "sells": [
+          {
+            "reason": "maximum_sessions",
+            "symbol": "ADI"
+          },
+          {
+            "reason": "maximum_sessions",
+            "symbol": "AMD"
+          },
+          {
+            "reason": "maximum_sessions",
+            "symbol": "GILD"
+          },
+          {
+            "reason": "maximum_sessions",
+            "symbol": "SHEL"
+          },
+          {
+            "reason": "maximum_sessions",
+            "symbol": "XOM"
+          }
+        ],
+        "session": "2026-11-02",
+        "signal_date": "2026-10-30",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-03",
+      "created_utc": "2026-11-03T21:18:23.545381+00:00",
+      "snapshot_id": "20261103T211809105213Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "544d3ce7ee01016328d8532b7a341afac9c82f896b06ae237c891c5a14513f89",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "created_utc": "2026-11-03T21:18:23.545381+00:00",
+        "data_as_of": "2026-11-02",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-02",
+        "decision_state_sha256": "d0e9c33b9ca0506fe65d9f0c0edfdbf84334f9182418d84549f16db8b1a20e58",
+        "equity_basis": 104918.45323552986,
+        "execution_policy": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {
+          "SCCO": 1.0106
+        },
+        "origin": "authorized_causal_replay",
+        "parent_snapshot": "20261103T211809105213Z",
+        "parent_snapshot_as_of": "2026-11-03",
+        "parent_snapshot_hashes_sha256": "008a92f3c44f049a51c40bc55131366f07904f42f3480eb27b4c6b1195934d3c",
+        "parent_snapshot_retrieved_at_utc": "2026-11-03T21:18:12.898194+00:00",
+        "policy_authorized_at_utc": "2026-10-19T20:43:44.994848+00:00",
+        "sells": [],
+        "session": "2026-11-03",
+        "signal_date": "2026-11-02",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-04",
+      "created_utc": "2026-11-03T21:18:24.494282+00:00",
+      "snapshot_id": "20261103T211809105213Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "664f0ecaf1c9fa2281aa0bba4f82c567d2ae8fa92707e69ad4c29ce9a5fa39f1",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-03",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-03",
+        "decision_state_sha256": "d1190ce57a36ca0354755d3d1518998732b3817b15917caa2b92687c13bb9159",
+        "equity_basis": 105103.66404127682,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261103T211809105213Z",
+        "parent_snapshot_as_of": "2026-11-03",
+        "parent_snapshot_hashes_sha256": "008a92f3c44f049a51c40bc55131366f07904f42f3480eb27b4c6b1195934d3c",
+        "parent_snapshot_retrieved_at_utc": "2026-11-03T21:18:12.898194+00:00",
+        "sells": [],
+        "session": "2026-11-04",
+        "signal_date": "2026-11-03",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-05",
+      "created_utc": "2026-11-04T21:28:29.016105+00:00",
+      "snapshot_id": "20261104T212813965411Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "57a832bda33a5cd75a03e4f663dc2ef57f3962bfc976c0933f358ce3610c1a8d",
+      "payload": {
+        "buys": [],
+        "candidate_count": 16,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-04",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-04",
+        "decision_state_sha256": "891805a8bf2c97b5a57bfa1bde0169f4953d5594ef1a818128ffbad8ef646dbd",
+        "equity_basis": 107389.82207976475,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261104T212813965411Z",
+        "parent_snapshot_as_of": "2026-11-04",
+        "parent_snapshot_hashes_sha256": "f7affeef728a2734bb218158707219237b205820a343fa49d88bb51d21e75c5f",
+        "parent_snapshot_retrieved_at_utc": "2026-11-04T21:28:17.712627+00:00",
+        "sells": [],
+        "session": "2026-11-05",
+        "signal_date": "2026-11-04",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-06",
+      "created_utc": "2026-11-05T22:10:19.599896+00:00",
+      "snapshot_id": "20261105T221004054953Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "a08f8e07793dbe1535cc5a702507483474b13a19788155b231b30f6e543b1f91",
+      "payload": {
+        "buys": [],
+        "candidate_count": 18,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-05",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-05",
+        "decision_state_sha256": "1189517d2b57606a948d3278f35c2f53841c7bf1e900a3bd2afe885bd8f5d0cc",
+        "equity_basis": 102072.75863302348,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261105T221004054953Z",
+        "parent_snapshot_as_of": "2026-11-05",
+        "parent_snapshot_hashes_sha256": "6e799ed1bfce20840fa6ec3eb8ecf6900ffa2f80be3f4f47a65cf57833463e9d",
+        "parent_snapshot_retrieved_at_utc": "2026-11-05T22:10:08.646890+00:00",
+        "sells": [],
+        "session": "2026-11-06",
+        "signal_date": "2026-11-05",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-09",
+      "created_utc": "2026-11-06T22:30:18.144677+00:00",
+      "snapshot_id": "20261106T223002912683Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "8f13dd90f1538fd5ec0093c3171b49a534375c6adb04f9adede8295737f5b13b",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-06",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-06",
+        "decision_state_sha256": "42a5a14645a740b134eed1eaf3ba910d81dbb367f127a22d0f757b30c3ef1b63",
+        "equity_basis": 101766.70305419067,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261106T223002912683Z",
+        "parent_snapshot_as_of": "2026-11-06",
+        "parent_snapshot_hashes_sha256": "e37a96193203e83cc5fd5f07fd66ffd713a2461aa2f088bce60b80cfd49e048e",
+        "parent_snapshot_retrieved_at_utc": "2026-11-06T22:30:07.543124+00:00",
+        "sells": [],
+        "session": "2026-11-09",
+        "signal_date": "2026-11-06",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-10",
+      "created_utc": "2026-11-10T06:27:09.674389+00:00",
+      "snapshot_id": "20261110T062655331004Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "1bfd38da5c50b52f0a8300ada2e2b7cbb30b5f4ad35164ee7d84819d0820e9b6",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-09",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-09",
+        "decision_state_sha256": "99e40511ce418a4246b6ee1a49a7cab95f91df9c0681891ab8a762f9ad3b4762",
+        "equity_basis": 102984.23388659325,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261110T062655331004Z",
+        "parent_snapshot_as_of": "2026-11-09",
+        "parent_snapshot_hashes_sha256": "90b4ab221b52dfbeccfde0f631c7e7b1c98caab8e589aa6c87bb48f02c6bfbeb",
+        "parent_snapshot_retrieved_at_utc": "2026-11-10T06:26:59.690654+00:00",
+        "sells": [],
+        "session": "2026-11-10",
+        "signal_date": "2026-11-09",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-11",
+      "created_utc": "2026-11-10T21:34:21.252107+00:00",
+      "snapshot_id": "20261110T213406804077Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "41b00eeff78901ea06d2076894bcbcbb278e7579abc16d2f09964f8f366d0a6d",
+      "payload": {
+        "buys": [],
+        "candidate_count": 16,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-10",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-10",
+        "decision_state_sha256": "f0bc298358e612084eadad2a501f2fe2c73642914e103ceac3bbd52b4b5668b1",
+        "equity_basis": 103452.98263170841,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261110T213406804077Z",
+        "parent_snapshot_as_of": "2026-11-10",
+        "parent_snapshot_hashes_sha256": "06f67ffd462cc718d2c49862dd6c93f3e8863480f2b82b7e6e8350b1c87c515f",
+        "parent_snapshot_retrieved_at_utc": "2026-11-10T21:34:11.401340+00:00",
+        "sells": [],
+        "session": "2026-11-11",
+        "signal_date": "2026-11-10",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-12",
+      "created_utc": "2026-11-11T21:56:08.074461+00:00",
+      "snapshot_id": "20261111T215553666263Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "bc068252162d5bcc3d3f818494bcca72b60d5aee66d2b73e3e5fc9b04d44f400",
+      "payload": {
+        "buys": [],
+        "candidate_count": 18,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-11",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-11",
+        "decision_state_sha256": "a81b9b659b6013a2cbffa5034d4712b72126a4b07e55e7647d7e8e2e0ce861ff",
+        "equity_basis": 104582.06165456588,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261111T215553666263Z",
+        "parent_snapshot_as_of": "2026-11-11",
+        "parent_snapshot_hashes_sha256": "f06b097972a2ae9b38ffb198f6b70082292ac3cbe55db7cddd79f742af1b9383",
+        "parent_snapshot_retrieved_at_utc": "2026-11-11T21:55:57.690566+00:00",
+        "sells": [],
+        "session": "2026-11-12",
+        "signal_date": "2026-11-11",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-13",
+      "created_utc": "2026-11-13T21:38:49.191228+00:00",
+      "snapshot_id": "20261113T213833336039Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "3703a5c5bf440f14ca47ab0686abb1f602df4a5ac66a6156a12bfd743ba2b8cc",
+      "payload": {
+        "buys": [],
+        "candidate_count": 18,
+        "cost_bps": 10,
+        "created_utc": "2026-11-13T21:38:49.191228+00:00",
+        "data_as_of": "2026-11-12",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-12",
+        "decision_state_sha256": "0f502a23124d6179deacefb89eb3088fe4ca1137251c267f02e6f65f249202fe",
+        "equity_basis": 104414.7599282409,
+        "execution_policy": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "authorized_causal_replay",
+        "parent_snapshot": "20261113T213833336039Z",
+        "parent_snapshot_as_of": "2026-11-13",
+        "parent_snapshot_hashes_sha256": "4ee567bb1b3fcc2865a1ff4b13f88500159bc932c8147b5359dd1ba8f6ff61b1",
+        "parent_snapshot_retrieved_at_utc": "2026-11-13T21:38:37.911706+00:00",
+        "policy_authorized_at_utc": "2026-10-19T20:43:44.994848+00:00",
+        "sells": [],
+        "session": "2026-11-13",
+        "signal_date": "2026-11-12",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-16",
+      "created_utc": "2026-11-13T21:38:49.888750+00:00",
+      "snapshot_id": "20261113T213833336039Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "cf6b26c8f2527279bb6ba8f5f8914cacaf05dd949096b1654eebe802b6e6a7b7",
+      "payload": {
+        "buys": [],
+        "candidate_count": 19,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-13",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-13",
+        "decision_state_sha256": "81bab7ac9369663e316c2fa337ed82c741d0c394fd0a94d425afd6636b191950",
+        "equity_basis": 104342.2580527917,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261113T213833336039Z",
+        "parent_snapshot_as_of": "2026-11-13",
+        "parent_snapshot_hashes_sha256": "4ee567bb1b3fcc2865a1ff4b13f88500159bc932c8147b5359dd1ba8f6ff61b1",
+        "parent_snapshot_retrieved_at_utc": "2026-11-13T21:38:37.911706+00:00",
+        "sells": [],
+        "session": "2026-11-16",
+        "signal_date": "2026-11-13",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-17",
+      "created_utc": "2026-11-17T05:38:36.361767+00:00",
+      "snapshot_id": "20261117T052732116268Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "9524a0f5bce0e8e4b170f6fea2a61c4fd4d70ee1ca70f930f361669d499c7798",
+      "payload": {
+        "buys": [],
+        "candidate_count": 20,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-16",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-16",
+        "decision_state_sha256": "2ef6a51551717074ff180d5606ef2e00abe9f9156fb780a8be841a60572782d2",
+        "equity_basis": 103069.93479572257,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261117T052732116268Z",
+        "parent_snapshot_as_of": "2026-11-16",
+        "parent_snapshot_hashes_sha256": "4b2600a90973bcb201705321ffa33d7214a5daf422e72f662111e5d97f8048f4",
+        "parent_snapshot_retrieved_at_utc": "2026-11-17T05:27:39.415462+00:00",
+        "sells": [],
+        "session": "2026-11-17",
+        "signal_date": "2026-11-16",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-18",
+      "created_utc": "2026-11-17T21:42:45.846291+00:00",
+      "snapshot_id": "20261117T214230500213Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "137549c1e94af5d1e4870b07a19c3cd92b931b93c87e734974519ba773a92949",
+      "payload": {
+        "buys": [],
+        "candidate_count": 17,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-17",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-17",
+        "decision_state_sha256": "b5016abe819ada09081bd0cf01d63f6c56e557a632e05a2e98c20ed92ce704d1",
+        "equity_basis": 102057.80591806548,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261117T214230500213Z",
+        "parent_snapshot_as_of": "2026-11-17",
+        "parent_snapshot_hashes_sha256": "f876a4f92e0f6751fb1244064a0eadd82d16638ba12940af7153d058537e4eec",
+        "parent_snapshot_retrieved_at_utc": "2026-11-17T21:42:34.824728+00:00",
+        "sells": [],
+        "session": "2026-11-18",
+        "signal_date": "2026-11-17",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-19",
+      "created_utc": "2026-11-19T05:32:48.372374+00:00",
+      "snapshot_id": "20261119T053233458166Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "250d8ad5aecc7f2edc4d6eaa5dd54780b75b8f2714c0af753cb621793340dd90",
+      "payload": {
+        "buys": [],
+        "candidate_count": 0,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-18",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-18",
+        "decision_state_sha256": "28ddccb5e44cde2928f47da72a1a00e3a8f9042e8af46d2463e24348c6ffdc7c",
+        "equity_basis": 100418.53650979979,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261119T053233458166Z",
+        "parent_snapshot_as_of": "2026-11-18",
+        "parent_snapshot_hashes_sha256": "4e0fbddfbbcadfcb792e37aadb88a2fe0c909c2bc9b2caa2d0129e050eb405bc",
+        "parent_snapshot_retrieved_at_utc": "2026-11-19T05:32:37.362864+00:00",
+        "sells": [],
+        "session": "2026-11-19",
+        "signal_date": "2026-11-18",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-20",
+      "created_utc": "2026-11-19T22:46:58.887411+00:00",
+      "snapshot_id": "20261119T224644235025Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "e803e7b2cb0953c2aa189fe5bb262ce5dde2cc6ce6416c1cc650efc893ff293f",
+      "payload": {
+        "buys": [],
+        "candidate_count": 0,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-19",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-19",
+        "decision_state_sha256": "adffbdcd6284b56b0faea7a02bd4341a47aa7eb28afe05b8a9972b9a0e650dae",
+        "equity_basis": 98396.71449414414,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261119T224644235025Z",
+        "parent_snapshot_as_of": "2026-11-19",
+        "parent_snapshot_hashes_sha256": "083fd2022fce93cb3b77627427be6b6739b76eae91a7e40cda6a8e293a2e39ac",
+        "parent_snapshot_retrieved_at_utc": "2026-11-19T22:46:48.455834+00:00",
+        "sells": [],
+        "session": "2026-11-20",
+        "signal_date": "2026-11-19",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    },
+    {
+      "session": "2026-11-23",
+      "created_utc": "2026-11-20T22:59:39.671662+00:00",
+      "snapshot_id": "20261120T225923598167Z",
+      "code_hash": "0e9e7af6443d6daca94d1aaaff3148d8acd54a5c767008a4a311c8fdf5e14607",
+      "payload_sha256": "23c28a002d21547488093d7bb4826f7f082948a6ccb3d0119763d135bdbac244",
+      "payload": {
+        "buys": [],
+        "candidate_count": 0,
+        "cost_bps": 10,
+        "data_as_of": "2026-11-20",
+        "data_vintage": "retrospectively_retrieved",
+        "decision_as_of": "2026-11-20",
+        "decision_state_sha256": "307227a2c9bb228cf57c323385da8352cbf9f9eb1d972aa9ffe8dbe2e61c2ee5",
+        "equity_basis": 96444.88003324048,
+        "execution_policy": "causal_replay_v3",
+        "execution_version": "causal_replay_v3",
+        "fill_model": "next_session_open_proxy_not_actual_broker_fill",
+        "future_split_factors": {},
+        "origin": "prospective",
+        "parent_snapshot": "20261120T225923598167Z",
+        "parent_snapshot_as_of": "2026-11-20",
+        "parent_snapshot_hashes_sha256": "d6ab5cec9ca95fb2242607ea8060b8d7cb493ab87f4a2316c96d4e4bdd427254",
+        "parent_snapshot_retrieved_at_utc": "2026-11-20T22:59:28.767343+00:00",
+        "sells": [],
+        "session": "2026-11-23",
+        "signal_date": "2026-11-20",
+        "signal_price_basis": "prior_session_split_units_adj_close_anchored_at_prior_close",
+        "strategy_version": "momentum_high52_20d_v1"
+      }
+    }
+  ],
+  "corporate_actions": []
+}
