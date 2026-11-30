@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-30T22:31:18.548865+00:00",
+  "hypothesis": "Direction of variance may be informative specifically when the observed stock-risk window coincides with a negative market return. Compare downside emphasis against its exact upside mirror.",
+  "formation": "Keep exact 1073 reference. Apply the existing 1031 directional variance formula only if the active reference core is risk-adjusted and the SPY adjusted close-to-close return over the same 63 sessions used for stock volatility is strictly negative. This uses sign, without a calibrated drawdown threshold. 1109 found no months of earlier transfer support for the fixed 1108 peak drawdown gate. Use t-294 to t-42 long returns and the same trailing 63 daily simple returns as the active core. Center each stock's 63 returns at its own sample mean. Partition sample variance into squared negative and positive centered deviations. Use 1.5 times negative plus 0.5 times positive contribution in the downside arm and reverse those coefficients in the upside control. Replace exactly half of the active rank contribution by this directional risk-adjusted rank on the same finite domain. Keep the first partial period, total core weights, other terms, and unsupported dates exact. No parameter fitting.",
+  "allocation": "Preserve the long-momentum skip, three equal month-end holdings, eligible sets, existing selector, and fixed intramonth units.",
+  "validation": "Verify exact reference orders, independent market-return and variance arithmetic, then shortened-prefix retests. Require better first88 CAGR and Sharpe versus original and reference across all execution paths and better early53 and recent35 same-close CAGR versus original. Report all full and later34 results.",
+  "limitations": "Historical estimated pools, retrospective adjusted prices, previously used validation segment and no independent holdout.",
+  "paths": [
+    [
+      "same_close_zero",
+      "close",
+      0.0
+    ],
+    [
+      "next_open_zero",
+      "open",
+      0.0
+    ],
+    [
+      "next_open_cost",
+      "open",
+      0.0005
+    ]
+  ],
+  "pins": {
+    "work/monthly_market_return_semivariance1110/run.py": "a1bd73e38928beee5b469ec85fdf2ad03657a29f219a8a5f28d44d4c3aee27ad",
+    "work/monthly_overlap_consensus1073/run.py": "7f97f5568631ae96b01d373e12c8756d8d0bfc51d5caa79dc22b88965b23de20",
+    "outputs/monthly_overlap_consensus1073/PLAN.json": "502d5ddd63b7e0a6783fe5aeeb5f7d28b6ca4859716a807664b6eaf15a52b737",
+    "outputs/monthly_overlap_consensus1073/PREPARED.json": "2d26807ce7cfe4a9478ac1bb829b562b9ec00e845f7dd402765de0708f44942d",
+    "outputs/monthly_overlap_consensus1073/ORDERS.json": "c602469e9ca6c8739e8843f05283441a528b11fc12447aebc684facd4c456acb",
+    "outputs/monthly_overlap_consensus1073/RESULTS.json": "7fbb06e4ee98fef5992300dc35634b5afd3b10842ff0a4720b2ffb8788ceb103",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_same_close_zero.json": "638d1b11667838dc17bbdf103d6c5298a2cf3f44600430109a20389c6ec6cc98",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_next_open_zero.json": "c133b85bf4c4059e0da51beef6082b69237c90fd654fc4af26f718e0ab336ac9",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_next_open_cost.json": "2fad711d6ff342ab4d5a77510929e3078a868115ddc15c1c9d1aba4f68a03757"
+  },
+  "related_work": "1098 tested all blocks at 5%. Relative to the exact 1073 comparator it underperformed in 25 of 38 changed periods and lost 51.86% of comparator terminal equity. The equal-weight comparison here separates conditioning from a smaller score change."
+}

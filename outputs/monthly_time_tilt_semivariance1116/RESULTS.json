@@ -1,0 +1,4454 @@
+{
+  "status": "NOT_ADOPTED",
+  "guard": {
+    "recent_day_tilt": false,
+    "older_day_tilt": false
+  },
+  "improves_both_references": {
+    "recent_day_tilt": false,
+    "older_day_tilt": false
+  },
+  "files": {
+    "lower_overlap_reference_same_close_zero.json": "638d1b11667838dc17bbdf103d6c5298a2cf3f44600430109a20389c6ec6cc98",
+    "lower_overlap_reference_next_open_zero.json": "c133b85bf4c4059e0da51beef6082b69237c90fd654fc4af26f718e0ab336ac9",
+    "lower_overlap_reference_next_open_cost.json": "2fad711d6ff342ab4d5a77510929e3078a868115ddc15c1c9d1aba4f68a03757",
+    "spy_only_1110_same_close_zero.json": "4883709256cd150e00efacd0a3ef87b0e7b5e2988dfd2ff2170f6a0cc4a21094",
+    "spy_only_1110_next_open_zero.json": "0308c8a054bd61ee507a751ac4d82025cd043414107ab69cb3b3fa3ce3d9c0d9",
+    "spy_only_1110_next_open_cost.json": "defd464f57313f48168429c3cdb13a1110032bf159ab75707b3b94e4d3c4f154",
+    "recent_day_tilt_same_close_zero.json": "11b46d6a17ad41eab3438b5893c1fce6cee4152fd732dc47cbf633557bcd8b7e",
+    "recent_day_tilt_next_open_zero.json": "90b12d56a0f4e952540e7bd4b84a16143cefcebb1cda02329afecb271dca696c",
+    "recent_day_tilt_next_open_cost.json": "88d47788cc13716ec57d93abe8824d2157b4954b7ada04f7cc09680d8eccce12",
+    "older_day_tilt_same_close_zero.json": "9b3d8336e37102552fd19089d62412c4cf469583b01e3096be6c5d5c5ba76b6d",
+    "older_day_tilt_next_open_zero.json": "ef008980f4aec84fb0ed1f64d8790fabc79635b4c52235e88fed2911c725b548",
+    "older_day_tilt_next_open_cost.json": "d320ae17ddbeadd23c0ea48fd2a503141a6d0803373a2cc8e38ef4e71fb4d450"
+  },
+  "results": {
+    "lower_overlap_reference": {
+      "same_close_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 20647059.031612024,
+          "cagr": 0.6948396547257203,
+          "sharpe": 1.7686137414106773,
+          "max_drawdown": -0.3125870340183099,
+          "trading_sessions": 2540,
+          "total_return": 205.47059031612022,
+          "cost_per_side": 0.0,
+          "execution": "close",
+          "fees_paid": 0.0,
+          "trade_rows": 542,
+          "dollar_turnover": 346151762.8362318,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.016033262602831,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5917469243344027,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1454585409820328,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.366780465399253,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5034082435428622,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.6714335503522089,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.9225567366011673,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5166576178753075,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.8359461628371978,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5682649386103986,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.396948705839673,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 613852.8164476961,
+            "cagr": 0.5143788598591827,
+            "sharpe": 1.5760380971277705,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1102,
+            "total_return": 5.138528164476961
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 479194.93413973163,
+            "cagr": 0.7123852906217722,
+            "sharpe": 1.9364139665431999,
+            "max_drawdown": -0.26943979580801936,
+            "trading_sessions": 734,
+            "total_return": 3.7919493413973164
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 701910.4827255714,
+            "cagr": 0.9970403321940104,
+            "sharpe": 1.9140017939138279,
+            "max_drawdown": -0.3125870340183098,
+            "trading_sessions": 706,
+            "total_return": 6.019104827255714
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2941551.599491425,
+            "cagr": 0.5906451162394619,
+            "sharpe": 1.723393030608096,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1835,
+            "total_return": 28.415515994914248
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4869937973623417,
+              "end": "2020-12-31",
+              "final_equity": 566775.4335716718,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.5107594503553687,
+              "start": "2016-08-17",
+              "total_return": 4.667754335716718,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5670367050970218,
+              "end": "2023-11-30",
+              "final_equity": 2637928.6763038933,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.6711073475082732,
+              "start": "2016-08-17",
+              "total_return": 25.379286763038934,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.016033262602831,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5927923163897924,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.056917301504713746,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3667804653992526,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.503408243542859,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6234126598135292,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.9225567366011693,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5166576178753084,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8359461628371971,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5682649386103993,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.3969487058396752,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6766617372041686,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 309703961.1152186,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 18515897.90580095,
+              "max_drawdown": -0.31258703401830956,
+              "sharpe": 1.7348767578075763,
+              "start": "2016-08-17",
+              "total_return": 184.1589790580095,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9970403321940111,
+              "end": "2026-09-24",
+              "final_equity": 701910.4827255721,
+              "max_drawdown": -0.3125870340183098,
+              "sharpe": 1.9140017939138303,
+              "start": "2023-11-30",
+              "total_return": 6.01910482725572,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6953352334534806,
+              "end": "2023-11-30",
+              "final_equity": 465427.4903342848,
+              "max_drawdown": -0.26943979580801947,
+              "sharpe": 1.903368975881769,
+              "start": "2020-12-31",
+              "total_return": 3.6542749033428477,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.39619596958362124,
+              "end": "2020-12-31",
+              "final_equity": 430297.66155804537,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.2763741175456031,
+              "start": "2016-08-17",
+              "total_return": 3.3029766155804534,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4403593039239708,
+              "end": "2023-11-30",
+              "final_equity": 1427415.803685939,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.3705082696128303,
+              "start": "2016-08-17",
+              "total_return": 13.27415803685939,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04558700046371322,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.41073259351939284,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.030174500279877225,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4015853376223939,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2133882408027739,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5884106659845918,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6865076705293913,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.2594299375689262,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5995330048937535,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3408190772519104,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1961589165699698,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.5192303906061944,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 130216177.50451472,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 6837876.665231189,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.4375610570072106,
+              "start": "2016-08-17",
+              "total_return": 67.37876665231188,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7438009417094031,
+              "end": "2026-09-24",
+              "final_equity": 479038.879040999,
+              "max_drawdown": -0.3125870340183099,
+              "sharpe": 1.6070828740715977,
+              "start": "2023-11-30",
+              "total_return": 3.79038879040999,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.5092814927917175,
+              "end": "2023-11-30",
+              "final_equity": 331727.52984933124,
+              "max_drawdown": -0.2765326306916387,
+              "sharpe": 1.5077550387285101,
+              "start": "2020-12-31",
+              "total_return": 2.3172752984933123,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 10,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 2.60770320892334e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 18351646.911792256,
+          "cagr": 0.6751836313043516,
+          "sharpe": 1.732610508426375,
+          "max_drawdown": -0.32438456504740565,
+          "trading_sessions": 2540,
+          "total_return": 182.51646911792255,
+          "cost_per_side": 0.0,
+          "execution": "open",
+          "fees_paid": 0.0,
+          "trade_rows": 542,
+          "dollar_turnover": 314613913.10082763,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.014752983028060274,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5778651357600413,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1382854577408681,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.35491340035904884,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5123215545961877,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.7210430211667913,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8134152367291307,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5008750877652643,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.796129834774437,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5462509603983361,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.341913449209713,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 602355.6090678484,
+            "cagr": 0.5078445522696398,
+            "sharpe": 1.558316191155543,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1102,
+            "total_return": 5.023556090678484
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 458748.1752289932,
+            "cagr": 0.6869438572133566,
+            "sharpe": 1.8972477080003596,
+            "max_drawdown": -0.27503322610120484,
+            "trading_sessions": 734,
+            "total_return": 3.587481752289932
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 664121.799801533,
+            "cagr": 0.9581952597821815,
+            "sharpe": 1.861078045212792,
+            "max_drawdown": -0.32438456504740554,
+            "trading_sessions": 706,
+            "total_return": 5.64121799801533
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2763295.3649882423,
+            "cagr": 0.5770551001439583,
+            "sharpe": 1.6963252751013456,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1835,
+            "total_return": 26.632953649882424
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4861008725318967,
+              "end": "2020-12-31",
+              "final_equity": 565288.811390743,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.506045284919565,
+              "start": "2016-08-17",
+              "total_return": 4.65288811390743,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5539209925224626,
+              "end": "2023-11-30",
+              "final_equity": 2481241.301062575,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.6453555051491007,
+              "start": "2016-08-17",
+              "total_return": 23.81241301062575,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.014752983028060274,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5906776313888393,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05963507302625137,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3549134003590484,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.5123215545961881,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6467056995539897,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8134152367291323,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5008750877652643,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7961298347744359,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5462509603983345,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.341913449209712,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6574262150568344,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 281885301.6664716,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 16478464.386035718,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.699747546387062,
+              "start": "2016-08-17",
+              "total_return": 163.7846438603572,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9581952597821803,
+              "end": "2026-09-24",
+              "final_equity": 664121.7998015318,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.8610780452127909,
+              "start": "2023-11-30",
+              "total_return": 5.6412179980153185,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6615679847949936,
+              "end": "2023-11-30",
+              "final_equity": 438933.38255857915,
+              "max_drawdown": -0.27503322610120484,
+              "sharpe": 1.8487736232807257,
+              "start": "2020-12-31",
+              "total_return": 3.3893338255857914,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.3907996564858831,
+              "end": "2020-12-31",
+              "final_equity": 423073.0852889416,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.2619981149230621,
+              "start": "2016-08-17",
+              "total_return": 3.2307308528894163,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4247267648124684,
+              "end": "2023-11-30",
+              "final_equity": 1318324.408584343,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.338006918982594,
+              "start": "2016-08-17",
+              "total_return": 12.18324408584343,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.045565394407607096,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4057107748781543,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.032537053862319754,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.38432307624312156,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2061251320250537,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6094809242255483,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5866459089547036,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24594890209279496,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6053514980719708,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.31320385245650906,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1185433981898014,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.4999975468844631,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 118960196.50145534,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 6012029.875431574,
+              "max_drawdown": -0.3243845650474054,
+              "sharpe": 1.3995334602901213,
+              "start": "2016-08-17",
+              "total_return": 59.12029875431574,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7136059629907476,
+              "end": "2026-09-24",
+              "final_equity": 456035.69472611643,
+              "max_drawdown": -0.32438456504740554,
+              "sharpe": 1.5582357346042526,
+              "start": "2023-11-30",
+              "total_return": 3.5603569472611643,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4772089586609767,
+              "end": "2023-11-30",
+              "final_equity": 311606.7777471548,
+              "max_drawdown": -0.27657381313380136,
+              "sharpe": 1.4499035294401061,
+              "start": "2020-12-31",
+              "total_return": 2.116067777471548,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 10,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 1.30385160446167e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_cost": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 17272359.314422302,
+          "cagr": 0.6651635187333751,
+          "sharpe": 1.7143844450422132,
+          "max_drawdown": -0.32505984284346023,
+          "trading_sessions": 2540,
+          "total_return": 171.72359314422303,
+          "cost_per_side": 0.0005,
+          "execution": "open",
+          "fees_paid": 149628.36927754828,
+          "trade_rows": 542,
+          "dollar_turnover": 299256738.5550966,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.01756562770671355,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5682065713197533,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.13287201152399097,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.34627699178244487,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.499276574167102,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.709961284170403,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8029633109428456,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.4932085923478142,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.7863119232373013,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5351593175718576,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.329758256138681,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 587268.0954986777,
+            "cagr": 0.4991221694154069,
+            "sharpe": 1.5383559059759833,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1102,
+            "total_return": 4.872680954986777
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 451303.5557084415,
+            "cagr": 0.6774959110574794,
+            "sharpe": 1.8790562221959253,
+            "max_drawdown": -0.2753025312636831,
+            "trading_sessions": 734,
+            "total_return": 3.5130355570844145
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 651698.1695501809,
+            "cagr": 0.9451136203117754,
+            "sharpe": 1.8442601024257363,
+            "max_drawdown": -0.3250598428434601,
+            "trading_sessions": 706,
+            "total_return": 5.516981695501809
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2650361.796526778,
+            "cagr": 0.5680484042440954,
+            "sharpe": 1.6770551185881386,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1835,
+            "total_return": 25.50361796526778
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4784835333441575,
+              "end": "2020-12-31",
+              "final_equity": 552728.6747473844,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.4884058613749758,
+              "start": "2016-08-17",
+              "total_return": 4.527286747473844,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5457260524396295,
+              "end": "2023-11-30",
+              "final_equity": 2387472.4373951913,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.6275569363529008,
+              "start": "2016-08-17",
+              "total_return": 22.874724373951913,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.01756562770671355,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5845621844226121,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05523798896496035,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.34627699178244464,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.4992765741671028,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6366050730055741,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8029633109428453,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4932085923478138,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7863119232372997,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5351593175718585,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.329758256138681,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6480349008244315,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 268957735.7361074,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 134478.8678680537,
+              "final_equity": 15559114.173019543,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.6824776656471423,
+              "start": "2016-08-17",
+              "total_return": 154.59114173019543,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9451136203117749,
+              "end": "2026-09-24",
+              "final_equity": 651698.1695501806,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.8442601024257346,
+              "start": "2023-11-30",
+              "total_return": 5.516981695501806,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.652436324710542,
+              "end": "2023-11-30",
+              "final_equity": 431942.93085777515,
+              "max_drawdown": -0.275302531263683,
+              "sharpe": 1.8308026327578102,
+              "start": "2020-12-31",
+              "total_return": 3.3194293085777513,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.38380389144887594,
+              "end": "2020-12-31",
+              "final_equity": 413846.8373961219,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.2449927704490806,
+              "start": "2016-08-17",
+              "total_return": 3.138468373961219,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.41781749096392695,
+              "end": "2023-11-30",
+              "final_equity": 1272449.6554882217,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.3217870275177706,
+              "start": "2016-08-17",
+              "total_return": 11.724496554882217,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04734557522895688,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.39853195353645066,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.028256710637990734,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.375041426568578,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.1969214193099922,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6006806302413839,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5801037078228977,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24003966699346035,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5965691123331247,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.30597922565842595,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1082413335293553,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.49225328680084957,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 114195762.24076088,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 57097.88112038044,
+              "final_equity": 5705711.594212048,
+              "max_drawdown": -0.3250598428434601,
+              "sharpe": 1.383754739700933,
+              "start": "2016-08-17",
+              "total_return": 56.057115942120475,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.703371278627118,
+              "end": "2026-09-24",
+              "final_equity": 448403.72030458396,
+              "max_drawdown": -0.32505984284346,
+              "sharpe": 1.5429040368203077,
+              "start": "2023-11-30",
+              "total_return": 3.4840372030458395,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4704454384711021,
+              "end": "2023-11-30",
+              "final_equity": 307468.73976235575,
+              "max_drawdown": -0.27660145334391106,
+              "sharpe": 1.4348823590370121,
+              "start": "2020-12-31",
+              "total_return": 2.0746873976235576,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 10,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 1.862645149230957e-08,
+          "terminal_liquidation": false
+        }
+      }
+    },
+    "spy_only_1110": {
+      "same_close_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 21202582.96364383,
+          "cagr": 0.6992995110941791,
+          "sharpe": 1.7768316748275907,
+          "max_drawdown": -0.3125870340183097,
+          "trading_sessions": 2540,
+          "total_return": 211.0258296364383,
+          "cost_per_side": 0.0,
+          "execution": "close",
+          "fees_paid": 0.0,
+          "trade_rows": 541,
+          "dollar_turnover": 348959035.09295964,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.016033262602831,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5917469243344027,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1454585409820328,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.366780465399253,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5034082435428622,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.6714335503522089,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.9465508541001921,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5279402455394391,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.8359461628371985,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5788635417610342,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.3969487058396743,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 613852.8164476961,
+            "cagr": 0.5143788598591827,
+            "sharpe": 1.5760380971277705,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1102,
+            "total_return": 5.138528164476961
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 488784.726610596,
+            "cagr": 0.7240723752427896,
+            "sharpe": 1.9607544858987873,
+            "max_drawdown": -0.26943979580801936,
+            "trading_sessions": 734,
+            "total_return": 3.88784726610596
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 706654.1140282464,
+            "cagr": 1.0018204412890386,
+            "sharpe": 1.9195887152472697,
+            "max_drawdown": -0.3125870340183098,
+            "trading_sessions": 706,
+            "total_return": 6.066541140282464
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 3000418.810665315,
+            "cagr": 0.5949771080111541,
+            "sharpe": 1.733247483402474,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1835,
+            "total_return": 29.00418810665315
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4869937973623417,
+              "end": "2020-12-31",
+              "final_equity": 566775.4335716718,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.5107594503553687,
+              "start": "2016-08-17",
+              "total_return": 4.667754335716718,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5670367050970218,
+              "end": "2023-11-30",
+              "final_equity": 2637928.6763038933,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.6711073475082732,
+              "start": "2016-08-17",
+              "total_return": 25.379286763038934,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.016033262602831,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5927923163897924,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.056917301504713746,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3667804653992526,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.503408243542859,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6234126598135292,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.9225567366011693,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5166576178753084,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8359461628371971,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5682649386103993,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.3969487058396752,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6766617372041686,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 309703961.1152186,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 18515897.90580095,
+              "max_drawdown": -0.31258703401830956,
+              "sharpe": 1.7348767578075763,
+              "start": "2016-08-17",
+              "total_return": 184.1589790580095,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9970403321940111,
+              "end": "2026-09-24",
+              "final_equity": 701910.4827255721,
+              "max_drawdown": -0.3125870340183098,
+              "sharpe": 1.9140017939138303,
+              "start": "2023-11-30",
+              "total_return": 6.01910482725572,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6953352334534806,
+              "end": "2023-11-30",
+              "final_equity": 465427.4903342848,
+              "max_drawdown": -0.26943979580801947,
+              "sharpe": 1.903368975881769,
+              "start": "2020-12-31",
+              "total_return": 3.6542749033428477,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.39619596958362124,
+              "end": "2020-12-31",
+              "final_equity": 430297.66155804537,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.2763741175456031,
+              "start": "2016-08-17",
+              "total_return": 3.3029766155804534,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4403593039239708,
+              "end": "2023-11-30",
+              "final_equity": 1427415.803685939,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.3705082696128303,
+              "start": "2016-08-17",
+              "total_return": 13.27415803685939,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04558700046371322,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.41073259351939284,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.030174500279877225,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4015853376223939,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2133882408027739,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5884106659845918,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6865076705293913,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.2594299375689262,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5995330048937535,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3408190772519104,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1961589165699698,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.5192303906061944,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 130216177.50451472,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 6837876.665231189,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.4375610570072106,
+              "start": "2016-08-17",
+              "total_return": 67.37876665231188,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7438009417094031,
+              "end": "2026-09-24",
+              "final_equity": 479038.879040999,
+              "max_drawdown": -0.3125870340183099,
+              "sharpe": 1.6070828740715977,
+              "start": "2023-11-30",
+              "total_return": 3.79038879040999,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.5092814927917175,
+              "end": "2023-11-30",
+              "final_equity": 331727.52984933124,
+              "max_drawdown": -0.2765326306916387,
+              "sharpe": 1.5077550387285101,
+              "start": "2020-12-31",
+              "total_return": 2.3172752984933123,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 13,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 1.4901161193847656e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 18661706.906124942,
+          "cagr": 0.6779640165360956,
+          "sharpe": 1.738195310688845,
+          "max_drawdown": -0.32438456504740565,
+          "trading_sessions": 2540,
+          "total_return": 185.61706906124942,
+          "cost_per_side": 0.0,
+          "execution": "open",
+          "fees_paid": 0.0,
+          "trade_rows": 541,
+          "dollar_turnover": 314412969.70716894,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.014752983028060274,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5778651357600413,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1382854577408681,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.35491340035904884,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5123215545961877,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.7210430211667913,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8207954413925882,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5102769892663963,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.796129834774437,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5562535263010633,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.341913449209713,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 602355.6090678484,
+            "cagr": 0.5078445522696398,
+            "sharpe": 1.558316191155543,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1102,
+            "total_return": 5.023556090678484
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 463771.7800491589,
+            "cagr": 0.6932625375379393,
+            "sharpe": 1.9127562394639694,
+            "max_drawdown": -0.27503322610120484,
+            "trading_sessions": 734,
+            "total_return": 3.637717800491589
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 668027.1087901958,
+            "cagr": 0.9622747677441621,
+            "sharpe": 1.8660327501716447,
+            "max_drawdown": -0.32438456504740576,
+            "trading_sessions": 706,
+            "total_return": 5.680271087901958
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2793555.3303999132,
+            "cagr": 0.5794143934731777,
+            "sharpe": 1.702488123624714,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1835,
+            "total_return": 26.935553303999132
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4861008725318967,
+              "end": "2020-12-31",
+              "final_equity": 565288.811390743,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.506045284919565,
+              "start": "2016-08-17",
+              "total_return": 4.65288811390743,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5539209925224626,
+              "end": "2023-11-30",
+              "final_equity": 2481241.301062575,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.6453555051491007,
+              "start": "2016-08-17",
+              "total_return": 23.81241301062575,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.014752983028060274,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5906776313888393,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05963507302625137,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3549134003590484,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.5123215545961881,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6467056995539897,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8134152367291323,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5008750877652643,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7961298347744359,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5462509603983345,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.341913449209712,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6574262150568344,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 281885301.6664716,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 16478464.386035718,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.699747546387062,
+              "start": "2016-08-17",
+              "total_return": 163.7846438603572,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9581952597821803,
+              "end": "2026-09-24",
+              "final_equity": 664121.7998015318,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.8610780452127909,
+              "start": "2023-11-30",
+              "total_return": 5.6412179980153185,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6615679847949936,
+              "end": "2023-11-30",
+              "final_equity": 438933.38255857915,
+              "max_drawdown": -0.27503322610120484,
+              "sharpe": 1.8487736232807257,
+              "start": "2020-12-31",
+              "total_return": 3.3893338255857914,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.3907996564858831,
+              "end": "2020-12-31",
+              "final_equity": 423073.0852889416,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.2619981149230621,
+              "start": "2016-08-17",
+              "total_return": 3.2307308528894163,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4247267648124684,
+              "end": "2023-11-30",
+              "final_equity": 1318324.408584343,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.338006918982594,
+              "start": "2016-08-17",
+              "total_return": 12.18324408584343,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.045565394407607096,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4057107748781543,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.032537053862319754,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.38432307624312156,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2061251320250537,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6094809242255483,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5866459089547036,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24594890209279496,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6053514980719708,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.31320385245650906,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1185433981898014,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.4999975468844631,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 118960196.50145534,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 6012029.875431574,
+              "max_drawdown": -0.3243845650474054,
+              "sharpe": 1.3995334602901213,
+              "start": "2016-08-17",
+              "total_return": 59.12029875431574,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7136059629907476,
+              "end": "2026-09-24",
+              "final_equity": 456035.69472611643,
+              "max_drawdown": -0.32438456504740554,
+              "sharpe": 1.5582357346042526,
+              "start": "2023-11-30",
+              "total_return": 3.5603569472611643,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4772089586609767,
+              "end": "2023-11-30",
+              "final_equity": 311606.7777471548,
+              "max_drawdown": -0.27657381313380136,
+              "sharpe": 1.4499035294401061,
+              "start": "2020-12-31",
+              "total_return": 2.116067777471548,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 13,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 2.2351741790771484e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_cost": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 17570042.97862822,
+          "cagr": 0.6679823341272393,
+          "sharpe": 1.7200773323815455,
+          "max_drawdown": -0.3250598428434601,
+          "trading_sessions": 2540,
+          "total_return": 174.70042978628217,
+          "cost_per_side": 0.0005,
+          "execution": "open",
+          "fees_paid": 149555.2992388549,
+          "trade_rows": 541,
+          "dollar_turnover": 299110598.47770983,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.01756562770671355,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5682065713197533,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.13287201152399097,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.34627699178244487,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.499276574167102,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.709961284170403,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8102986487101176,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5025646637670311,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.7863119232373006,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.545605248477699,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.3297582561386818,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 587268.0954986777,
+            "cagr": 0.4991221694154069,
+            "sharpe": 1.5383559059759833,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1102,
+            "total_return": 4.872680954986777
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 456093.7102884826,
+            "cagr": 0.6835867131537099,
+            "sharpe": 1.8941661085868997,
+            "max_drawdown": -0.2753025312636831,
+            "trading_sessions": 734,
+            "total_return": 3.560937102884826
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 655967.5156201422,
+            "cagr": 0.9496270893031367,
+            "sharpe": 1.8498319763609707,
+            "max_drawdown": -0.32505984284346034,
+            "trading_sessions": 706,
+            "total_return": 5.559675156201422
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2678492.846100428,
+            "cagr": 0.5703224369822184,
+            "sharpe": 1.6830529943064136,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1835,
+            "total_return": 25.78492846100428
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4784835333441575,
+              "end": "2020-12-31",
+              "final_equity": 552728.6747473844,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.4884058613749758,
+              "start": "2016-08-17",
+              "total_return": 4.527286747473844,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5457260524396295,
+              "end": "2023-11-30",
+              "final_equity": 2387472.4373951913,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.6275569363529008,
+              "start": "2016-08-17",
+              "total_return": 22.874724373951913,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.01756562770671355,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5845621844226121,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05523798896496035,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.34627699178244464,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.4992765741671028,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6366050730055741,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8029633109428453,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4932085923478138,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7863119232372997,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5351593175718585,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.329758256138681,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6480349008244315,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 268957735.7361074,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 134478.8678680537,
+              "final_equity": 15559114.173019543,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.6824776656471423,
+              "start": "2016-08-17",
+              "total_return": 154.59114173019543,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9451136203117749,
+              "end": "2026-09-24",
+              "final_equity": 651698.1695501806,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.8442601024257346,
+              "start": "2023-11-30",
+              "total_return": 5.516981695501806,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.652436324710542,
+              "end": "2023-11-30",
+              "final_equity": 431942.93085777515,
+              "max_drawdown": -0.275302531263683,
+              "sharpe": 1.8308026327578102,
+              "start": "2020-12-31",
+              "total_return": 3.3194293085777513,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.38380389144887594,
+              "end": "2020-12-31",
+              "final_equity": 413846.8373961219,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.2449927704490806,
+              "start": "2016-08-17",
+              "total_return": 3.138468373961219,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.41781749096392695,
+              "end": "2023-11-30",
+              "final_equity": 1272449.6554882217,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.3217870275177706,
+              "start": "2016-08-17",
+              "total_return": 11.724496554882217,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04734557522895688,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.39853195353645066,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.028256710637990734,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.375041426568578,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.1969214193099922,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6006806302413839,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5801037078228977,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24003966699346035,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5965691123331247,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.30597922565842595,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1082413335293553,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.49225328680084957,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 114195762.24076088,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 57097.88112038044,
+              "final_equity": 5705711.594212048,
+              "max_drawdown": -0.3250598428434601,
+              "sharpe": 1.383754739700933,
+              "start": "2016-08-17",
+              "total_return": 56.057115942120475,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.703371278627118,
+              "end": "2026-09-24",
+              "final_equity": 448403.72030458396,
+              "max_drawdown": -0.32505984284346,
+              "sharpe": 1.5429040368203077,
+              "start": "2023-11-30",
+              "total_return": 3.4840372030458395,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4704454384711021,
+              "end": "2023-11-30",
+              "final_equity": 307468.73976235575,
+              "max_drawdown": -0.27660145334391106,
+              "sharpe": 1.4348823590370121,
+              "start": "2020-12-31",
+              "total_return": 2.0746873976235576,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 13,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 2.421438694000244e-08,
+          "terminal_liquidation": false
+        }
+      }
+    },
+    "recent_day_tilt": {
+      "same_close_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 21202582.96364383,
+          "cagr": 0.6992995110941791,
+          "sharpe": 1.7768316748275907,
+          "max_drawdown": -0.3125870340183097,
+          "trading_sessions": 2540,
+          "total_return": 211.0258296364383,
+          "cost_per_side": 0.0,
+          "execution": "close",
+          "fees_paid": 0.0,
+          "trade_rows": 541,
+          "dollar_turnover": 348959035.09295964,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.016033262602831,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5917469243344027,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1454585409820328,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.366780465399253,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5034082435428622,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.6714335503522089,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.9465508541001921,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5279402455394391,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.8359461628371985,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5788635417610342,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.3969487058396743,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 613852.8164476961,
+            "cagr": 0.5143788598591827,
+            "sharpe": 1.5760380971277705,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1102,
+            "total_return": 5.138528164476961
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 488784.726610596,
+            "cagr": 0.7240723752427896,
+            "sharpe": 1.9607544858987873,
+            "max_drawdown": -0.26943979580801936,
+            "trading_sessions": 734,
+            "total_return": 3.88784726610596
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 706654.1140282464,
+            "cagr": 1.0018204412890386,
+            "sharpe": 1.9195887152472697,
+            "max_drawdown": -0.3125870340183098,
+            "trading_sessions": 706,
+            "total_return": 6.066541140282464
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 3000418.810665315,
+            "cagr": 0.5949771080111541,
+            "sharpe": 1.733247483402474,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1835,
+            "total_return": 29.00418810665315
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4869937973623417,
+              "end": "2020-12-31",
+              "final_equity": 566775.4335716718,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.5107594503553687,
+              "start": "2016-08-17",
+              "total_return": 4.667754335716718,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5670367050970218,
+              "end": "2023-11-30",
+              "final_equity": 2637928.6763038933,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.6711073475082732,
+              "start": "2016-08-17",
+              "total_return": 25.379286763038934,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.016033262602831,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5927923163897924,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.056917301504713746,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3667804653992526,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.503408243542859,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6234126598135292,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.9225567366011693,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5166576178753084,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8359461628371971,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5682649386103993,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.3969487058396752,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6766617372041686,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 309703961.1152186,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 18515897.90580095,
+              "max_drawdown": -0.31258703401830956,
+              "sharpe": 1.7348767578075763,
+              "start": "2016-08-17",
+              "total_return": 184.1589790580095,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9970403321940111,
+              "end": "2026-09-24",
+              "final_equity": 701910.4827255721,
+              "max_drawdown": -0.3125870340183098,
+              "sharpe": 1.9140017939138303,
+              "start": "2023-11-30",
+              "total_return": 6.01910482725572,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6953352334534806,
+              "end": "2023-11-30",
+              "final_equity": 465427.4903342848,
+              "max_drawdown": -0.26943979580801947,
+              "sharpe": 1.903368975881769,
+              "start": "2020-12-31",
+              "total_return": 3.6542749033428477,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.39619596958362124,
+              "end": "2020-12-31",
+              "final_equity": 430297.66155804537,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.2763741175456031,
+              "start": "2016-08-17",
+              "total_return": 3.3029766155804534,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4403593039239708,
+              "end": "2023-11-30",
+              "final_equity": 1427415.803685939,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.3705082696128303,
+              "start": "2016-08-17",
+              "total_return": 13.27415803685939,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04558700046371322,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.41073259351939284,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.030174500279877225,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4015853376223939,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2133882408027739,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5884106659845918,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6865076705293913,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.2594299375689262,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5995330048937535,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3408190772519104,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1961589165699698,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.5192303906061944,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 130216177.50451472,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 6837876.665231189,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.4375610570072106,
+              "start": "2016-08-17",
+              "total_return": 67.37876665231188,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7438009417094031,
+              "end": "2026-09-24",
+              "final_equity": 479038.879040999,
+              "max_drawdown": -0.3125870340183099,
+              "sharpe": 1.6070828740715977,
+              "start": "2023-11-30",
+              "total_return": 3.79038879040999,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.5092814927917175,
+              "end": "2023-11-30",
+              "final_equity": 331727.52984933124,
+              "max_drawdown": -0.2765326306916387,
+              "sharpe": 1.5077550387285101,
+              "start": "2020-12-31",
+              "total_return": 2.3172752984933123,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 13,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 1.4901161193847656e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 18661706.906124942,
+          "cagr": 0.6779640165360956,
+          "sharpe": 1.738195310688845,
+          "max_drawdown": -0.32438456504740565,
+          "trading_sessions": 2540,
+          "total_return": 185.61706906124942,
+          "cost_per_side": 0.0,
+          "execution": "open",
+          "fees_paid": 0.0,
+          "trade_rows": 541,
+          "dollar_turnover": 314412969.70716894,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.014752983028060274,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5778651357600413,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1382854577408681,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.35491340035904884,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5123215545961877,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.7210430211667913,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8207954413925882,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5102769892663963,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.796129834774437,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5562535263010633,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.341913449209713,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 602355.6090678484,
+            "cagr": 0.5078445522696398,
+            "sharpe": 1.558316191155543,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1102,
+            "total_return": 5.023556090678484
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 463771.7800491589,
+            "cagr": 0.6932625375379393,
+            "sharpe": 1.9127562394639694,
+            "max_drawdown": -0.27503322610120484,
+            "trading_sessions": 734,
+            "total_return": 3.637717800491589
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 668027.1087901958,
+            "cagr": 0.9622747677441621,
+            "sharpe": 1.8660327501716447,
+            "max_drawdown": -0.32438456504740576,
+            "trading_sessions": 706,
+            "total_return": 5.680271087901958
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2793555.3303999132,
+            "cagr": 0.5794143934731777,
+            "sharpe": 1.702488123624714,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1835,
+            "total_return": 26.935553303999132
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4861008725318967,
+              "end": "2020-12-31",
+              "final_equity": 565288.811390743,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.506045284919565,
+              "start": "2016-08-17",
+              "total_return": 4.65288811390743,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5539209925224626,
+              "end": "2023-11-30",
+              "final_equity": 2481241.301062575,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.6453555051491007,
+              "start": "2016-08-17",
+              "total_return": 23.81241301062575,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.014752983028060274,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5906776313888393,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05963507302625137,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3549134003590484,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.5123215545961881,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6467056995539897,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8134152367291323,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5008750877652643,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7961298347744359,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5462509603983345,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.341913449209712,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6574262150568344,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 281885301.6664716,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 16478464.386035718,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.699747546387062,
+              "start": "2016-08-17",
+              "total_return": 163.7846438603572,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9581952597821803,
+              "end": "2026-09-24",
+              "final_equity": 664121.7998015318,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.8610780452127909,
+              "start": "2023-11-30",
+              "total_return": 5.6412179980153185,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6615679847949936,
+              "end": "2023-11-30",
+              "final_equity": 438933.38255857915,
+              "max_drawdown": -0.27503322610120484,
+              "sharpe": 1.8487736232807257,
+              "start": "2020-12-31",
+              "total_return": 3.3893338255857914,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.3907996564858831,
+              "end": "2020-12-31",
+              "final_equity": 423073.0852889416,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.2619981149230621,
+              "start": "2016-08-17",
+              "total_return": 3.2307308528894163,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4247267648124684,
+              "end": "2023-11-30",
+              "final_equity": 1318324.408584343,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.338006918982594,
+              "start": "2016-08-17",
+              "total_return": 12.18324408584343,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.045565394407607096,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4057107748781543,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.032537053862319754,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.38432307624312156,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2061251320250537,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6094809242255483,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5866459089547036,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24594890209279496,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6053514980719708,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.31320385245650906,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1185433981898014,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.4999975468844631,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 118960196.50145534,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 6012029.875431574,
+              "max_drawdown": -0.3243845650474054,
+              "sharpe": 1.3995334602901213,
+              "start": "2016-08-17",
+              "total_return": 59.12029875431574,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7136059629907476,
+              "end": "2026-09-24",
+              "final_equity": 456035.69472611643,
+              "max_drawdown": -0.32438456504740554,
+              "sharpe": 1.5582357346042526,
+              "start": "2023-11-30",
+              "total_return": 3.5603569472611643,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4772089586609767,
+              "end": "2023-11-30",
+              "final_equity": 311606.7777471548,
+              "max_drawdown": -0.27657381313380136,
+              "sharpe": 1.4499035294401061,
+              "start": "2020-12-31",
+              "total_return": 2.116067777471548,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 13,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 2.2351741790771484e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_cost": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 17570042.978628226,
+          "cagr": 0.6679823341272393,
+          "sharpe": 1.7200773323815453,
+          "max_drawdown": -0.3250598428434601,
+          "trading_sessions": 2540,
+          "total_return": 174.70042978628226,
+          "cost_per_side": 0.0005,
+          "execution": "open",
+          "fees_paid": 149555.29923885493,
+          "trade_rows": 541,
+          "dollar_turnover": 299110598.47771,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.01756562770671355,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5682065713197533,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.13287201152399097,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.34627699178244487,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.499276574167102,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.709961284170403,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8102986487101176,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5025646637670311,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.7863119232373006,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5456052484777003,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.3297582561386805,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 587268.0954986777,
+            "cagr": 0.4991221694154069,
+            "sharpe": 1.5383559059759833,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1102,
+            "total_return": 4.872680954986777
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 456093.7102884826,
+            "cagr": 0.6835867131537099,
+            "sharpe": 1.8941661085868997,
+            "max_drawdown": -0.2753025312636831,
+            "trading_sessions": 734,
+            "total_return": 3.560937102884826
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 655967.5156201426,
+            "cagr": 0.9496270893031371,
+            "sharpe": 1.8498319763609719,
+            "max_drawdown": -0.3250598428434601,
+            "trading_sessions": 706,
+            "total_return": 5.5596751562014255
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2678492.846100428,
+            "cagr": 0.5703224369822184,
+            "sharpe": 1.6830529943064136,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1835,
+            "total_return": 25.78492846100428
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4784835333441575,
+              "end": "2020-12-31",
+              "final_equity": 552728.6747473844,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.4884058613749758,
+              "start": "2016-08-17",
+              "total_return": 4.527286747473844,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5457260524396295,
+              "end": "2023-11-30",
+              "final_equity": 2387472.4373951913,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.6275569363529008,
+              "start": "2016-08-17",
+              "total_return": 22.874724373951913,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.01756562770671355,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5845621844226121,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05523798896496035,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.34627699178244464,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.4992765741671028,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6366050730055741,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8029633109428453,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4932085923478138,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7863119232372997,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5351593175718585,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.329758256138681,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6480349008244315,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 268957735.7361074,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 134478.8678680537,
+              "final_equity": 15559114.173019543,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.6824776656471423,
+              "start": "2016-08-17",
+              "total_return": 154.59114173019543,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9451136203117749,
+              "end": "2026-09-24",
+              "final_equity": 651698.1695501806,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.8442601024257346,
+              "start": "2023-11-30",
+              "total_return": 5.516981695501806,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.652436324710542,
+              "end": "2023-11-30",
+              "final_equity": 431942.93085777515,
+              "max_drawdown": -0.275302531263683,
+              "sharpe": 1.8308026327578102,
+              "start": "2020-12-31",
+              "total_return": 3.3194293085777513,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.38380389144887594,
+              "end": "2020-12-31",
+              "final_equity": 413846.8373961219,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.2449927704490806,
+              "start": "2016-08-17",
+              "total_return": 3.138468373961219,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.41781749096392695,
+              "end": "2023-11-30",
+              "final_equity": 1272449.6554882217,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.3217870275177706,
+              "start": "2016-08-17",
+              "total_return": 11.724496554882217,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04734557522895688,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.39853195353645066,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.028256710637990734,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.375041426568578,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.1969214193099922,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6006806302413839,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5801037078228977,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24003966699346035,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5965691123331247,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.30597922565842595,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1082413335293553,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.49225328680084957,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 114195762.24076088,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 57097.88112038044,
+              "final_equity": 5705711.594212048,
+              "max_drawdown": -0.3250598428434601,
+              "sharpe": 1.383754739700933,
+              "start": "2016-08-17",
+              "total_return": 56.057115942120475,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.703371278627118,
+              "end": "2026-09-24",
+              "final_equity": 448403.72030458396,
+              "max_drawdown": -0.32505984284346,
+              "sharpe": 1.5429040368203077,
+              "start": "2023-11-30",
+              "total_return": 3.4840372030458395,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4704454384711021,
+              "end": "2023-11-30",
+              "final_equity": 307468.73976235575,
+              "max_drawdown": -0.27660145334391106,
+              "sharpe": 1.4348823590370121,
+              "start": "2020-12-31",
+              "total_return": 2.0746873976235576,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 13,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 2.2351741790771484e-08,
+          "terminal_liquidation": false
+        }
+      }
+    },
+    "older_day_tilt": {
+      "same_close_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 22076434.525465503,
+          "cagr": 0.7061063040017024,
+          "sharpe": 1.790555662224121,
+          "max_drawdown": -0.3125870340183097,
+          "trading_sessions": 2540,
+          "total_return": 219.76434525465504,
+          "cost_per_side": 0.0,
+          "execution": "close",
+          "fees_paid": 0.0,
+          "trade_rows": 541,
+          "dollar_turnover": 357849023.8417817,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.016033262602831,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5917469243344027,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1454585409820328,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.366780465399253,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5034082435428622,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.6714335503522089,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.9465508541001921,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5279402455394391,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.8359461628371985,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.6439354423986567,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.396948705839674,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 613852.8164476961,
+            "cagr": 0.5143788598591827,
+            "sharpe": 1.5760380971277703,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1102,
+            "total_return": 5.138528164476961
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 488784.726610596,
+            "cagr": 0.7240723752427896,
+            "sharpe": 1.9607544858987873,
+            "max_drawdown": -0.26943979580801936,
+            "trading_sessions": 734,
+            "total_return": 3.88784726610596
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 735778.433563755,
+            "cagr": 1.030724378134623,
+            "sharpe": 1.9591438828559804,
+            "max_drawdown": -0.3125870340183098,
+            "trading_sessions": 706,
+            "total_return": 6.35778433563755
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 3000418.810665315,
+            "cagr": 0.5949771080111541,
+            "sharpe": 1.733247483402474,
+            "max_drawdown": -0.3112599582174368,
+            "trading_sessions": 1835,
+            "total_return": 29.00418810665315
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4869937973623417,
+              "end": "2020-12-31",
+              "final_equity": 566775.4335716718,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.5107594503553687,
+              "start": "2016-08-17",
+              "total_return": 4.667754335716718,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5670367050970218,
+              "end": "2023-11-30",
+              "final_equity": 2637928.6763038933,
+              "max_drawdown": -0.3112599582174369,
+              "sharpe": 1.6711073475082732,
+              "start": "2016-08-17",
+              "total_return": 25.379286763038934,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.016033262602831,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5927923163897924,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.056917301504713746,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3667804653992526,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.503408243542859,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6234126598135292,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.9225567366011693,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5166576178753084,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8359461628371971,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5682649386103993,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.3969487058396752,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6766617372041686,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 309703961.1152186,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 18515897.90580095,
+              "max_drawdown": -0.31258703401830956,
+              "sharpe": 1.7348767578075763,
+              "start": "2016-08-17",
+              "total_return": 184.1589790580095,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9970403321940111,
+              "end": "2026-09-24",
+              "final_equity": 701910.4827255721,
+              "max_drawdown": -0.3125870340183098,
+              "sharpe": 1.9140017939138303,
+              "start": "2023-11-30",
+              "total_return": 6.01910482725572,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6953352334534806,
+              "end": "2023-11-30",
+              "final_equity": 465427.4903342848,
+              "max_drawdown": -0.26943979580801947,
+              "sharpe": 1.903368975881769,
+              "start": "2020-12-31",
+              "total_return": 3.6542749033428477,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.39619596958362124,
+              "end": "2020-12-31",
+              "final_equity": 430297.66155804537,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.2763741175456031,
+              "start": "2016-08-17",
+              "total_return": 3.3029766155804534,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4403593039239708,
+              "end": "2023-11-30",
+              "final_equity": 1427415.803685939,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.3705082696128303,
+              "start": "2016-08-17",
+              "total_return": 13.27415803685939,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04558700046371322,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.41073259351939284,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.030174500279877225,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4015853376223939,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2133882408027739,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5884106659845918,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6865076705293913,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.2594299375689262,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5995330048937535,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3408190772519104,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1961589165699698,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.5192303906061944,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 130216177.50451472,
+              "end": "2026-09-24",
+              "execution": "close",
+              "fees_paid": 0.0,
+              "final_equity": 6837876.665231189,
+              "max_drawdown": -0.3126765190046973,
+              "sharpe": 1.4375610570072106,
+              "start": "2016-08-17",
+              "total_return": 67.37876665231188,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7438009417094031,
+              "end": "2026-09-24",
+              "final_equity": 479038.879040999,
+              "max_drawdown": -0.3125870340183099,
+              "sharpe": 1.6070828740715977,
+              "start": "2023-11-30",
+              "total_return": 3.79038879040999,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.5092814927917175,
+              "end": "2023-11-30",
+              "final_equity": 331727.52984933124,
+              "max_drawdown": -0.2765326306916387,
+              "sharpe": 1.5077550387285101,
+              "start": "2020-12-31",
+              "total_return": 2.3172752984933123,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 14,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 1.4901161193847656e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_zero": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 19296529.350584496,
+          "cagr": 0.6835291235148084,
+          "sharpe": 1.7495622963081678,
+          "max_drawdown": -0.32438456504740576,
+          "trading_sessions": 2540,
+          "total_return": 191.96529350584495,
+          "cost_per_side": 0.0,
+          "execution": "open",
+          "fees_paid": 0.0,
+          "trade_rows": 541,
+          "dollar_turnover": 320844282.7152259,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.014752983028060274,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5778651357600413,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.1382854577408681,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.35491340035904884,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.5123215545961877,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.7210430211667913,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8207954413925882,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5102769892663963,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.796129834774437,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.6091931996511462,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.341913449209713,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 602355.6090678484,
+            "cagr": 0.5078445522696398,
+            "sharpe": 1.5583161911555432,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1102,
+            "total_return": 5.023556090678484
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 463771.7800491589,
+            "cagr": 0.6932625375379393,
+            "sharpe": 1.9127562394639694,
+            "max_drawdown": -0.27503322610120484,
+            "trading_sessions": 734,
+            "total_return": 3.637717800491589
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 690751.6432768162,
+            "cagr": 0.9857129195813781,
+            "sharpe": 1.8986472992925216,
+            "max_drawdown": -0.32438456504740576,
+            "trading_sessions": 706,
+            "total_return": 5.907516432768162
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2793555.3303999132,
+            "cagr": 0.5794143934731777,
+            "sharpe": 1.702488123624714,
+            "max_drawdown": -0.31203402668370817,
+            "trading_sessions": 1835,
+            "total_return": 26.935553303999132
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4861008725318967,
+              "end": "2020-12-31",
+              "final_equity": 565288.811390743,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.506045284919565,
+              "start": "2016-08-17",
+              "total_return": 4.65288811390743,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5539209925224626,
+              "end": "2023-11-30",
+              "final_equity": 2481241.301062575,
+              "max_drawdown": -0.31203402668370817,
+              "sharpe": 1.6453555051491007,
+              "start": "2016-08-17",
+              "total_return": 23.81241301062575,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.014752983028060274,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5906776313888393,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05963507302625137,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.3549134003590484,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.5123215545961881,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6467056995539897,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8134152367291323,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5008750877652643,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7961298347744359,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5462509603983345,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.341913449209712,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6574262150568344,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 281885301.6664716,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 16478464.386035718,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.699747546387062,
+              "start": "2016-08-17",
+              "total_return": 163.7846438603572,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9581952597821803,
+              "end": "2026-09-24",
+              "final_equity": 664121.7998015318,
+              "max_drawdown": -0.324384565047406,
+              "sharpe": 1.8610780452127909,
+              "start": "2023-11-30",
+              "total_return": 5.6412179980153185,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.6615679847949936,
+              "end": "2023-11-30",
+              "final_equity": 438933.38255857915,
+              "max_drawdown": -0.27503322610120484,
+              "sharpe": 1.8487736232807257,
+              "start": "2020-12-31",
+              "total_return": 3.3893338255857914,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.3907996564858831,
+              "end": "2020-12-31",
+              "final_equity": 423073.0852889416,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.2619981149230621,
+              "start": "2016-08-17",
+              "total_return": 3.2307308528894163,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.4247267648124684,
+              "end": "2023-11-30",
+              "final_equity": 1318324.408584343,
+              "max_drawdown": -0.3151191442109378,
+              "sharpe": 1.338006918982594,
+              "start": "2016-08-17",
+              "total_return": 12.18324408584343,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.045565394407607096,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4057107748781543,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.032537053862319754,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.38432307624312156,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.2061251320250537,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6094809242255483,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5866459089547036,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24594890209279496,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6053514980719708,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.31320385245650906,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1185433981898014,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.4999975468844631,
+              "cost_per_side": 0.0,
+              "dollar_turnover": 118960196.50145534,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 0.0,
+              "final_equity": 6012029.875431574,
+              "max_drawdown": -0.3243845650474054,
+              "sharpe": 1.3995334602901213,
+              "start": "2016-08-17",
+              "total_return": 59.12029875431574,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.7136059629907476,
+              "end": "2026-09-24",
+              "final_equity": 456035.69472611643,
+              "max_drawdown": -0.32438456504740554,
+              "sharpe": 1.5582357346042526,
+              "start": "2023-11-30",
+              "total_return": 3.5603569472611643,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4772089586609767,
+              "end": "2023-11-30",
+              "final_equity": 311606.7777471548,
+              "max_drawdown": -0.27657381313380136,
+              "sharpe": 1.4499035294401061,
+              "start": "2020-12-31",
+              "total_return": 2.116067777471548,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 14,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 2.2351741790771484e-08,
+          "terminal_liquidation": false
+        }
+      },
+      "next_open_cost": {
+        "metrics": {
+          "start": "2016-08-17",
+          "end": "2026-09-24",
+          "years": 10.102876855787594,
+          "final_equity": 18167729.872386653,
+          "cagr": 0.6735143360274847,
+          "sharpe": 1.7314324676340347,
+          "max_drawdown": -0.3250598428434601,
+          "trading_sessions": 2540,
+          "total_return": 180.67729872386653,
+          "cost_per_side": 0.0005,
+          "execution": "open",
+          "fees_paid": 152594.540511588,
+          "trade_rows": 541,
+          "dollar_turnover": 305189081.02317625,
+          "annual_returns": [
+            {
+              "year": 2016,
+              "return_": -0.01756562770671355,
+              "partial": true
+            },
+            {
+              "year": 2017,
+              "return_": 0.5682065713197533,
+              "partial": false
+            },
+            {
+              "year": 2018,
+              "return_": 0.13287201152399097,
+              "partial": false
+            },
+            {
+              "year": 2019,
+              "return_": 0.34627699178244487,
+              "partial": false
+            },
+            {
+              "year": 2020,
+              "return_": 1.4992765741671028,
+              "partial": false
+            },
+            {
+              "year": 2021,
+              "return_": 0.7099612841704024,
+              "partial": false
+            },
+            {
+              "year": 2022,
+              "return_": 0.8102986487101167,
+              "partial": false
+            },
+            {
+              "year": 2023,
+              "return_": 0.5025646637670313,
+              "partial": false
+            },
+            {
+              "year": 2024,
+              "return_": 0.7863119232372988,
+              "partial": false
+            },
+            {
+              "year": 2025,
+              "return_": 0.5981826952752427,
+              "partial": false
+            },
+            {
+              "year": 2026,
+              "return_": 1.3297582561386836,
+              "partial": true
+            }
+          ]
+        },
+        "slices": {
+          "early53": {
+            "start": "2016-08-17",
+            "end": "2020-12-31",
+            "years": 4.372437490160647,
+            "final_equity": 587268.0954986779,
+            "cagr": 0.4991221694154071,
+            "sharpe": 1.5383559059759842,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1102,
+            "total_return": 4.872680954986779
+          },
+          "recent35": {
+            "start": "2020-12-31",
+            "end": "2023-11-30",
+            "years": 2.913133055435772,
+            "final_equity": 456093.7102884821,
+            "cagr": 0.6835867131537092,
+            "sharpe": 1.8941661085868995,
+            "max_drawdown": -0.2753025312636832,
+            "trading_sessions": 734,
+            "total_return": 3.5609371028848207
+          },
+          "later34": {
+            "start": "2023-11-30",
+            "end": "2026-09-24",
+            "years": 2.8173063101911744,
+            "final_equity": 678281.814298543,
+            "cagr": 0.9729141724864818,
+            "sharpe": 1.882415348040179,
+            "max_drawdown": -0.3250598428434601,
+            "trading_sessions": 706,
+            "total_return": 5.78281814298543
+          },
+          "first88": {
+            "start": "2016-08-17",
+            "end": "2023-11-30",
+            "years": 7.285570545596419,
+            "final_equity": 2678492.8461004263,
+            "cagr": 0.5703224369822182,
+            "sharpe": 1.6830529943064136,
+            "max_drawdown": -0.3125013875409488,
+            "trading_sessions": 1835,
+            "total_return": 25.784928461004263
+          }
+        },
+        "reference_slices": {
+          "incumbent_local67": {
+            "early53": {
+              "cagr": 0.4784835333441575,
+              "end": "2020-12-31",
+              "final_equity": 552728.6747473844,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.4884058613749758,
+              "start": "2016-08-17",
+              "total_return": 4.527286747473844,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.5457260524396295,
+              "end": "2023-11-30",
+              "final_equity": 2387472.4373951913,
+              "max_drawdown": -0.3125013875409486,
+              "sharpe": 1.6275569363529008,
+              "start": "2016-08-17",
+              "total_return": 22.874724373951913,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.01756562770671355,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5845621844226121,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.05523798896496035,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.34627699178244464,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.4992765741671028,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6366050730055741,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.8029633109428453,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.4932085923478138,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.7863119232372997,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5351593175718585,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.329758256138681,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.6480349008244315,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 268957735.7361074,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 134478.8678680537,
+              "final_equity": 15559114.173019543,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.6824776656471423,
+              "start": "2016-08-17",
+              "total_return": 154.59114173019543,
+              "trade_rows": 532,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.9451136203117749,
+              "end": "2026-09-24",
+              "final_equity": 651698.1695501806,
+              "max_drawdown": -0.3250598428434599,
+              "sharpe": 1.8442601024257346,
+              "start": "2023-11-30",
+              "total_return": 5.516981695501806,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.652436324710542,
+              "end": "2023-11-30",
+              "final_equity": 431942.93085777515,
+              "max_drawdown": -0.275302531263683,
+              "sharpe": 1.8308026327578102,
+              "start": "2020-12-31",
+              "total_return": 3.3194293085777513,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          },
+          "raw_momentum": {
+            "early53": {
+              "cagr": 0.38380389144887594,
+              "end": "2020-12-31",
+              "final_equity": 413846.8373961219,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.2449927704490806,
+              "start": "2016-08-17",
+              "total_return": 3.138468373961219,
+              "trading_sessions": 1102,
+              "years": 4.372437490160647
+            },
+            "first88": {
+              "cagr": 0.41781749096392695,
+              "end": "2023-11-30",
+              "final_equity": 1272449.6554882217,
+              "max_drawdown": -0.3153559223386664,
+              "sharpe": 1.3217870275177706,
+              "start": "2016-08-17",
+              "total_return": 11.724496554882217,
+              "trading_sessions": 1835,
+              "years": 7.285570545596419
+            },
+            "full_period": {
+              "annual_returns": [
+                {
+                  "partial": true,
+                  "return_": -0.04734557522895688,
+                  "year": 2016
+                },
+                {
+                  "partial": false,
+                  "return_": 0.39853195353645066,
+                  "year": 2017
+                },
+                {
+                  "partial": false,
+                  "return_": 0.028256710637990734,
+                  "year": 2018
+                },
+                {
+                  "partial": false,
+                  "return_": 0.375041426568578,
+                  "year": 2019
+                },
+                {
+                  "partial": false,
+                  "return_": 1.1969214193099922,
+                  "year": 2020
+                },
+                {
+                  "partial": false,
+                  "return_": 0.6006806302413839,
+                  "year": 2021
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5801037078228977,
+                  "year": 2022
+                },
+                {
+                  "partial": false,
+                  "return_": 0.24003966699346035,
+                  "year": 2023
+                },
+                {
+                  "partial": false,
+                  "return_": 0.5965691123331247,
+                  "year": 2024
+                },
+                {
+                  "partial": false,
+                  "return_": 0.30597922565842595,
+                  "year": 2025
+                },
+                {
+                  "partial": true,
+                  "return_": 1.1082413335293553,
+                  "year": 2026
+                }
+              ],
+              "cagr": 0.49225328680084957,
+              "cost_per_side": 0.0005,
+              "dollar_turnover": 114195762.24076088,
+              "end": "2026-09-24",
+              "execution": "open",
+              "fees_paid": 57097.88112038044,
+              "final_equity": 5705711.594212048,
+              "max_drawdown": -0.3250598428434601,
+              "sharpe": 1.383754739700933,
+              "start": "2016-08-17",
+              "total_return": 56.057115942120475,
+              "trade_rows": 517,
+              "trading_sessions": 2540,
+              "years": 10.102876855787594
+            },
+            "later34": {
+              "cagr": 0.703371278627118,
+              "end": "2026-09-24",
+              "final_equity": 448403.72030458396,
+              "max_drawdown": -0.32505984284346,
+              "sharpe": 1.5429040368203077,
+              "start": "2023-11-30",
+              "total_return": 3.4840372030458395,
+              "trading_sessions": 706,
+              "years": 2.8173063101911744
+            },
+            "recent35": {
+              "cagr": 0.4704454384711021,
+              "end": "2023-11-30",
+              "final_equity": 307468.73976235575,
+              "max_drawdown": -0.27660145334391106,
+              "sharpe": 1.4348823590370121,
+              "start": "2020-12-31",
+              "total_return": 2.0746873976235576,
+              "trading_sessions": 734,
+              "years": 2.913133055435772
+            }
+          }
+        },
+        "passed": true,
+        "changed_months": 14,
+        "accounting": {
+          "exported_fill_ledger_matches": true,
+          "max_absolute_nav_difference": 3.5390257835388184e-08,
+          "terminal_liquidation": false
+        }
+      }
+    }
+  },
+  "plan_sha256": "c29498c275ce2c27de31d4dff5be137bbf1333a64730e9bd2747bbf878a8f4ee",
+  "prepared_sha256": "523ac822d792bca8ca0b58b2925692502c9ab1c4b9a95d7536249611bc7ee731",
+  "training_sha256": "8f55d9e179147d8cc5add62d9a47a1e535be9c884c67bb1bb1ca196268c241d9"
+}

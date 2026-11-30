@@ -1,0 +1,547 @@
+{
+  "status": "BOUNDARY_ATTRIBUTION_COMPLETE",
+  "plan_sha256": "35c28dbb6e87aea5b7aaac7ed69fd7fe230d791fcb4e657dbc07fd2006e370e6",
+  "cases": {
+    "original": {
+      "swaps": [],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6992995110941791,
+              "first88": 0.5949771080111541,
+              "later34": 1.0018204412890386,
+              "max_drawdown": -0.3125870340183097
+            },
+            "next_open_zero": {
+              "cagr": 0.6779640165360956,
+              "first88": 0.5794143934731777,
+              "later34": 0.9622747677441621,
+              "max_drawdown": -0.32438456504740565
+            },
+            "next_open_cost": {
+              "cagr": 0.6679823341272393,
+              "first88": 0.5703224369822184,
+              "later34": 0.9496270893031367,
+              "max_drawdown": -0.3250598428434601
+            }
+          },
+          "changed_dates_vs_original": [],
+          "same_portfolios_as_all36": false
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.7061063040017024,
+              "first88": 0.5949771080111541,
+              "later34": 1.030724378134623,
+              "max_drawdown": -0.3125870340183097
+            },
+            "next_open_zero": {
+              "cagr": 0.6835291235148084,
+              "first88": 0.5794143934731777,
+              "later34": 0.9857129195813781,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6735143360274847,
+              "first88": 0.5703224369822182,
+              "later34": 0.9729141724864818,
+              "max_drawdown": -0.3250598428434601
+            }
+          },
+          "changed_dates_vs_original": [],
+          "same_portfolios_as_all36": false
+        }
+      },
+      "primary_target_reached": true
+    },
+    "2016-08-31": {
+      "swaps": [
+        "2016-08-31"
+      ],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6966103241629267,
+              "first88": 0.591478026519781,
+              "later34": 1.0018204412890372,
+              "max_drawdown": -0.3125870340183099
+            },
+            "next_open_zero": {
+              "cagr": 0.6755947861214013,
+              "first88": 0.5763227911461388,
+              "later34": 0.9622747677441623,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6656271975222574,
+              "first88": 0.5672486315765966,
+              "later34": 0.9496270893031371,
+              "max_drawdown": -0.32505984284346
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31"
+          ],
+          "same_portfolios_as_all36": false
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.7034063451385977,
+              "first88": 0.591478026519781,
+              "later34": 1.0307243781346225,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6811520353507314,
+              "first88": 0.5763227911461386,
+              "later34": 0.9857129195813787,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6711513884164104,
+              "first88": 0.5672486315765966,
+              "later34": 0.9729141724864812,
+              "max_drawdown": -0.3250598428434601
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31"
+          ],
+          "same_portfolios_as_all36": false
+        }
+      },
+      "primary_target_reached": true
+    },
+    "2016-10-31": {
+      "swaps": [
+        "2016-10-31"
+      ],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6990453223923336,
+              "first88": 0.5946462743467413,
+              "later34": 1.0018204412890377,
+              "max_drawdown": -0.3125870340183099
+            },
+            "next_open_zero": {
+              "cagr": 0.6776039761584347,
+              "first88": 0.5789444689279604,
+              "later34": 0.9622747677441621,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6676783638699615,
+              "first88": 0.5699256159626611,
+              "later34": 0.9496270893031364,
+              "max_drawdown": -0.32505984284346023
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-10-31"
+          ],
+          "same_portfolios_as_all36": false
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.7058510971098078,
+              "first88": 0.5946462743467413,
+              "later34": 1.030724378134622,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6831678890333417,
+              "first88": 0.5789444689279604,
+              "later34": 0.9857129195813779,
+              "max_drawdown": -0.32438456504740554
+            },
+            "next_open_cost": {
+              "cagr": 0.6732093576276108,
+              "first88": 0.5699256159626611,
+              "later34": 0.9729141724864814,
+              "max_drawdown": -0.32505984284346023
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-10-31"
+          ],
+          "same_portfolios_as_all36": false
+        }
+      },
+      "primary_target_reached": true
+    },
+    "2017-04-28": {
+      "swaps": [
+        "2017-04-28"
+      ],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6914206264163465,
+              "first88": 0.5847314258090315,
+              "later34": 1.0018204412890377,
+              "max_drawdown": -0.3125870340183099
+            },
+            "next_open_zero": {
+              "cagr": 0.6700512869004727,
+              "first88": 0.569095699617471,
+              "later34": 0.9622747677441621,
+              "max_drawdown": -0.32438456504740565
+            },
+            "next_open_cost": {
+              "cagr": 0.6602255230350662,
+              "first88": 0.5602049873300885,
+              "later34": 0.9496270893031371,
+              "max_drawdown": -0.3250598428434601
+            }
+          },
+          "changed_dates_vs_original": [
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": false
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6981958592981097,
+              "first88": 0.5847314258090315,
+              "later34": 1.0307243781346225,
+              "max_drawdown": -0.3125870340183099
+            },
+            "next_open_zero": {
+              "cagr": 0.6755901506543713,
+              "first88": 0.569095699617471,
+              "later34": 0.9857129195813783,
+              "max_drawdown": -0.32438456504740565
+            },
+            "next_open_cost": {
+              "cagr": 0.6657317988272926,
+              "first88": 0.5602049873300885,
+              "later34": 0.972914172486482,
+              "max_drawdown": -0.3250598428434601
+            }
+          },
+          "changed_dates_vs_original": [
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": false
+        }
+      },
+      "primary_target_reached": false
+    },
+    "2016-08-31+2016-10-31": {
+      "swaps": [
+        "2016-08-31",
+        "2016-10-31"
+      ],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6963565377215013,
+              "first88": 0.591147918642557,
+              "later34": 1.0018204412890381,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6752352541090005,
+              "first88": 0.5758537864480653,
+              "later34": 0.9622747677441617,
+              "max_drawdown": -0.32438456504740587
+            },
+            "next_open_cost": {
+              "cagr": 0.6653236564610596,
+              "first88": 0.5668525873087211,
+              "later34": 0.9496270893031376,
+              "max_drawdown": -0.3250598428434601
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31",
+            "2016-10-31"
+          ],
+          "same_portfolios_as_all36": false
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.7031515421184358,
+              "first88": 0.591147918642557,
+              "later34": 1.0307243781346225,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6807913109205608,
+              "first88": 0.5758537864480653,
+              "later34": 0.9857129195813785,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6708468406360808,
+              "first88": 0.5668525873087211,
+              "later34": 0.972914172486482,
+              "max_drawdown": -0.32505984284346
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31",
+            "2016-10-31"
+          ],
+          "same_portfolios_as_all36": false
+        }
+      },
+      "primary_target_reached": true
+    },
+    "2016-08-31+2017-04-28": {
+      "swaps": [
+        "2016-08-31",
+        "2017-04-28"
+      ],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6887439080308515,
+              "first88": 0.5812548214283206,
+              "later34": 1.0018204412890381,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6676932290017157,
+              "first88": 0.5660242954715233,
+              "later34": 0.962274767744163,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6578813387941278,
+              "first88": 0.5571509861829427,
+              "later34": 0.9496270893031362,
+              "max_drawdown": -0.32505984284346
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31",
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": false
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6955084189253471,
+              "first88": 0.5812548214283206,
+              "later34": 1.0307243781346225,
+              "max_drawdown": -0.3125870340183099
+            },
+            "next_open_zero": {
+              "cagr": 0.6732242720608084,
+              "first88": 0.5660242954715231,
+              "later34": 0.9857129195813785,
+              "max_drawdown": -0.3243845650474054
+            },
+            "next_open_cost": {
+              "cagr": 0.6633798399046864,
+              "first88": 0.5571509861829425,
+              "later34": 0.9729141724864818,
+              "max_drawdown": -0.32505984284346023
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31",
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": false
+        }
+      },
+      "primary_target_reached": false
+    },
+    "2016-10-31+2017-04-28": {
+      "swaps": [
+        "2016-10-31",
+        "2017-04-28"
+      ],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6911676162727571,
+              "first88": 0.5844027173265853,
+              "later34": 1.0018204412890372,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6696929443555057,
+              "first88": 0.5686288452022574,
+              "later34": 0.9622747677441628,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6599229663658195,
+              "first88": 0.5598107229935361,
+              "later34": 0.9496270893031367,
+              "max_drawdown": -0.32505984284346023
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-10-31",
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": false
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6979418356853588,
+              "first88": 0.5844027173265853,
+              "later34": 1.030724378134622,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6752306196366016,
+              "first88": 0.5686288452022574,
+              "later34": 0.9857129195813779,
+              "max_drawdown": -0.32438456504740565
+            },
+            "next_open_cost": {
+              "cagr": 0.6654282387037318,
+              "first88": 0.5598107229935361,
+              "later34": 0.9729141724864812,
+              "max_drawdown": -0.32505984284346034
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-10-31",
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": false
+        }
+      },
+      "primary_target_reached": false
+    },
+    "2016-08-31+2016-10-31+2017-04-28": {
+      "swaps": [
+        "2016-08-31",
+        "2016-10-31",
+        "2017-04-28"
+      ],
+      "results": {
+        "spy_only_1110": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.6884912982825819,
+              "first88": 0.5809268340708116,
+              "later34": 1.0018204412890377,
+              "max_drawdown": -0.3125870340183099
+            },
+            "next_open_zero": {
+              "cagr": 0.6673353924247241,
+              "first88": 0.5655583548938701,
+              "later34": 0.9622747677441634,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.657579209325021,
+              "first88": 0.5567574935935289,
+              "later34": 0.9496270893031378,
+              "max_drawdown": -0.3250598428434601
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31",
+            "2016-10-31",
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": true
+        },
+        "older_day_tilt": {
+          "paths": {
+            "same_close_zero": {
+              "cagr": 0.695254797311758,
+              "first88": 0.5809268340708116,
+              "later34": 1.0307243781346225,
+              "max_drawdown": -0.3125870340183098
+            },
+            "next_open_zero": {
+              "cagr": 0.6728652486890989,
+              "first88": 0.5655583548938701,
+              "later34": 0.985712919581379,
+              "max_drawdown": -0.32438456504740576
+            },
+            "next_open_cost": {
+              "cagr": 0.6630767083981102,
+              "first88": 0.5567574935935289,
+              "later34": 0.9729141724864823,
+              "max_drawdown": -0.32505984284346023
+            }
+          },
+          "changed_dates_vs_original": [
+            "2016-08-31",
+            "2016-10-31",
+            "2017-04-28"
+          ],
+          "same_portfolios_as_all36": true
+        }
+      },
+      "primary_target_reached": false
+    }
+  },
+  "files": {
+    "original_spy_only_1110_same_close_zero.json": "508152e9b8b49e3730b3683804a28cf3627917104b88d8ace4b54d96122296c5",
+    "original_spy_only_1110_next_open_zero.json": "00b9afb4779fa84b801d90e92c318b98a4df14387461950dc124459ba1301cd1",
+    "original_spy_only_1110_next_open_cost.json": "2436e0f887a7a8156cca3c4fe034e79d7027cc4ae42284b42b868cc1780eace2",
+    "original_older_day_tilt_same_close_zero.json": "1db72bc0b8b64d8c1014870016a59c3c43c1300b9638b4313c887398dfdfde21",
+    "original_older_day_tilt_next_open_zero.json": "8e2cfd8ed7d4a099ea7e1c452c5297d8fb06cb4381ef186bd9dbb81654a09e29",
+    "original_older_day_tilt_next_open_cost.json": "76a1722c67d8ed6fe9e3af1f0ef6c42ca011cd50c3a9c638350f53eec32353a9",
+    "2016-08-31_spy_only_1110_same_close_zero.json": "4dd055048951069e00836ad0978b9fa570f2267673b7b54f0f0257b87c0b4c88",
+    "2016-08-31_spy_only_1110_next_open_zero.json": "1c22c93183521fe462be322cbe5adcb0b333c563a03d311f1388167a28c1a0ff",
+    "2016-08-31_spy_only_1110_next_open_cost.json": "21548bf2e28bea1decc1460108ed2df9e27be0d98dabcc9748ac250250c22bfd",
+    "2016-08-31_older_day_tilt_same_close_zero.json": "e24873e56582c352a3a8b9150fe8edda6a2cdd3392f975fefbbd02f077e95b24",
+    "2016-08-31_older_day_tilt_next_open_zero.json": "d5dd63dc6c268b54e59bd86843f1d9359bcf7f52b7f0d4f043c650c1651c8118",
+    "2016-08-31_older_day_tilt_next_open_cost.json": "0405eefa2ccb183ec8bebd9e0ee0a29a325bf661b17b5cea917ad2b071d23f60",
+    "2016-10-31_spy_only_1110_same_close_zero.json": "27841044a058419a9d8566bbefd37f0aae2eac479214b889ec89e49b5fdaf3d4",
+    "2016-10-31_spy_only_1110_next_open_zero.json": "e04a78e471f8ffc402c3b89a7d66d48aeb23f5fb44adf7b846066310704317c6",
+    "2016-10-31_spy_only_1110_next_open_cost.json": "5559175d7e070c1d3349d1cb4cdba37b1ba755742f385fed463eced2ea1d44df",
+    "2016-10-31_older_day_tilt_same_close_zero.json": "85664ddf415c594e2e821bc553dddac457bb9f4678503bb10e5852c7798297f2",
+    "2016-10-31_older_day_tilt_next_open_zero.json": "53a57c6692acba5eb3d2a1ad40a1f45921ac30e5fd23230b139b3715980e083a",
+    "2016-10-31_older_day_tilt_next_open_cost.json": "2d3c897b121dd81d3c554e9040ff76e9dbc980e1d2212f46f494d5358e577c83",
+    "2017-04-28_spy_only_1110_same_close_zero.json": "f6ac7f78fe62e80b6697f534a717fc80dcc6961b53133b622b731e4be8a3b701",
+    "2017-04-28_spy_only_1110_next_open_zero.json": "7738d7e9a94dfa186638f43b88774527f8c20fde3382f9a0f72787554ca8517a",
+    "2017-04-28_spy_only_1110_next_open_cost.json": "0e226c53d060e2671b66e680e7c6c69b579dae78f1845323f8523528b5288479",
+    "2017-04-28_older_day_tilt_same_close_zero.json": "dfb76d4517d5835a43bcfa9f23c2c6304ed6253850eb54371d583cb1ff609d85",
+    "2017-04-28_older_day_tilt_next_open_zero.json": "47972a57c31c22c906362995312792873275c1ae0965bd00f091d084c7a51543",
+    "2017-04-28_older_day_tilt_next_open_cost.json": "8cad2922a07794fedf7abc0c7cc96824af3c8041206c79a3f9859118c926d14f",
+    "2016-08-31+2016-10-31_spy_only_1110_same_close_zero.json": "7882ea50f46f8b4d3b60715afc48b60050331012156c3cfc3d00516711a1dc93",
+    "2016-08-31+2016-10-31_spy_only_1110_next_open_zero.json": "13306f7696b609f5cbc1bebbdf3700d560e93ef279dd32c406fcc8a9349bd424",
+    "2016-08-31+2016-10-31_spy_only_1110_next_open_cost.json": "0297257817fed0031574ba2cccaafeec44626e007a2f70fe915795cf7dd37f93",
+    "2016-08-31+2016-10-31_older_day_tilt_same_close_zero.json": "081a66da3131bf5c8fb6f9745e6ff5b3686d111e129732da5248c2f6049c74de",
+    "2016-08-31+2016-10-31_older_day_tilt_next_open_zero.json": "ead3f5496442d4371ad71b24563e4aad1d29fd63317319057ce84836c22a3af2",
+    "2016-08-31+2016-10-31_older_day_tilt_next_open_cost.json": "a297afca9905c82a5f3d7d03b4e3aee558ecef7082a7a6a5a9bac085c1f677af",
+    "2016-08-31+2017-04-28_spy_only_1110_same_close_zero.json": "19c8a4ef82d58ff1802792f0df8a3fc767be5c4855e37a6a8d9ac2b5456abfa5",
+    "2016-08-31+2017-04-28_spy_only_1110_next_open_zero.json": "11db9efbb91c4ac77d6c1da1e2116ebbd58c2c5b654d1420370a5e93e1cc73ff",
+    "2016-08-31+2017-04-28_spy_only_1110_next_open_cost.json": "ef48d93c118a782484f5b04f4fbce3f2a2a5042eb929a714ab1ad9c5fa1534cf",
+    "2016-08-31+2017-04-28_older_day_tilt_same_close_zero.json": "699f90834162f57678f57fadd4bc11acf13705036b46fd28b7de3e94b0783522",
+    "2016-08-31+2017-04-28_older_day_tilt_next_open_zero.json": "87e64f3ee283fc903b4c89031b1efafa0752f1b31bcac96f726589ff0b6de25e",
+    "2016-08-31+2017-04-28_older_day_tilt_next_open_cost.json": "2b4aad08b51b2c83c5a0fb753fbb11e4e2b0ab2d520b94f5b3b34740a7b7ea4f",
+    "2016-10-31+2017-04-28_spy_only_1110_same_close_zero.json": "7293b1f73c9756c6d1a4c8c3432f721d81f893043dae4cee8cc706d354739001",
+    "2016-10-31+2017-04-28_spy_only_1110_next_open_zero.json": "0f5e14333a682ec03440e727f5c301e155ff34b71c2c20e1ec911f26cdb3970a",
+    "2016-10-31+2017-04-28_spy_only_1110_next_open_cost.json": "f54254e81c64925ea688a25d29d96be8cff537c41f20a921e65542e19de5d3ed",
+    "2016-10-31+2017-04-28_older_day_tilt_same_close_zero.json": "62af6b865a3cc3809e06ac5d1a5d21339f18a9d4d13fa881323294eb988c50e7",
+    "2016-10-31+2017-04-28_older_day_tilt_next_open_zero.json": "059b37cef3d30bc81f1a0a995174bf5fdeb7ac7ef058416743347284f1ade01d",
+    "2016-10-31+2017-04-28_older_day_tilt_next_open_cost.json": "481310e881e31969020361f53ad91659947a7515d2325fa8ceb3cb9be19ca214",
+    "2016-08-31+2016-10-31+2017-04-28_spy_only_1110_same_close_zero.json": "8f4b038f5fa15ee723f9027e0a6ca1710eb03ccd57218096185286f0cc7c8a0f",
+    "2016-08-31+2016-10-31+2017-04-28_spy_only_1110_next_open_zero.json": "9f13b56085091a22f71b74662da33be66286a016cdbc6be5f6f4e4b53ab582eb",
+    "2016-08-31+2016-10-31+2017-04-28_spy_only_1110_next_open_cost.json": "716b4cfd233cf3837ee5cdc13307681592674e099041dd819f4dc1a5becb7261",
+    "2016-08-31+2016-10-31+2017-04-28_older_day_tilt_same_close_zero.json": "8f7aa38e3f742b6d5496f3cf2d96d252dc9420314d93c419805472c5943da2b1",
+    "2016-08-31+2016-10-31+2017-04-28_older_day_tilt_next_open_zero.json": "6cefd35714cc3030f344a56e918aaafb7f2e50b073d927ac36068c804b4c8042",
+    "2016-08-31+2016-10-31+2017-04-28_older_day_tilt_next_open_cost.json": "33c171879d199921810317af39f093611d6e0e94557ba07740f1c536a1b114a3",
+    "ORDERS.json": "fa429ee6399926a934e442958c8a688af070269cc3ea353d1197b4649e1b57fd",
+    "PREPARED.json": "628aae3ef935413e5ee24e94f4231cb376ab2934560ff2db85cf61729798998c"
+  }
+}

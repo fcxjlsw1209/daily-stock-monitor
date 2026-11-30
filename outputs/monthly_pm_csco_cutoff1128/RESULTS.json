@@ -1,0 +1,26 @@
+{
+  "status": "PAIRWISE_CUTOFF_CONFIRMATION_NOT_POOL_ADMISSION",
+  "plan_sha256": "31a37b51f7c85d0ba0d859403bbd62fe2eb231c374cfb5d7754978308e76ef9c",
+  "cutoff_et": "2017-04-27T16:00:00-04:00",
+  "pm_10q_accepted_et": "2017-04-27T10:32:07-04:00",
+  "pm_proxy_usd_strict_prior_date": 171140378586.51,
+  "pm_usd_same_day_before_close": 171140848657.05,
+  "csco_usd_last_then_available_10q": 169015148336.25,
+  "strict_prior_date_gap": 0.012574199834632132,
+  "same_day_cutoff_gap": 0.012576981067821152,
+  "csco_usd_using_later_10q_for_diagnostic_only": 168751835966.25,
+  "minimum_additional_csco_shares_if_pm_fixed": 62983713.20888889,
+  "minimum_reduction_in_pm_shares_if_csco_fixed": 19291227.16035938,
+  "equal_opposite_move_each_to_tie": 0.006249192545742093,
+  "opposite_1pct_errors_can_reverse": true,
+  "preserved_pair_order": true,
+  "archived_target_cagr_original": 0.7061063040017024,
+  "archived_target_cagr_if_pair_swapped": 0.6981958592981097,
+  "limits": [
+    "The April 27 PM filing was public before the close but shares are dated April 24.",
+    "The last contemporaneously evidenced CSCO share count is from February 16.",
+    "The later May CSCO report is excluded from both comparisons.",
+    "Other issuers around the cutoff and the full historical pool are not certified.",
+    "No returns were recomputed."
+  ]
+}

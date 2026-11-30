@@ -1,0 +1,18 @@
+{
+  "registered_utc": "2026-11-30T22:56:17.439154+00:00",
+  "scope": "Audit the pair driving the threshold change in 1127, with unchanged 4/27 raw closing quotes. Compare a strict prior-day disclosure proxy with the latest evidenced admission by 16:00 ET on 4/27. The latter is a timestamp diagnostic and not a change to the original day-level data gate.",
+  "rules": "Use the 2017 PM proxy share count for the strict-prior-date comparison and PM Form 10-Q only if EDGAR receipt is before the cutoff time. Keep the last available CSCO Form 10-Q count for both. Show later CSCO 10-Q separately as a retrospective cross-check, not a signal input. Compute one-name and equal-opposite break-even share changes. No pool changes or performance recomputation.",
+  "pins": {
+    "work/monthly_pm_csco_cutoff1128/run.py": "c7fb3ec91046cd5164a71edb446dc36c3f724329acb2771b61a63300be818404",
+    "outputs/monthly_pm_csco_cutoff1128/EDGAR_EXTRACT.json": "e4ad15494d8fc5c04ffc9da96666ed7cd0abdb90dc52720ee9d3e857caec8749",
+    "outputs/monthly_boundary_source_audit1125/RESULTS.json": "e55886de882f5ae34c70fbd4cefc5389fd4ee01b409bfacc965ed9959fc90c8a",
+    "outputs/monthly_boundary_source_audit1125/PLAN.json": "d81b8d91b6ccdb24883ee174b9419604775d9ad0a7d1e03dcde544ef436e8f82",
+    "outputs/monthly_boundary_source_audit1125/FILING_EVIDENCE_ERRATUM.json": "3452334d5b53e0af8e4140d6c695428d968d7c19f6cba4e8a486fd749a33487c",
+    "outputs/monthly_boundary_factorial1127/PLAN.json": "35c28dbb6e87aea5b7aaac7ed69fd7fe230d791fcb4e657dbc07fd2006e370e6",
+    "outputs/monthly_boundary_factorial1127/RESULTS.json": "d1f125d1908980aa110758eed48c76bc0e72a42fca9a30e8e629071a8e67e6a3",
+    "outputs/dynamic_top100/registry_sec/0001413329_facts.json": "5388c14226952dd9d1f0d193f5915164425afa76ff09b69203e3b66b609026bc",
+    "outputs/dynamic_top100/registry_sec/0001413329_facts.provenance.json": "8c10586001808fe2cfe8aeee3e95f91e234de35c3c36d97b104d79d82ec52009",
+    "outputs/dynamic_top100/registry_sec/0000858877_facts.json": "f9f6cfb3c04bb8102552f121868831471a474165074ccc7c539f6f80f19d1b99",
+    "outputs/dynamic_top100/registry_sec/0000858877_facts.provenance.json": "efdfa7302a8a3a10641eb82d46ec04462c44c5e69648f9acb212a7f583743f86"
+  }
+}
