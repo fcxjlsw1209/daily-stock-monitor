@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-11-30T22:23:04.818072+00:00",
+  "question": "How much of the fixed 1073 return advantage depends on individual holding changes relative to the original Local67?",
+  "rules": "Use exact frozen orders from both strategies. Detect changed holdings by set equality per signal month, independent of outcomes. For every changed month, replace precisely that 1073 order with the original order and run all three original execution paths. Run original and unchanged 1073 again and verify their complete daily NAV curves against their archives. For same-close zero fees check the counterfactual by dividing out the reverted period's exact candidate-to-original return ratio. Use the actual replay for both next-open paths, including changed turnover. Summarize full CAGR, first88 and later34 CAGR, maximum drawdown and terminal equity for every removal.",
+  "limitations": "These are ex post dependency checks on a repeatedly used sample. Reverted orders are diagnostics only. Replays retain estimated historical pools and retrospective adjusted prices. No revised candidate or adoption decision.",
+  "paths": [
+    [
+      "same_close_zero",
+      "close",
+      0.0
+    ],
+    [
+      "next_open_zero",
+      "open",
+      0.0
+    ],
+    [
+      "next_open_cost",
+      "open",
+      0.0005
+    ]
+  ],
+  "pins": {
+    "work/monthly_overlap_attribution1105/run.py": "12a1bdcb3e829e689bc0f3ed0fe05e589f6bdb100d1d0d46c6fea3cf9b3abe65",
+    "work/monthly_overlap_consensus1073/run.py": "7f97f5568631ae96b01d373e12c8756d8d0bfc51d5caa79dc22b88965b23de20",
+    "outputs/monthly_overlap_consensus1073/PLAN.json": "502d5ddd63b7e0a6783fe5aeeb5f7d28b6ca4859716a807664b6eaf15a52b737",
+    "outputs/monthly_overlap_consensus1073/PREPARED.json": "2d26807ce7cfe4a9478ac1bb829b562b9ec00e845f7dd402765de0708f44942d",
+    "outputs/monthly_overlap_consensus1073/ORDERS.json": "c602469e9ca6c8739e8843f05283441a528b11fc12447aebc684facd4c456acb",
+    "outputs/monthly_overlap_consensus1073/RESULTS.json": "7fbb06e4ee98fef5992300dc35634b5afd3b10842ff0a4720b2ffb8788ceb103",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_same_close_zero.json": "638d1b11667838dc17bbdf103d6c5298a2cf3f44600430109a20389c6ec6cc98",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_next_open_zero.json": "c133b85bf4c4059e0da51beef6082b69237c90fd654fc4af26f718e0ab336ac9",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_next_open_cost.json": "2fad711d6ff342ab4d5a77510929e3078a868115ddc15c1c9d1aba4f68a03757",
+    "outputs/monthly_third_momentum978/execution/prepared/META.json": "4e779acf1e5b2d0dc06e2d27ccd87346e90b636417fb237a042d741cadd90a1d",
+    "outputs/monthly_third_momentum978/execution/prepared/ORDERS.json": "3a2530972328e2a44c9b70d307abd6b6742b9c7851e4a912e9e81f6f8b07bd79",
+    "outputs/monthly_third_momentum978/execution/prepared/COMPLETION.json": "b3d90feb6aa455d04023e1c9621a0c8cad2328f0ea99c562535e5e436e280e89",
+    "outputs/monthly_third_momentum978/execution/full/incumbent_local67_same_close_zero.json": "77ca77c55bdc9571ac5a8675575126522f29ddd683534adcb91378d01b9893be",
+    "outputs/monthly_third_momentum978/execution/full/incumbent_local67_next_open_zero.json": "2f3e33d0b16e863d34e2edeec47cc089c6fed51888cb89de00e9d29dc8b37c5a",
+    "outputs/monthly_third_momentum978/execution/full/incumbent_local67_next_open_cost.json": "a01832bb6c3c0be83d964f257af499beb062df0720e67f281ffb48366f5aeef5",
+    "outputs/monthly_third_momentum978/execution/full/COMPLETION.json": "d53b3461d7d5cb358883a069b2cf1a2a76e7c9e7ea4d83b4a0003194f703d870"
+  }
+}

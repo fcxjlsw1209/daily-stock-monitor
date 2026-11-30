@@ -1,0 +1,677 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "plan_sha256": "c94d1a829872fae5aa32c33fd23c74710a9155a39e7a68d63e916e3dd4e3fbe0",
+  "changed_periods": 10,
+  "results": {
+    "same_close_zero": {
+      "controls": {
+        "original": {
+          "cagr": 0.6766617372041686,
+          "final_equity": 18515897.90580095,
+          "max_drawdown": -0.31258703401830956,
+          "first88_cagr": 0.5670367050970218,
+          "later34_cagr": 0.9970403321940111
+        },
+        "1073": {
+          "cagr": 0.6948396547257203,
+          "final_equity": 20647059.031612024,
+          "max_drawdown": -0.3125870340183099,
+          "first88_cagr": 0.5906451162394619,
+          "later34_cagr": 0.9970403321940104
+        }
+      },
+      "reverted": [
+        {
+          "cagr": 0.6918881196342586,
+          "final_equity": 20286660.660083618,
+          "max_drawdown": -0.3125870340183097,
+          "first88_cagr": 0.5868051464031692,
+          "later34_cagr": 0.9970403321940107,
+          "period_return_ratio": 1.0177652881155326,
+          "signal": "2016-12-30",
+          "through": "2017-01-31",
+          "original": [
+            "BABA",
+            "SMH",
+            "research_equity_FB"
+          ],
+          "reference": [
+            "BABA",
+            "research_equity_FB",
+            "AMZN"
+          ],
+          "impact_on_reference_cagr": 0.002951535091461732
+        },
+        {
+          "cagr": 0.6952379563480469,
+          "final_equity": 20696133.01331974,
+          "max_drawdown": -0.3125870340183099,
+          "first88_cagr": 0.5911635078671931,
+          "later34_cagr": 0.9970403321940116,
+          "period_return_ratio": 0.9976288332860974,
+          "signal": "2017-05-31",
+          "through": "2017-06-30",
+          "original": [
+            "BAC",
+            "AAPL",
+            "BABA"
+          ],
+          "reference": [
+            "BAC",
+            "AMZN",
+            "JPM"
+          ],
+          "impact_on_reference_cagr": -0.00039830162232656896
+        },
+        {
+          "cagr": 0.6976061099678608,
+          "final_equity": 20990084.998868473,
+          "max_drawdown": -0.3125870340183098,
+          "first88_cagr": 0.5942466444011816,
+          "later34_cagr": 0.9970403321940113,
+          "period_return_ratio": 0.9836577142362755,
+          "signal": "2017-06-30",
+          "through": "2017-07-31",
+          "original": [
+            "BABA",
+            "BAC",
+            "AAPL"
+          ],
+          "reference": [
+            "AAPL",
+            "BAC",
+            "SMH"
+          ],
+          "impact_on_reference_cagr": -0.0027664552421404753
+        },
+        {
+          "cagr": 0.694027559248074,
+          "final_equity": 20547326.970805608,
+          "max_drawdown": -0.3125870340183098,
+          "first88_cagr": 0.5895883157092321,
+          "later34_cagr": 0.9970403321940109,
+          "period_return_ratio": 1.0048537729967577,
+          "signal": "2017-08-31",
+          "through": "2017-09-29",
+          "original": [
+            "BABA",
+            "BAC",
+            "C"
+          ],
+          "reference": [
+            "BAC",
+            "C",
+            "HSBC"
+          ],
+          "impact_on_reference_cagr": 0.0008120954776462685
+        },
+        {
+          "cagr": 0.6955538889519819,
+          "final_equity": 20735133.17930823,
+          "max_drawdown": -0.3125870340183098,
+          "first88_cagr": 0.5915747292878741,
+          "later34_cagr": 0.9970403321940107,
+          "period_return_ratio": 0.9957524194836601,
+          "signal": "2017-09-29",
+          "through": "2017-10-31",
+          "original": [
+            "BABA",
+            "BAC",
+            "C"
+          ],
+          "reference": [
+            "BABA",
+            "HSBC",
+            "BAC"
+          ],
+          "impact_on_reference_cagr": -0.0007142342262616008
+        },
+        {
+          "cagr": 0.681979147439546,
+          "final_equity": 19117794.401560567,
+          "max_drawdown": -0.3125870340183099,
+          "first88_cagr": 0.5739324537882318,
+          "later34_cagr": 0.9970403321940107,
+          "period_return_ratio": 1.0799916872171544,
+          "signal": "2018-01-31",
+          "through": "2018-02-28",
+          "original": [
+            "BABA",
+            "WMT",
+            "AMZN"
+          ],
+          "reference": [
+            "BABA",
+            "AMZN",
+            "AAPL"
+          ],
+          "impact_on_reference_cagr": 0.012860507286174272
+        },
+        {
+          "cagr": 0.6940992462726243,
+          "final_equity": 20556113.23228789,
+          "max_drawdown": -0.3125870340183098,
+          "first88_cagr": 0.5896815959783375,
+          "later34_cagr": 0.9970403321940109,
+          "period_return_ratio": 1.0044242702059698,
+          "signal": "2018-06-29",
+          "through": "2018-07-31",
+          "original": [
+            "AMZN",
+            "MA",
+            "BA"
+          ],
+          "reference": [
+            "AMZN",
+            "MA",
+            "MSFT"
+          ],
+          "impact_on_reference_cagr": 0.0007404084530959754
+        },
+        {
+          "cagr": 0.6921675449342906,
+          "final_equity": 20320535.417196482,
+          "max_drawdown": -0.3125870340183097,
+          "first88_cagr": 0.5871685699348843,
+          "later34_cagr": 0.9970403321940107,
+          "period_return_ratio": 1.0160686521152993,
+          "signal": "2018-07-31",
+          "through": "2018-08-31",
+          "original": [
+            "INTC",
+            "AMZN",
+            "BA"
+          ],
+          "reference": [
+            "BA",
+            "AMZN",
+            "MSFT"
+          ],
+          "impact_on_reference_cagr": 0.002672109791429733
+        },
+        {
+          "cagr": 0.6976704532491085,
+          "final_equity": 20998123.969699465,
+          "max_drawdown": -0.3125870340183099,
+          "first88_cagr": 0.5943304371544096,
+          "later34_cagr": 0.9970403321940111,
+          "period_return_ratio": 0.9832811284191874,
+          "signal": "2018-09-28",
+          "through": "2018-10-31",
+          "original": [
+            "AMZN",
+            "BA",
+            "MSFT"
+          ],
+          "reference": [
+            "AMZN",
+            "BA",
+            "MA"
+          ],
+          "impact_on_reference_cagr": -0.0028307985233881894
+        },
+        {
+          "cagr": 0.689956359790872,
+          "final_equity": 20053861.556609925,
+          "max_drawdown": -0.3125870340183098,
+          "first88_cagr": 0.5842933138948434,
+          "later34_cagr": 0.9970403321940098,
+          "period_return_ratio": 1.0295802119371158,
+          "signal": "2020-12-31",
+          "through": "2021-01-29",
+          "original": [
+            "TSLA",
+            "TSM",
+            "NVDA"
+          ],
+          "reference": [
+            "TSLA",
+            "TSM",
+            "BABA"
+          ],
+          "impact_on_reference_cagr": 0.004883294934848292
+        }
+      ]
+    },
+    "next_open_zero": {
+      "controls": {
+        "original": {
+          "cagr": 0.6574262150568344,
+          "final_equity": 16478464.386035718,
+          "max_drawdown": -0.324384565047406,
+          "first88_cagr": 0.5539209925224626,
+          "later34_cagr": 0.9581952597821803
+        },
+        "1073": {
+          "cagr": 0.6751836313043516,
+          "final_equity": 18351646.911792256,
+          "max_drawdown": -0.32438456504740565,
+          "first88_cagr": 0.5770551001439583,
+          "later34_cagr": 0.9581952597821815
+        }
+      },
+      "reverted": [
+        {
+          "cagr": 0.6722095410579192,
+          "final_equity": 18025130.400130402,
+          "max_drawdown": -0.32438456504740587,
+          "first88_cagr": 0.5731738563593589,
+          "later34_cagr": 0.9581952597821817,
+          "signal": "2016-12-30",
+          "through": "2017-01-31",
+          "original": [
+            "BABA",
+            "SMH",
+            "research_equity_FB"
+          ],
+          "reference": [
+            "BABA",
+            "research_equity_FB",
+            "AMZN"
+          ],
+          "impact_on_reference_cagr": 0.0029740902464323593
+        },
+        {
+          "cagr": 0.675672135483897,
+          "final_equity": 18405784.94303835,
+          "max_drawdown": -0.32438456504740565,
+          "first88_cagr": 0.5776928622431443,
+          "later34_cagr": 0.9581952597821808,
+          "signal": "2017-05-31",
+          "through": "2017-06-30",
+          "original": [
+            "BAC",
+            "AAPL",
+            "BABA"
+          ],
+          "reference": [
+            "BAC",
+            "AMZN",
+            "JPM"
+          ],
+          "impact_on_reference_cagr": -0.0004885041795454903
+        },
+        {
+          "cagr": 0.6782269270074137,
+          "final_equity": 18691268.741687,
+          "max_drawdown": -0.32438456504740576,
+          "first88_cagr": 0.5810294176119923,
+          "later34_cagr": 0.9581952597821817,
+          "signal": "2017-06-30",
+          "through": "2017-07-31",
+          "original": [
+            "BABA",
+            "BAC",
+            "AAPL"
+          ],
+          "reference": [
+            "AAPL",
+            "BAC",
+            "SMH"
+          ],
+          "impact_on_reference_cagr": -0.0030432957030621655
+        },
+        {
+          "cagr": 0.675551371811854,
+          "final_equity": 18392388.046190605,
+          "max_drawdown": -0.3243845650474054,
+          "first88_cagr": 0.577535193660798,
+          "later34_cagr": 0.958195259782181,
+          "signal": "2017-08-31",
+          "through": "2017-09-29",
+          "original": [
+            "BABA",
+            "BAC",
+            "C"
+          ],
+          "reference": [
+            "BAC",
+            "C",
+            "HSBC"
+          ],
+          "impact_on_reference_cagr": -0.00036774050750243426
+        },
+        {
+          "cagr": 0.675604734756541,
+          "final_equity": 18398306.771347493,
+          "max_drawdown": -0.32438456504740576,
+          "first88_cagr": 0.577604863572786,
+          "later34_cagr": 0.958195259782181,
+          "signal": "2017-09-29",
+          "through": "2017-10-31",
+          "original": [
+            "BABA",
+            "BAC",
+            "C"
+          ],
+          "reference": [
+            "BABA",
+            "HSBC",
+            "BAC"
+          ],
+          "impact_on_reference_cagr": -0.0004211034521894863
+        },
+        {
+          "cagr": 0.6628844558425939,
+          "final_equity": 17035007.630417973,
+          "max_drawdown": -0.32438456504740576,
+          "first88_cagr": 0.5610217579960535,
+          "later34_cagr": 0.9581952597821817,
+          "signal": "2018-01-31",
+          "through": "2018-02-28",
+          "original": [
+            "BABA",
+            "WMT",
+            "AMZN"
+          ],
+          "reference": [
+            "BABA",
+            "AMZN",
+            "AAPL"
+          ],
+          "impact_on_reference_cagr": 0.012299175461757628
+        },
+        {
+          "cagr": 0.674654287216897,
+          "final_equity": 18293144.842975225,
+          "max_drawdown": -0.32438456504740576,
+          "first88_cagr": 0.5763641010653324,
+          "later34_cagr": 0.9581952597821812,
+          "signal": "2018-06-29",
+          "through": "2018-07-31",
+          "original": [
+            "AMZN",
+            "MA",
+            "BA"
+          ],
+          "reference": [
+            "AMZN",
+            "MA",
+            "MSFT"
+          ],
+          "impact_on_reference_cagr": 0.0005293440874545308
+        },
+        {
+          "cagr": 0.6732445153592126,
+          "final_equity": 18138158.4084972,
+          "max_drawdown": -0.32438456504740576,
+          "first88_cagr": 0.5745242147365011,
+          "later34_cagr": 0.9581952597821815,
+          "signal": "2018-07-31",
+          "through": "2018-08-31",
+          "original": [
+            "INTC",
+            "AMZN",
+            "BA"
+          ],
+          "reference": [
+            "BA",
+            "AMZN",
+            "MSFT"
+          ],
+          "impact_on_reference_cagr": 0.0019391159451389584
+        },
+        {
+          "cagr": 0.6781284913632728,
+          "final_equity": 18680195.631890196,
+          "max_drawdown": -0.32438456504740587,
+          "first88_cagr": 0.5809008243480789,
+          "later34_cagr": 0.958195259782181,
+          "signal": "2018-09-28",
+          "through": "2018-10-31",
+          "original": [
+            "AMZN",
+            "BA",
+            "MSFT"
+          ],
+          "reference": [
+            "AMZN",
+            "BA",
+            "MA"
+          ],
+          "impact_on_reference_cagr": -0.0029448600589212504
+        },
+        {
+          "cagr": 0.6678783581872303,
+          "final_equity": 17558980.916911047,
+          "max_drawdown": -0.32438456504740576,
+          "first88_cagr": 0.5675263545928355,
+          "later34_cagr": 0.9581952597821806,
+          "signal": "2020-12-31",
+          "through": "2021-01-29",
+          "original": [
+            "TSLA",
+            "TSM",
+            "NVDA"
+          ],
+          "reference": [
+            "TSLA",
+            "TSM",
+            "BABA"
+          ],
+          "impact_on_reference_cagr": 0.007305273117121258
+        }
+      ]
+    },
+    "next_open_cost": {
+      "controls": {
+        "original": {
+          "cagr": 0.6480349008244315,
+          "final_equity": 15559114.173019543,
+          "max_drawdown": -0.3250598428434599,
+          "first88_cagr": 0.5457260524396295,
+          "later34_cagr": 0.9451136203117749
+        },
+        "1073": {
+          "cagr": 0.6651635187333751,
+          "final_equity": 17272359.314422302,
+          "max_drawdown": -0.32505984284346023,
+          "first88_cagr": 0.5680484042440954,
+          "later34_cagr": 0.9451136203117754
+        }
+      },
+      "reverted": [
+        {
+          "cagr": 0.6622620433433624,
+          "final_equity": 16970699.79641131,
+          "max_drawdown": -0.32505984284346,
+          "first88_cagr": 0.5642608699920488,
+          "later34_cagr": 0.9451136203117763,
+          "signal": "2016-12-30",
+          "through": "2017-01-31",
+          "original": [
+            "BABA",
+            "SMH",
+            "research_equity_FB"
+          ],
+          "reference": [
+            "BABA",
+            "research_equity_FB",
+            "AMZN"
+          ],
+          "impact_on_reference_cagr": 0.002901475390012731
+        },
+        {
+          "cagr": 0.6657529744811503,
+          "final_equity": 17334230.846862793,
+          "max_drawdown": -0.32505984284346,
+          "first88_cagr": 0.5688181813621636,
+          "later34_cagr": 0.9451136203117758,
+          "signal": "2017-05-31",
+          "through": "2017-06-30",
+          "original": [
+            "BAC",
+            "AAPL",
+            "BABA"
+          ],
+          "reference": [
+            "BAC",
+            "AMZN",
+            "JPM"
+          ],
+          "impact_on_reference_cagr": -0.0005894557477752471
+        },
+        {
+          "cagr": 0.6682420281062231,
+          "final_equity": 17597699.40687084,
+          "max_drawdown": -0.32505984284346023,
+          "first88_cagr": 0.5720698267526847,
+          "later34_cagr": 0.9451136203117763,
+          "signal": "2017-06-30",
+          "through": "2017-07-31",
+          "original": [
+            "BABA",
+            "BAC",
+            "AAPL"
+          ],
+          "reference": [
+            "AAPL",
+            "BAC",
+            "SMH"
+          ],
+          "impact_on_reference_cagr": -0.0030785093728480373
+        },
+        {
+          "cagr": 0.6655842427249914,
+          "final_equity": 17316499.748144086,
+          "max_drawdown": -0.3250598428434601,
+          "first88_cagr": 0.5685978218365946,
+          "later34_cagr": 0.9451136203117749,
+          "signal": "2017-08-31",
+          "through": "2017-09-29",
+          "original": [
+            "BABA",
+            "BAC",
+            "C"
+          ],
+          "reference": [
+            "BAC",
+            "C",
+            "HSBC"
+          ],
+          "impact_on_reference_cagr": -0.0004207239916163008
+        },
+        {
+          "cagr": 0.6655842174979494,
+          "final_equity": 17316497.09839428,
+          "max_drawdown": -0.32505984284346034,
+          "first88_cagr": 0.5685977888913427,
+          "later34_cagr": 0.9451136203117763,
+          "signal": "2017-09-29",
+          "through": "2017-10-31",
+          "original": [
+            "BABA",
+            "BAC",
+            "C"
+          ],
+          "reference": [
+            "BABA",
+            "HSBC",
+            "BAC"
+          ],
+          "impact_on_reference_cagr": -0.0004206987645742899
+        },
+        {
+          "cagr": 0.6529865360059146,
+          "final_equity": 16037919.247598194,
+          "max_drawdown": -0.32505984284346023,
+          "first88_cagr": 0.5521699454317701,
+          "later34_cagr": 0.9451136203117758,
+          "signal": "2018-01-31",
+          "through": "2018-02-28",
+          "original": [
+            "BABA",
+            "WMT",
+            "AMZN"
+          ],
+          "reference": [
+            "BABA",
+            "AMZN",
+            "AAPL"
+          ],
+          "impact_on_reference_cagr": 0.012176982727460484
+        },
+        {
+          "cagr": 0.6646888077125612,
+          "final_equity": 17222676.555609666,
+          "max_drawdown": -0.32505984284346034,
+          "first88_cagr": 0.5674285501948018,
+          "later34_cagr": 0.9451136203117754,
+          "signal": "2018-06-29",
+          "through": "2018-07-31",
+          "original": [
+            "AMZN",
+            "MA",
+            "BA"
+          ],
+          "reference": [
+            "AMZN",
+            "MA",
+            "MSFT"
+          ],
+          "impact_on_reference_cagr": 0.0004747110208138672
+        },
+        {
+          "cagr": 0.6631817214192202,
+          "final_equity": 17065798.597135577,
+          "max_drawdown": -0.3250598428434597,
+          "first88_cagr": 0.565461124840053,
+          "later34_cagr": 0.9451136203117763,
+          "signal": "2018-07-31",
+          "through": "2018-08-31",
+          "original": [
+            "INTC",
+            "AMZN",
+            "BA"
+          ],
+          "reference": [
+            "BA",
+            "AMZN",
+            "MSFT"
+          ],
+          "impact_on_reference_cagr": 0.0019817973141549317
+        },
+        {
+          "cagr": 0.6680900562146395,
+          "final_equity": 17581510.21746583,
+          "max_drawdown": -0.32505984284346,
+          "first88_cagr": 0.5718712401779216,
+          "later34_cagr": 0.9451136203117763,
+          "signal": "2018-09-28",
+          "through": "2018-10-31",
+          "original": [
+            "AMZN",
+            "BA",
+            "MSFT"
+          ],
+          "reference": [
+            "AMZN",
+            "BA",
+            "MA"
+          ],
+          "impact_on_reference_cagr": -0.0029265374812643685
+        },
+        {
+          "cagr": 0.6579523316462323,
+          "final_equity": 16531386.493041575,
+          "max_drawdown": -0.32505984284346,
+          "first88_cagr": 0.5586397672185508,
+          "later34_cagr": 0.9451136203117758,
+          "signal": "2020-12-31",
+          "through": "2021-01-29",
+          "original": [
+            "TSLA",
+            "TSM",
+            "NVDA"
+          ],
+          "reference": [
+            "TSLA",
+            "TSM",
+            "BABA"
+          ],
+          "impact_on_reference_cagr": 0.007211187087142745
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-11-21T08:32:32.307077+00:00",
+  "hypothesis": "Reducing baseline auxiliary overlap with momentum may be useful when both current and historical descriptions identify positive overlap. Apply two fixed strengths of adjustment only under positive consensus.",
+  "formation": "Keep 1061 as unchanged joint reference, including both existing score deltas. Add overlap treatment using only untouched baseline auxiliary score and weighted core. Authenticate the already registered 1052 monthly eligible-only slope and median of 12 preceding complete monthly slopes. Read only dated entries through the current decision; replicate relevant slope arithmetic and prior-window cutoffs. No outcomes enter the two slope estimates.",
+  "arms": "Require both slope estimates strictly positive and original current eligible support. Low estimate arm subtracts half of the smaller slope times centered original core from eligible pre-scores. Mean estimate uses half their arithmetic mean with the same mask. No adjustment when either lacks support or is nonpositive. Common center is current eligible core mean. All adjustments add independently from original inputs.",
+  "allocation": "Preserve original core, all other regime inputs, original eligibility and selectors, initial partial month, three equal holdings, fixed intramonth amounts. No search over estimates, thresholds or calendar segments.",
+  "validation": "Replicate joint orders exactly and verify adjusted inputs against pinned 1052 features. Verify original eligibility, neutral mean and physically truncated price prefixes. Both arms need better first88 CAGR and Sharpe compared with original and joint reference across all paths, and better early53/recent35 same-close CAGR over original. Always report the full and last34 paths.",
+  "related_work": "1051 and 1052 estimates are separately fixed; this is a predeclared conditional follow-up on the same historical sample, with 1061 fixed reference.",
+  "limitations": "Frozen historical proxy pool and retrospective adjusted prices. Historical segments reused in prior research.",
+  "paths": [
+    [
+      "same_close_zero",
+      "close",
+      0.0
+    ],
+    [
+      "next_open_zero",
+      "open",
+      0.0
+    ],
+    [
+      "next_open_cost",
+      "open",
+      0.0005
+    ]
+  ],
+  "pins": {
+    "work/monthly_overlap_consensus1073/run.py": "7f97f5568631ae96b01d373e12c8756d8d0bfc51d5caa79dc22b88965b23de20",
+    "work/monthly_early_revenue1003/run.py": "b7fa823cc5ca9e9f00fd7561041ffe96fae54a6686bf51df8e69dce78dc96424",
+    "outputs/monthly_early_revenue1003/PLAN.json": "ccc1bdfa4b566ebe2676874fbe87e763d7ba2b56e1287d8ff72988e6309050ce",
+    "work/monthly_neutral_funding341_failure/audit.py": "88e1e2f1b22b4105e23374c5c5ba6ea6bae8541914bbd9ad55e7c85bdbd97374",
+    "work/monthly_deterministic_execution_v1/engine.py": "a8435a0ecdda91eb6e1e735097e33df406441b77b5766fa51681ea6798be27ca",
+    "outputs/monthly_range_inputs_rebuild_v2/v0_original/PRICES.npz": "1d73e9534277e94e8d07175329b12fafebea70fd630d596c05771d3efc14eec0",
+    "outputs/monthly_headroom977/CHOICES.json": "e2926b50bd04da4d87c93d313512de3db940051d529cd0128f570201f40857e7",
+    "work/monthly_calm_aux_joint1061/run.py": "13409d4890b3811bfc03df72d11c31e129d3b26d05c83a3f7a7113ecc1f68ec1",
+    "outputs/monthly_calm_aux_joint1061/PLAN.json": "bbb3268b3b99b83228b16dc7794a9db40ca7e1ad7bc0a5a8c740a9ec30668477",
+    "outputs/monthly_calm_aux_joint1061/RESULTS.json": "404b4adb1a1bbfc26c09bf99df91fd7e4491c35bd42e6cc65509fdce55b54e6a",
+    "outputs/monthly_reference_price976/execution/prepared/SCORES.json": "4cc8cec4465f1b36fa0e377abcf6d2b44195093692f71a86f19aa65a0354a4af",
+    "outputs/monthly_reference_price976/execution/prepared/META.json": "4e779acf1e5b2d0dc06e2d27ccd87346e90b636417fb237a042d741cadd90a1d",
+    "outputs/monthly_reference_price976/execution/prepared/COMPLETION.json": "098d74eb17d159c7583a79b9ba32e766b18ca697a90b5caafbc501f41413ff65",
+    "outputs/monthly_third_momentum978/execution/prepared/ORDERS.json": "3a2530972328e2a44c9b70d307abd6b6742b9c7851e4a912e9e81f6f8b07bd79",
+    "outputs/monthly_third_momentum978/execution/prepared/META.json": "4e779acf1e5b2d0dc06e2d27ccd87346e90b636417fb237a042d741cadd90a1d",
+    "outputs/monthly_third_momentum978/execution/prepared/COMPLETION.json": "b3d90feb6aa455d04023e1c9621a0c8cad2328f0ea99c562535e5e436e280e89",
+    "outputs/monthly_third_momentum978/execution/full/raw_momentum_same_close_zero.json": "a484cb5da9ad6ea035c9f6fba193cccaa448b616de22784eb2cdd6cd2dc40a78",
+    "outputs/monthly_third_momentum978/execution/full/incumbent_local67_same_close_zero.json": "77ca77c55bdc9571ac5a8675575126522f29ddd683534adcb91378d01b9893be",
+    "outputs/monthly_third_momentum978/execution/full/raw_momentum_next_open_zero.json": "8ad573d2595a09877387264f7201a766cf1082bf469683f9f8a4d1b5f9954268",
+    "outputs/monthly_third_momentum978/execution/full/incumbent_local67_next_open_zero.json": "2f3e33d0b16e863d34e2edeec47cc089c6fed51888cb89de00e9d29dc8b37c5a",
+    "outputs/monthly_third_momentum978/execution/full/raw_momentum_next_open_cost.json": "14ee62d9f4e34eba7c5783c48aa614b9b414a305e8079b1289c8e32cfa95bd1d",
+    "outputs/monthly_third_momentum978/execution/full/incumbent_local67_next_open_cost.json": "a01832bb6c3c0be83d964f257af499beb062df0720e67f281ffb48366f5aeef5",
+    "outputs/monthly_third_momentum978/execution/full/COMPLETION.json": "d53b3461d7d5cb358883a069b2cf1a2a76e7c9e7ea4d83b4a0003194f703d870",
+    "outputs/monthly_range_inputs_rebuild_v2/v0_original/DATA.npz": "30394b00c96fd914c0b2df080de12d5ccd626a8636bc66633a59dabefdefde08",
+    "outputs/monthly_range_inputs_rebuild_v2/v0_original/PRE.npz": "f9fabb6f5be5126ca9b8412059cf9f261c6b8783bca52ad905d6c9ffa2651304",
+    "outputs/monthly_calm_aux_joint1061/PREPARED.json": "d0d245632debeb50114d07be4c86e6f075a67ca6226d540f78d1f93a2f7ce8b3",
+    "outputs/monthly_calm_aux_joint1061/ORDERS.json": "2edd173960e40e99f6832a0970ad94c31834b39273397507ab42333dfa6f41bf",
+    "outputs/monthly_aux_amplification1043/PLAN.json": "d65e987a9a1f9534c71c3c4b33debaedb3195021b361f9e68ee9398c45d4d248",
+    "outputs/monthly_aux_amplification1043/PREPARED.json": "738fbe2149a196d3b44cf76f48a0cd2ab47135f0e1aed3c0662123ed6b9d1993",
+    "outputs/monthly_aux_amplification1043/ORDERS.json": "d2842af6def6ac055f702a1912270e29e5630391f7a369ab1966bd0351df6cf6",
+    "outputs/monthly_aux_amplification1043/RESULTS.json": "0fdef57fb7b4b19d4aacfd3199bc551910706d15286b4833eb77e34ddc6f12cf",
+    "outputs/monthly_reference_price976/execution/PLAN.json": "071bbd7469142b6a93e5ddec22b8bd14b8a4c75b8274dcb8662d428510a757f3",
+    "outputs/monthly_aux_overlap_history1052/PLAN.json": "664746604f501737040d14e52b59ee0a4d92b8627e963bc4e0b6acbaa5b19747",
+    "outputs/monthly_aux_overlap_history1052/PREPARED.json": "48697f4627c61f031ccf848198b5d053e957f6c09156df2161b7c215d2d9c173",
+    "outputs/monthly_aux_overlap_history1052/RESULTS.json": "0b6a5f364f59bcc3f9d69f217fd21cb39d18cf487389259c437a680ae77086b4",
+    "outputs/monthly_headroom977/RESULT.json": "c0926d9dd5979ac8f5145aa6eecd991fe2e82688a6735add54335d89ec65116b"
+  }
+}
