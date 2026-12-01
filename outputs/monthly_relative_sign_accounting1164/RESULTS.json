@@ -1,0 +1,126 @@
+{
+  "plan_sha256": "48f2ab1a322d1aac82caa4265cb2563e68b0cc31137e48dd074f3e65a33d6f32",
+  "paths": {
+    "same_close_zero": {
+      "metrics": {
+        "cagr": 0.7075622764607867,
+        "sharpe": 1.793124652080329,
+        "max_drawdown": -0.3125870340183098,
+        "trading_sessions": 2540
+      },
+      "splits": {
+        "early53": {
+          "cagr": 0.5143788598591834,
+          "sharpe": 1.5760380971277719,
+          "max_drawdown": -0.3112599582174368,
+          "trading_sessions": 1102
+        },
+        "recent35": {
+          "cagr": 0.7291803013973499,
+          "sharpe": 1.970453647173778,
+          "max_drawdown": -0.26943979580801936,
+          "trading_sessions": 734
+        },
+        "later34": {
+          "cagr": 1.030724378134623,
+          "sharpe": 1.9591438828559826,
+          "max_drawdown": -0.3125870340183098,
+          "trading_sessions": 706
+        },
+        "first88": {
+          "cagr": 0.5968649022611066,
+          "sharpe": 1.7372099540571566,
+          "max_drawdown": -0.3112599582174368,
+          "trading_sessions": 1835
+        }
+      },
+      "max_absolute_daily_nav_error_usd": 9.685754776000977e-08,
+      "executions": 122,
+      "trade_rows": 543,
+      "fees_paid": 0.0,
+      "final_equity": 22267511.581196718,
+      "fixed_units_between_execution_dates_verified": true
+    },
+    "next_open_zero": {
+      "metrics": {
+        "cagr": 0.6842811386759804,
+        "sharpe": 1.751041193849351,
+        "max_drawdown": -0.32438456504740565,
+        "trading_sessions": 2540
+      },
+      "splits": {
+        "early53": {
+          "cagr": 0.5078445522696404,
+          "sharpe": 1.5583161911555425,
+          "max_drawdown": -0.3120340266837083,
+          "trading_sessions": 1102
+        },
+        "recent35": {
+          "cagr": 0.6958870846999208,
+          "sharpe": 1.9185142192783609,
+          "max_drawdown": -0.27503322610120484,
+          "trading_sessions": 734
+        },
+        "later34": {
+          "cagr": 0.9857129195813794,
+          "sharpe": 1.8986472992925199,
+          "max_drawdown": -0.32438456504740565,
+          "trading_sessions": 706
+        },
+        "first88": {
+          "cagr": 0.5803928038482999,
+          "sharpe": 1.7047978758812823,
+          "max_drawdown": -0.3120340266837083,
+          "trading_sessions": 1835
+        }
+      },
+      "max_absolute_daily_nav_error_usd": 1.0803341865539551e-07,
+      "executions": 122,
+      "trade_rows": 543,
+      "fees_paid": 0.0,
+      "final_equity": 19383788.977104828,
+      "fixed_units_between_execution_dates_verified": true
+    },
+    "next_open_cost": {
+      "metrics": {
+        "cagr": 0.6741542446549624,
+        "sharpe": 1.7327199810506126,
+        "max_drawdown": -0.32505984284346034,
+        "trading_sessions": 2540
+      },
+      "splits": {
+        "early53": {
+          "cagr": 0.49912216941540577,
+          "sharpe": 1.538355905975982,
+          "max_drawdown": -0.3125013875409489,
+          "trading_sessions": 1102
+        },
+        "recent35": {
+          "cagr": 0.6858203556914324,
+          "sharpe": 1.899200791359142,
+          "max_drawdown": -0.2753025312636832,
+          "trading_sessions": 734
+        },
+        "later34": {
+          "cagr": 0.9729141724864796,
+          "sharpe": 1.8824153480401764,
+          "max_drawdown": -0.32505984284346034,
+          "trading_sessions": 706
+        },
+        "first88": {
+          "cagr": 0.5711551415756864,
+          "sharpe": 1.685067403702771,
+          "max_drawdown": -0.3125013875409489,
+          "trading_sessions": 1835
+        }
+      },
+      "max_absolute_daily_nav_error_usd": 1.6763806343078613e-07,
+      "executions": 122,
+      "trade_rows": 543,
+      "fees_paid": 154093.44747436067,
+      "final_equity": 18238035.517899245,
+      "fixed_units_between_execution_dates_verified": true
+    }
+  },
+  "selection_and_price_provenance_scope": "Frozen inputs"
+}

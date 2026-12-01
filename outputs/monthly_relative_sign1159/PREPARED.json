@@ -1,0 +1,1751 @@
+{
+  "plan_sha256": "ee892c9bc1b10f330df158c37538065b38c560889a685db34ea113b519d5139c",
+  "orders_sha256": "6dc3be5516835e20199a7f53f8508296f30be4fd34067558285271822c53e4a2",
+  "verified_prefixes": [
+    1,
+    53,
+    88,
+    122
+  ],
+  "features": [
+    {
+      "date": "2016-08-17",
+      "used": false
+    },
+    {
+      "date": "2016-08-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.12073667218479568,
+      "calm": false,
+      "formation_end": "2016-07-01",
+      "dual": false,
+      "threshold": 0.1337313775379036,
+      "history_last": "2016-08-30"
+    },
+    {
+      "date": "2016-09-30",
+      "used": false,
+      "auxiliary_conflicts": 31,
+      "spy_vol": 0.09712893954126728,
+      "calm": true,
+      "formation_end": "2016-08-02",
+      "dual": true,
+      "threshold": 0.1286390928421176,
+      "history_last": "2016-09-29"
+    },
+    {
+      "date": "2016-10-31",
+      "used": false,
+      "auxiliary_conflicts": 33,
+      "spy_vol": 0.09440427699577918,
+      "calm": true,
+      "formation_end": "2016-08-31",
+      "dual": true,
+      "threshold": 0.12055544553259948,
+      "history_last": "2016-10-28"
+    },
+    {
+      "date": "2016-11-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.10877753588498862,
+      "calm": false,
+      "formation_end": "2016-09-30",
+      "dual": false,
+      "threshold": 0.10907338137771577,
+      "history_last": "2016-11-29"
+    },
+    {
+      "date": "2016-12-30",
+      "used": false,
+      "auxiliary_conflicts": 25,
+      "spy_vol": 0.08606672754319875,
+      "calm": true,
+      "formation_end": "2016-10-31",
+      "dual": true,
+      "threshold": 0.105184847826014,
+      "history_last": "2016-12-29"
+    },
+    {
+      "date": "2017-01-31",
+      "used": false,
+      "auxiliary_conflicts": 28,
+      "spy_vol": 0.08388510503977882,
+      "calm": true,
+      "formation_end": "2016-11-29",
+      "dual": true,
+      "threshold": 0.09584331432832514,
+      "history_last": "2017-01-30"
+    },
+    {
+      "date": "2017-02-28",
+      "used": false,
+      "auxiliary_conflicts": 29,
+      "spy_vol": 0.06543755204371168,
+      "calm": true,
+      "formation_end": "2016-12-27",
+      "dual": true,
+      "threshold": 0.09453617212943494,
+      "history_last": "2017-02-27"
+    },
+    {
+      "date": "2017-03-31",
+      "used": false,
+      "auxiliary_conflicts": 25,
+      "spy_vol": 0.06845228337878767,
+      "calm": true,
+      "formation_end": "2017-01-31",
+      "dual": true,
+      "threshold": 0.08731521660780478,
+      "history_last": "2017-03-30"
+    },
+    {
+      "date": "2017-04-28",
+      "used": false,
+      "auxiliary_conflicts": 27,
+      "spy_vol": 0.07154463877253099,
+      "calm": true,
+      "formation_end": "2017-02-28",
+      "dual": true,
+      "threshold": 0.08187687220529209,
+      "history_last": "2017-04-27"
+    },
+    {
+      "date": "2017-05-31",
+      "used": true,
+      "auxiliary_conflicts": 29,
+      "spy_vol": 0.07341377237460307,
+      "calm": true,
+      "formation_end": "2017-03-30",
+      "dual": false,
+      "threshold": 0.07132352701199375,
+      "history_last": "2017-05-30",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2016-03-31"
+    },
+    {
+      "date": "2017-06-30",
+      "used": true,
+      "auxiliary_conflicts": 24,
+      "spy_vol": 0.07436118896342882,
+      "calm": true,
+      "formation_end": "2017-05-02",
+      "dual": false,
+      "threshold": 0.07051189092053702,
+      "history_last": "2017-06-29",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2016-05-02"
+    },
+    {
+      "date": "2017-07-31",
+      "used": false,
+      "auxiliary_conflicts": 23,
+      "spy_vol": 0.06951726136508918,
+      "calm": true,
+      "formation_end": "2017-05-31",
+      "dual": true,
+      "threshold": 0.0703507860729514,
+      "history_last": "2017-07-28"
+    },
+    {
+      "date": "2017-08-31",
+      "used": true,
+      "auxiliary_conflicts": 24,
+      "overlap_estimates": {
+        "lower_overlap": 0.3203581427123726,
+        "mean_overlap": 0.45353789805342765
+      },
+      "spy_vol": 0.0754994839080849,
+      "calm": true,
+      "formation_end": "2017-07-03",
+      "dual": false,
+      "threshold": 0.0696786212045153,
+      "history_last": "2017-08-30",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2016-07-01"
+    },
+    {
+      "date": "2017-09-29",
+      "used": true,
+      "auxiliary_conflicts": 30,
+      "overlap_estimates": {
+        "lower_overlap": 0.34633683232017454,
+        "mean_overlap": 0.40589554224087193
+      },
+      "spy_vol": 0.0706859700579193,
+      "calm": true,
+      "formation_end": "2017-08-01",
+      "dual": false,
+      "threshold": 0.0696786212045153,
+      "history_last": "2017-09-28",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2016-08-01"
+    },
+    {
+      "date": "2017-10-31",
+      "used": true,
+      "auxiliary_conflicts": 31,
+      "overlap_estimates": {
+        "lower_overlap": 0.35452690266794895,
+        "mean_overlap": 0.3549272338620981
+      },
+      "spy_vol": 0.06991260706891857,
+      "calm": true,
+      "formation_end": "2017-08-31",
+      "dual": false,
+      "threshold": 0.06946554699101906,
+      "history_last": "2017-10-30",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2016-08-31"
+    },
+    {
+      "date": "2017-11-30",
+      "used": false,
+      "auxiliary_conflicts": 25,
+      "overlap_estimates": {
+        "lower_overlap": 0.29948567284521654,
+        "mean_overlap": 0.327679064817323
+      },
+      "spy_vol": 0.0557526552140785,
+      "calm": true,
+      "formation_end": "2017-10-02",
+      "dual": true,
+      "threshold": 0.06846439499181847,
+      "history_last": "2017-11-29"
+    },
+    {
+      "date": "2017-12-29",
+      "used": false,
+      "auxiliary_conflicts": 28,
+      "overlap_estimates": {
+        "lower_overlap": 0.35587245678942947,
+        "mean_overlap": 0.41184939386585123
+      },
+      "spy_vol": 0.056244756150172895,
+      "calm": true,
+      "formation_end": "2017-10-30",
+      "dual": true,
+      "threshold": 0.06692234432840767,
+      "history_last": "2017-12-28"
+    },
+    {
+      "date": "2018-01-31",
+      "used": true,
+      "auxiliary_conflicts": 27,
+      "overlap_estimates": {
+        "lower_overlap": 0.4103909086089082,
+        "mean_overlap": 0.41741210897948067
+      },
+      "spy_vol": 0.06981503612548946,
+      "calm": true,
+      "formation_end": "2017-11-29",
+      "dual": false,
+      "threshold": 0.06588213263696133,
+      "history_last": "2018-01-30",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2016-11-29"
+    },
+    {
+      "date": "2018-02-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.16464113751499326,
+      "calm": false,
+      "formation_end": "2017-12-27",
+      "dual": false,
+      "threshold": 0.06611296505656591,
+      "history_last": "2018-02-27"
+    },
+    {
+      "date": "2018-03-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.17943097758842436,
+        "mean_overlap": 0.3121873791721178
+      },
+      "spy_vol": 0.1972010958545193,
+      "calm": false,
+      "formation_end": "2018-01-29",
+      "dual": false,
+      "threshold": 0.06640217757770317,
+      "history_last": "2018-03-28",
+      "sign_agreement_count": 2201
+    },
+    {
+      "date": "2018-04-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.22336208228925603,
+        "mean_overlap": 0.3341529315225336
+      },
+      "spy_vol": 0.21308419590109154,
+      "calm": false,
+      "formation_end": "2018-02-28",
+      "dual": false,
+      "threshold": 0.06695434369673639,
+      "history_last": "2018-04-27",
+      "sign_agreement_count": 2182
+    },
+    {
+      "date": "2018-05-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.044060172331502764,
+        "mean_overlap": 0.244501976543657
+      },
+      "spy_vol": 0.15980172367936238,
+      "calm": false,
+      "formation_end": "2018-04-02",
+      "dual": false,
+      "threshold": 0.06695434369673639,
+      "history_last": "2018-05-30"
+    },
+    {
+      "date": "2018-06-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.27853441157300496,
+        "mean_overlap": 0.3342074243880776
+      },
+      "spy_vol": 0.1158599578647805,
+      "calm": false,
+      "formation_end": "2018-05-01",
+      "dual": false,
+      "threshold": 0.06695434369673639,
+      "history_last": "2018-06-28"
+    },
+    {
+      "date": "2018-07-31",
+      "used": true,
+      "auxiliary_conflicts": 28,
+      "overlap_estimates": {
+        "lower_overlap": 0.32740661895073186,
+        "mean_overlap": 0.4000632833429617
+      },
+      "spy_vol": 0.0914602951339137,
+      "calm": true,
+      "formation_end": "2018-05-31",
+      "dual": false,
+      "threshold": 0.06695434369673639,
+      "history_last": "2018-07-30",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2017-05-31"
+    },
+    {
+      "date": "2018-08-31",
+      "used": true,
+      "auxiliary_conflicts": 23,
+      "overlap_estimates": {
+        "lower_overlap": 0.32740661895073186,
+        "mean_overlap": 0.3445493883477606
+      },
+      "spy_vol": 0.07797557530213932,
+      "calm": true,
+      "formation_end": "2018-07-03",
+      "dual": false,
+      "threshold": 0.06695434369673639,
+      "history_last": "2018-08-30",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2017-07-03"
+    },
+    {
+      "date": "2018-09-28",
+      "used": true,
+      "auxiliary_conflicts": 26,
+      "overlap_estimates": {
+        "lower_overlap": 0.32740661895073186,
+        "mean_overlap": 0.34943971095789145
+      },
+      "spy_vol": 0.07075813439747428,
+      "calm": true,
+      "formation_end": "2018-07-31",
+      "dual": false,
+      "threshold": 0.06695434369673639,
+      "history_last": "2018-09-27",
+      "unsupported": 0,
+      "changed_definitions": [
+        "joint_reference",
+        "lower_overlap",
+        "mean_overlap"
+      ],
+      "original_finite_count": 49,
+      "long_start": "2017-07-31"
+    },
+    {
+      "date": "2018-10-31",
+      "used": false,
+      "auxiliary_conflicts": 11,
+      "spy_vol": 0.14406338299169436,
+      "calm": false,
+      "formation_end": "2018-08-31",
+      "dual": false,
+      "threshold": 0.0697085432916588,
+      "history_last": "2018-10-30",
+      "sign_agreement_count": 2483
+    },
+    {
+      "date": "2018-11-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.09139918294358082,
+        "mean_overlap": 0.19020461257634574
+      },
+      "spy_vol": 0.17438117450890278,
+      "calm": false,
+      "formation_end": "2018-10-02",
+      "dual": false,
+      "threshold": 0.07793268993323674,
+      "history_last": "2018-11-29",
+      "sign_agreement_count": 2465
+    },
+    {
+      "date": "2018-12-31",
+      "used": false,
+      "auxiliary_conflicts": 7,
+      "overlap_estimates": {
+        "lower_overlap": 0.04737213009935521,
+        "mean_overlap": 0.14916018851524285
+      },
+      "spy_vol": 0.23686001753820085,
+      "calm": false,
+      "formation_end": "2018-10-29",
+      "dual": false,
+      "threshold": 0.08655208083035648,
+      "history_last": "2018-12-28",
+      "sign_agreement_count": 2285
+    },
+    {
+      "date": "2019-01-31",
+      "used": false,
+      "auxiliary_conflicts": 12,
+      "overlap_estimates": {
+        "lower_overlap": 0.025900526691950913,
+        "mean_overlap": 0.11364852831539558
+      },
+      "spy_vol": 0.22887046885951398,
+      "calm": false,
+      "formation_end": "2018-11-28",
+      "dual": false,
+      "threshold": 0.097214419661067,
+      "history_last": "2019-01-30"
+    },
+    {
+      "date": "2019-02-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.10818393163720488,
+        "mean_overlap": 0.12179950595160376
+      },
+      "spy_vol": 0.2097016016767534,
+      "calm": false,
+      "formation_end": "2018-12-27",
+      "dual": false,
+      "threshold": 0.1000312690557774,
+      "history_last": "2019-02-27"
+    },
+    {
+      "date": "2019-03-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.14087219197457843,
+        "mean_overlap": 0.14233982329369654
+      },
+      "spy_vol": 0.13305875220184601,
+      "calm": false,
+      "formation_end": "2019-01-29",
+      "dual": false,
+      "threshold": 0.1000312690557774,
+      "history_last": "2019-03-28"
+    },
+    {
+      "date": "2019-04-30",
+      "used": false,
+      "auxiliary_conflicts": 26,
+      "overlap_estimates": {
+        "lower_overlap": 0.12452806180589164,
+        "mean_overlap": 0.21435877273377762
+      },
+      "spy_vol": 0.09320603105291354,
+      "calm": true,
+      "formation_end": "2019-02-28",
+      "dual": true,
+      "threshold": 0.09672119094579065,
+      "history_last": "2019-04-29"
+    },
+    {
+      "date": "2019-05-31",
+      "used": false,
+      "auxiliary_conflicts": 23,
+      "spy_vol": 0.11804351343225578,
+      "calm": false,
+      "formation_end": "2019-04-01",
+      "dual": false,
+      "threshold": 0.09520685141493368,
+      "history_last": "2019-05-30",
+      "sign_agreement_count": 2342
+    },
+    {
+      "date": "2019-06-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.01334868517745784,
+        "mean_overlap": 0.06893837349167474
+      },
+      "spy_vol": 0.11769465857695474,
+      "calm": false,
+      "formation_end": "2019-04-30",
+      "dual": false,
+      "threshold": 0.09520685141493368,
+      "history_last": "2019-06-27"
+    },
+    {
+      "date": "2019-07-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.03806347828614447,
+        "mean_overlap": 0.06892751778826867
+      },
+      "spy_vol": 0.12099694973549727,
+      "calm": false,
+      "formation_end": "2019-05-31",
+      "dual": false,
+      "threshold": 0.09611822123759012,
+      "history_last": "2019-07-30"
+    },
+    {
+      "date": "2019-08-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.018382631908022546,
+        "mean_overlap": 0.04388414421474527
+      },
+      "spy_vol": 0.1567291991048517,
+      "calm": false,
+      "formation_end": "2019-07-02",
+      "dual": false,
+      "threshold": 0.10960176818142812,
+      "history_last": "2019-08-29"
+    },
+    {
+      "date": "2019-09-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.15011708171295773,
+      "calm": false,
+      "formation_end": "2019-07-31",
+      "dual": false,
+      "threshold": 0.1176714490448525,
+      "history_last": "2019-09-27"
+    },
+    {
+      "date": "2019-10-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.03198200248904768,
+        "mean_overlap": 0.055222928098929064
+      },
+      "spy_vol": 0.16031961085821395,
+      "calm": false,
+      "formation_end": "2019-09-03",
+      "dual": false,
+      "threshold": 0.11926274116341139,
+      "history_last": "2019-10-30"
+    },
+    {
+      "date": "2019-11-29",
+      "used": false,
+      "auxiliary_conflicts": 23,
+      "overlap_estimates": {
+        "lower_overlap": 0.042717804192749814,
+        "mean_overlap": 0.16252152545163812
+      },
+      "spy_vol": 0.095855011238487,
+      "calm": true,
+      "formation_end": "2019-10-01",
+      "dual": true,
+      "threshold": 0.11801614080318364,
+      "history_last": "2019-11-27"
+    },
+    {
+      "date": "2019-12-31",
+      "used": false,
+      "auxiliary_conflicts": 30,
+      "overlap_estimates": {
+        "lower_overlap": 0.042717804192749814,
+        "mean_overlap": 0.1968712051725256
+      },
+      "spy_vol": 0.0893279161373878,
+      "calm": true,
+      "formation_end": "2019-10-30",
+      "dual": true,
+      "threshold": 0.11418220224247727,
+      "history_last": "2019-12-30"
+    },
+    {
+      "date": "2020-01-31",
+      "used": false,
+      "auxiliary_conflicts": 29,
+      "overlap_estimates": {
+        "lower_overlap": 0.05826366599747744,
+        "mean_overlap": 0.22441380423728705
+      },
+      "spy_vol": 0.08816670144638945,
+      "calm": true,
+      "formation_end": "2019-11-29",
+      "dual": true,
+      "threshold": 0.10231465204971127,
+      "history_last": "2020-01-30"
+    },
+    {
+      "date": "2020-02-28",
+      "used": false,
+      "auxiliary_conflicts": 26,
+      "overlap_estimates": {
+        "lower_overlap": 0.07355581182856998,
+        "mean_overlap": 0.08343985225078882
+      },
+      "spy_vol": 0.16176904096462086,
+      "calm": false,
+      "formation_end": "2019-12-27",
+      "dual": false,
+      "threshold": 0.09595073019186695,
+      "history_last": "2020-02-27",
+      "sign_agreement_count": 2293
+    },
+    {
+      "date": "2020-03-31",
+      "used": false,
+      "auxiliary_conflicts": 20,
+      "overlap_estimates": {
+        "lower_overlap": 0.0760098327686902,
+        "mean_overlap": 0.07751019038791004
+      },
+      "spy_vol": 0.5443331881858575,
+      "calm": false,
+      "formation_end": "2020-01-30",
+      "dual": false,
+      "threshold": 0.09595073019186695,
+      "history_last": "2020-03-30",
+      "sign_agreement_count": 2107
+    },
+    {
+      "date": "2020-04-30",
+      "used": false,
+      "auxiliary_conflicts": 20,
+      "overlap_estimates": {
+        "lower_overlap": 0.0760098327686902,
+        "mean_overlap": 0.09751394413316403
+      },
+      "spy_vol": 0.5918370954108837,
+      "calm": false,
+      "formation_end": "2020-03-02",
+      "dual": false,
+      "threshold": 0.09753756977699429,
+      "history_last": "2020-04-29",
+      "sign_agreement_count": 2039
+    },
+    {
+      "date": "2020-05-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.0760098327686902,
+        "mean_overlap": 0.1184976534008881
+      },
+      "spy_vol": 0.587631754501594,
+      "calm": false,
+      "formation_end": "2020-03-30",
+      "dual": false,
+      "threshold": 0.11375532092817404,
+      "history_last": "2020-05-28"
+    },
+    {
+      "date": "2020-06-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.0005318499743092276,
+        "mean_overlap": 0.0396345254161397
+      },
+      "spy_vol": 0.31177415050319596,
+      "calm": false,
+      "formation_end": "2020-04-30",
+      "dual": false,
+      "threshold": 0.11375532092817404,
+      "history_last": "2020-06-29"
+    },
+    {
+      "date": "2020-07-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.0779461437500579,
+        "mean_overlap": 0.07834167230401404
+      },
+      "spy_vol": 0.2143356239195179,
+      "calm": false,
+      "formation_end": "2020-06-02",
+      "dual": false,
+      "threshold": 0.11375532092817404,
+      "history_last": "2020-07-30"
+    },
+    {
+      "date": "2020-08-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.07873720085797017,
+        "mean_overlap": 0.12894764321623026
+      },
+      "spy_vol": 0.18972095688962123,
+      "calm": false,
+      "formation_end": "2020-07-01",
+      "dual": false,
+      "threshold": 0.11375532092817404,
+      "history_last": "2020-08-28"
+    },
+    {
+      "date": "2020-09-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.09901430175238388,
+        "mean_overlap": 0.1995249599270973
+      },
+      "spy_vol": 0.16834994222371152,
+      "calm": false,
+      "formation_end": "2020-07-31",
+      "dual": false,
+      "threshold": 0.11375532092817404,
+      "history_last": "2020-09-29"
+    },
+    {
+      "date": "2020-10-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.1400017647653619,
+        "mean_overlap": 0.25252817851388454
+      },
+      "spy_vol": 0.19114878126813778,
+      "calm": false,
+      "formation_end": "2020-09-01",
+      "dual": false,
+      "threshold": 0.11375532092817404,
+      "history_last": "2020-10-29",
+      "sign_agreement_count": 2256
+    },
+    {
+      "date": "2020-11-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.17007177980378815,
+        "mean_overlap": 0.2953600030253667
+      },
+      "spy_vol": 0.20943676282128282,
+      "calm": false,
+      "formation_end": "2020-09-30",
+      "dual": false,
+      "threshold": 0.16803603236505305,
+      "history_last": "2020-11-27"
+    },
+    {
+      "date": "2020-12-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.17007177980378815,
+        "mean_overlap": 0.23602813732181288
+      },
+      "spy_vol": 0.16204265920797267,
+      "calm": false,
+      "formation_end": "2020-10-30",
+      "dual": false,
+      "threshold": 0.17402331711633595,
+      "history_last": "2020-12-30"
+    },
+    {
+      "date": "2021-01-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.14472564093169132,
+      "calm": false,
+      "formation_end": "2020-11-27",
+      "dual": false,
+      "threshold": 0.17402331711633595,
+      "history_last": "2021-01-28"
+    },
+    {
+      "date": "2021-02-26",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.002277404845993848,
+        "mean_overlap": 0.07113958480567788
+      },
+      "spy_vol": 0.13031885365274548,
+      "calm": false,
+      "formation_end": "2020-12-24",
+      "dual": false,
+      "threshold": 0.17402331711633595,
+      "history_last": "2021-02-25"
+    },
+    {
+      "date": "2021-03-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.013033440822121344,
+        "mean_overlap": 0.07651760279374163
+      },
+      "spy_vol": 0.15453645537186375,
+      "calm": false,
+      "formation_end": "2021-01-29",
+      "dual": false,
+      "threshold": 0.16332634763288895,
+      "history_last": "2021-03-30"
+    },
+    {
+      "date": "2021-04-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.13434164377926552,
+        "mean_overlap": 0.13717170427231373
+      },
+      "spy_vol": 0.13796997097157898,
+      "calm": false,
+      "formation_end": "2021-03-02",
+      "dual": false,
+      "threshold": 0.1536396427075815,
+      "history_last": "2021-04-29"
+    },
+    {
+      "date": "2021-05-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.07575117412652099,
+        "mean_overlap": 0.11170736651634838
+      },
+      "spy_vol": 0.1309566605155107,
+      "calm": false,
+      "formation_end": "2021-03-30",
+      "dual": false,
+      "threshold": 0.15178974134883477,
+      "history_last": "2021-05-27"
+    },
+    {
+      "date": "2021-06-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.05255617128015372,
+        "mean_overlap": 0.07935003252240773
+      },
+      "spy_vol": 0.11085642196552835,
+      "calm": false,
+      "formation_end": "2021-04-30",
+      "dual": false,
+      "threshold": 0.14767873601708575,
+      "history_last": "2021-06-29"
+    },
+    {
+      "date": "2021-07-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.11281888436849291,
+      "calm": false,
+      "formation_end": "2021-06-01",
+      "dual": false,
+      "threshold": 0.13544657136367022,
+      "history_last": "2021-07-29"
+    },
+    {
+      "date": "2021-08-31",
+      "used": false,
+      "auxiliary_conflicts": 28,
+      "overlap_estimates": {
+        "lower_overlap": 0.10504640895289327,
+        "mean_overlap": 0.24951240713425393
+      },
+      "spy_vol": 0.09472107687552193,
+      "calm": true,
+      "formation_end": "2021-07-01",
+      "dual": true,
+      "threshold": 0.12323025257367604,
+      "history_last": "2021-08-30"
+    },
+    {
+      "date": "2021-09-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.004792377940083116,
+        "mean_overlap": 0.05491939344648819
+      },
+      "spy_vol": 0.11102344176919193,
+      "calm": false,
+      "formation_end": "2021-08-02",
+      "dual": false,
+      "threshold": 0.11348467701725617,
+      "history_last": "2021-09-29"
+    },
+    {
+      "date": "2021-10-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.11267663027536741,
+      "calm": false,
+      "formation_end": "2021-08-31",
+      "dual": false,
+      "threshold": 0.11291092573412273,
+      "history_last": "2021-10-28"
+    },
+    {
+      "date": "2021-11-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.12526770762443656,
+      "calm": false,
+      "formation_end": "2021-09-30",
+      "dual": false,
+      "threshold": 0.11146648465757973,
+      "history_last": "2021-11-29"
+    },
+    {
+      "date": "2021-12-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.008912909381102233,
+        "mean_overlap": 0.06885446767301406
+      },
+      "spy_vol": 0.13772968746502223,
+      "calm": false,
+      "formation_end": "2021-11-01",
+      "dual": false,
+      "threshold": 0.11146648465757973,
+      "history_last": "2021-12-30"
+    },
+    {
+      "date": "2022-01-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.008912909381102233,
+        "mean_overlap": 0.10093282988859477
+      },
+      "spy_vol": 0.16326012612582017,
+      "calm": false,
+      "formation_end": "2021-11-30",
+      "dual": false,
+      "threshold": 0.11146648465757973,
+      "history_last": "2022-01-28",
+      "sign_agreement_count": 2426
+    },
+    {
+      "date": "2022-02-28",
+      "used": false,
+      "auxiliary_conflicts": 31,
+      "overlap_estimates": {
+        "lower_overlap": 0.03279480605113754,
+        "mean_overlap": 0.06886216027102626
+      },
+      "spy_vol": 0.19542898593714944,
+      "calm": false,
+      "formation_end": "2021-12-28",
+      "dual": false,
+      "threshold": 0.11146648465757973,
+      "history_last": "2022-02-25",
+      "sign_agreement_count": 2278
+    },
+    {
+      "date": "2022-03-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.06415367270333737,
+        "mean_overlap": 0.08530618932217063
+      },
+      "spy_vol": 0.2134469925709782,
+      "calm": false,
+      "formation_end": "2022-01-31",
+      "dual": false,
+      "threshold": 0.11146648465757973,
+      "history_last": "2022-03-30",
+      "sign_agreement_count": 2294
+    },
+    {
+      "date": "2022-04-29",
+      "used": false,
+      "auxiliary_conflicts": 19,
+      "spy_vol": 0.23699859470356274,
+      "calm": false,
+      "formation_end": "2022-03-01",
+      "dual": false,
+      "threshold": 0.11146648465757973,
+      "history_last": "2022-04-28",
+      "sign_agreement_count": 2210
+    },
+    {
+      "date": "2022-05-31",
+      "used": false,
+      "auxiliary_conflicts": 22,
+      "spy_vol": 0.26616625307420266,
+      "calm": false,
+      "formation_end": "2022-03-30",
+      "dual": false,
+      "threshold": 0.11146648465757973,
+      "history_last": "2022-05-27",
+      "sign_agreement_count": 2245
+    },
+    {
+      "date": "2022-06-30",
+      "used": false,
+      "auxiliary_conflicts": 17,
+      "overlap_estimates": {
+        "lower_overlap": 0.02867427461011843,
+        "mean_overlap": 0.05116049847339357
+      },
+      "spy_vol": 0.2843006184708365,
+      "calm": false,
+      "formation_end": "2022-04-29",
+      "dual": false,
+      "threshold": 0.1116716004895642,
+      "history_last": "2022-06-29",
+      "sign_agreement_count": 2179
+    },
+    {
+      "date": "2022-07-29",
+      "used": false,
+      "auxiliary_conflicts": 12,
+      "overlap_estimates": {
+        "lower_overlap": 0.03921955013837593,
+        "mean_overlap": 0.14676174668779488
+      },
+      "spy_vol": 0.2823300101286802,
+      "calm": false,
+      "formation_end": "2022-05-27",
+      "dual": false,
+      "threshold": 0.11296852105491657,
+      "history_last": "2022-07-28",
+      "sign_agreement_count": 2191
+    },
+    {
+      "date": "2022-08-31",
+      "used": false,
+      "auxiliary_conflicts": 11,
+      "spy_vol": 0.2363266226890106,
+      "calm": false,
+      "formation_end": "2022-07-01",
+      "dual": false,
+      "threshold": 0.12389192319913159,
+      "history_last": "2022-08-30",
+      "sign_agreement_count": 2208
+    },
+    {
+      "date": "2022-09-30",
+      "used": false,
+      "auxiliary_conflicts": 8,
+      "overlap_estimates": {
+        "lower_overlap": 0.03921955013837593,
+        "mean_overlap": 0.14272742119773046
+      },
+      "spy_vol": 0.21431063844197434,
+      "calm": false,
+      "formation_end": "2022-08-02",
+      "dual": false,
+      "threshold": 0.14088449343940962,
+      "history_last": "2022-09-29",
+      "sign_agreement_count": 2137
+    },
+    {
+      "date": "2022-10-31",
+      "used": false,
+      "auxiliary_conflicts": 8,
+      "overlap_estimates": {
+        "lower_overlap": 0.08928811841379186,
+        "mean_overlap": 0.13663611431491213
+      },
+      "spy_vol": 0.24439136286442745,
+      "calm": false,
+      "formation_end": "2022-08-31",
+      "dual": false,
+      "threshold": 0.16221570294396942,
+      "history_last": "2022-10-28",
+      "sign_agreement_count": 2042
+    },
+    {
+      "date": "2022-11-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.26868616166284603,
+      "calm": false,
+      "formation_end": "2022-09-30",
+      "dual": false,
+      "threshold": 0.19568698924884642,
+      "history_last": "2022-11-29"
+    },
+    {
+      "date": "2022-12-30",
+      "used": false,
+      "auxiliary_conflicts": 7,
+      "spy_vol": 0.25064905769164,
+      "calm": false,
+      "formation_end": "2022-10-31",
+      "dual": false,
+      "threshold": 0.2114816940725971,
+      "history_last": "2022-12-29"
+    },
+    {
+      "date": "2023-01-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.21473353910149873,
+      "calm": false,
+      "formation_end": "2022-11-29",
+      "dual": false,
+      "threshold": 0.21580733628958407,
+      "history_last": "2023-01-30"
+    },
+    {
+      "date": "2023-02-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.1804671827447026,
+      "calm": false,
+      "formation_end": "2022-12-27",
+      "dual": false,
+      "threshold": 0.21603774748959387,
+      "history_last": "2023-02-27",
+      "sign_agreement_count": 2210
+    },
+    {
+      "date": "2023-03-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.1673593507024503,
+      "calm": false,
+      "formation_end": "2023-01-31",
+      "dual": false,
+      "threshold": 0.21603774748959387,
+      "history_last": "2023-03-30"
+    },
+    {
+      "date": "2023-04-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.15756783097331126,
+      "calm": false,
+      "formation_end": "2023-02-28",
+      "dual": false,
+      "threshold": 0.21358702289787126,
+      "history_last": "2023-04-27"
+    },
+    {
+      "date": "2023-05-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.14640947840232318,
+      "calm": false,
+      "formation_end": "2023-03-30",
+      "dual": false,
+      "threshold": 0.17670440057235107,
+      "history_last": "2023-05-30"
+    },
+    {
+      "date": "2023-06-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.11971246175948153,
+      "calm": false,
+      "formation_end": "2023-05-01",
+      "dual": false,
+      "threshold": 0.16874050098549156,
+      "history_last": "2023-06-29"
+    },
+    {
+      "date": "2023-07-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.10673463120563763,
+      "calm": false,
+      "formation_end": "2023-05-30",
+      "dual": false,
+      "threshold": 0.15439715133527773,
+      "history_last": "2023-07-28"
+    },
+    {
+      "date": "2023-08-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.10599432069276078,
+      "calm": false,
+      "formation_end": "2023-07-03",
+      "dual": false,
+      "threshold": 0.1452662478167976,
+      "history_last": "2023-08-30"
+    },
+    {
+      "date": "2023-09-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.1078989860471309,
+      "calm": false,
+      "formation_end": "2023-08-01",
+      "dual": false,
+      "threshold": 0.11884527098320181,
+      "history_last": "2023-09-28",
+      "sign_agreement_count": 2386
+    },
+    {
+      "date": "2023-10-31",
+      "used": false,
+      "auxiliary_conflicts": 31,
+      "spy_vol": 0.12296371019605447,
+      "calm": false,
+      "formation_end": "2023-08-31",
+      "dual": false,
+      "threshold": 0.11688662705740671,
+      "history_last": "2023-10-30",
+      "sign_agreement_count": 2300
+    },
+    {
+      "date": "2023-11-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.1278880272077003,
+      "calm": false,
+      "formation_end": "2023-10-02",
+      "dual": false,
+      "threshold": 0.11688662705740671,
+      "history_last": "2023-11-29"
+    },
+    {
+      "date": "2023-12-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.12088927014483923,
+      "calm": false,
+      "formation_end": "2023-10-30",
+      "dual": false,
+      "threshold": 0.11688662705740671,
+      "history_last": "2023-12-28"
+    },
+    {
+      "date": "2024-01-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.004663305557609117,
+        "mean_overlap": 0.03636954406792002
+      },
+      "spy_vol": 0.10674127878913957,
+      "calm": false,
+      "formation_end": "2023-11-29",
+      "dual": false,
+      "threshold": 0.11352549149577972,
+      "history_last": "2024-01-30"
+    },
+    {
+      "date": "2024-02-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.004663305557609117,
+        "mean_overlap": 0.03928110097583923
+      },
+      "spy_vol": 0.1071979558979511,
+      "calm": false,
+      "formation_end": "2023-12-28",
+      "dual": false,
+      "threshold": 0.10854715701847303,
+      "history_last": "2024-02-28"
+    },
+    {
+      "date": "2024-03-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.028464790925982888,
+        "mean_overlap": 0.14039095226835374
+      },
+      "spy_vol": 0.10800719587645985,
+      "calm": false,
+      "formation_end": "2024-01-29",
+      "dual": false,
+      "threshold": 0.10789305327089914,
+      "history_last": "2024-03-27"
+    },
+    {
+      "date": "2024-04-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.059361665572186695,
+        "mean_overlap": 0.12553659551321944
+      },
+      "spy_vol": 0.1240571871726614,
+      "calm": false,
+      "formation_end": "2024-02-29",
+      "dual": false,
+      "threshold": 0.10786854228379991,
+      "history_last": "2024-04-29"
+    },
+    {
+      "date": "2024-05-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.07098733948615013,
+        "mean_overlap": 0.08796521690868143
+      },
+      "spy_vol": 0.11130753155201277,
+      "calm": false,
+      "formation_end": "2024-04-02",
+      "dual": false,
+      "threshold": 0.10786854228379991,
+      "history_last": "2024-05-30"
+    },
+    {
+      "date": "2024-06-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.08001170628665917,
+        "mean_overlap": 0.11014966863261022
+      },
+      "spy_vol": 0.10496124336890164,
+      "calm": false,
+      "formation_end": "2024-04-29",
+      "dual": false,
+      "threshold": 0.10716529329653625,
+      "history_last": "2024-06-27"
+    },
+    {
+      "date": "2024-07-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.09553380525523089,
+        "mean_overlap": 0.09827382179324845
+      },
+      "spy_vol": 0.1065621435620792,
+      "calm": false,
+      "formation_end": "2024-05-30",
+      "dual": false,
+      "threshold": 0.10596184749939473,
+      "history_last": "2024-07-30"
+    },
+    {
+      "date": "2024-08-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.052344724672782554,
+        "mean_overlap": 0.07295695096402004
+      },
+      "spy_vol": 0.14352934131493938,
+      "calm": false,
+      "formation_end": "2024-07-02",
+      "dual": false,
+      "threshold": 0.10714931446202884,
+      "history_last": "2024-08-29"
+    },
+    {
+      "date": "2024-09-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.15827337576454578,
+      "calm": false,
+      "formation_end": "2024-07-31",
+      "dual": false,
+      "threshold": 0.1079989969863482,
+      "history_last": "2024-09-27"
+    },
+    {
+      "date": "2024-10-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.1418501380981262,
+      "calm": false,
+      "formation_end": "2024-09-03",
+      "dual": false,
+      "threshold": 0.10809037494362472,
+      "history_last": "2024-10-30"
+    },
+    {
+      "date": "2024-11-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.12198328802443334,
+      "calm": false,
+      "formation_end": "2024-10-01",
+      "dual": false,
+      "threshold": 0.10809037494362472,
+      "history_last": "2024-11-27"
+    },
+    {
+      "date": "2024-12-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.12543710530425567,
+      "calm": false,
+      "formation_end": "2024-10-30",
+      "dual": false,
+      "threshold": 0.10740396518333224,
+      "history_last": "2024-12-30"
+    },
+    {
+      "date": "2025-01-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.07098733948615013,
+        "mean_overlap": 0.07197300974443155
+      },
+      "spy_vol": 0.13910585963558902,
+      "calm": false,
+      "formation_end": "2024-11-27",
+      "dual": false,
+      "threshold": 0.10782590929994633,
+      "history_last": "2025-01-30"
+    },
+    {
+      "date": "2025-02-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.1347843100520733,
+      "calm": false,
+      "formation_end": "2024-12-26",
+      "dual": false,
+      "threshold": 0.10950857493156439,
+      "history_last": "2025-02-27",
+      "sign_agreement_count": 2476
+    },
+    {
+      "date": "2025-03-31",
+      "used": false,
+      "auxiliary_conflicts": 19,
+      "overlap_estimates": {
+        "lower_overlap": 0.06265170233774776,
+        "mean_overlap": 0.09526135794562524
+      },
+      "spy_vol": 0.16225927533619441,
+      "calm": false,
+      "formation_end": "2025-01-29",
+      "dual": false,
+      "threshold": 0.11078257101896224,
+      "history_last": "2025-03-28",
+      "sign_agreement_count": 2394
+    },
+    {
+      "date": "2025-04-30",
+      "used": false,
+      "auxiliary_conflicts": 23,
+      "overlap_estimates": {
+        "lower_overlap": 0.06265170233774776,
+        "mean_overlap": 0.06319967322726808
+      },
+      "spy_vol": 0.3301372566877768,
+      "calm": false,
+      "formation_end": "2025-02-28",
+      "dual": false,
+      "threshold": 0.11545674018044308,
+      "history_last": "2025-04-29",
+      "sign_agreement_count": 2331
+    },
+    {
+      "date": "2025-05-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.05702743146345409,
+        "mean_overlap": 0.057536807929119776
+      },
+      "spy_vol": 0.33767808274721384,
+      "calm": false,
+      "formation_end": "2025-03-31",
+      "dual": false,
+      "threshold": 0.12172776443267369,
+      "history_last": "2025-05-29",
+      "sign_agreement_count": 2318
+    },
+    {
+      "date": "2025-06-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.054686078068118316,
+        "mean_overlap": 0.08431095914038145
+      },
+      "spy_vol": 0.3199677782027129,
+      "calm": false,
+      "formation_end": "2025-04-29",
+      "dual": false,
+      "threshold": 0.12546690241007155,
+      "history_last": "2025-06-27"
+    },
+    {
+      "date": "2025-07-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.11809741253973696,
+      "calm": false,
+      "formation_end": "2025-05-30",
+      "dual": false,
+      "threshold": 0.12781503881037742,
+      "history_last": "2025-07-30"
+    },
+    {
+      "date": "2025-08-29",
+      "used": false,
+      "auxiliary_conflicts": 24,
+      "overlap_estimates": {
+        "lower_overlap": 0.009801348046525302,
+        "mean_overlap": 0.2617691899645583
+      },
+      "spy_vol": 0.0961087706553739,
+      "calm": true,
+      "formation_end": "2025-07-01",
+      "dual": true,
+      "threshold": 0.12550721721696562,
+      "history_last": "2025-08-28"
+    },
+    {
+      "date": "2025-09-30",
+      "used": false,
+      "auxiliary_conflicts": 25,
+      "overlap_estimates": {
+        "lower_overlap": 0.012142701441861057,
+        "mean_overlap": 0.22963457627205625
+      },
+      "spy_vol": 0.08808486974490876,
+      "calm": true,
+      "formation_end": "2025-07-31",
+      "dual": true,
+      "threshold": 0.12250638477920259,
+      "history_last": "2025-09-29"
+    },
+    {
+      "date": "2025-10-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.10447631034675675,
+      "calm": false,
+      "formation_end": "2025-09-03",
+      "dual": false,
+      "threshold": 0.11076641301349563,
+      "history_last": "2025-10-30"
+    },
+    {
+      "date": "2025-11-28",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "spy_vol": 0.12351670321633464,
+      "calm": false,
+      "formation_end": "2025-09-30",
+      "dual": false,
+      "threshold": 0.10796828776601143,
+      "history_last": "2025-11-26"
+    },
+    {
+      "date": "2025-12-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.06038753779012122,
+        "mean_overlap": 0.10902762715577338
+      },
+      "spy_vol": 0.1267461649050236,
+      "calm": false,
+      "formation_end": "2025-10-30",
+      "dual": false,
+      "threshold": 0.11083174335791185,
+      "history_last": "2025-12-30"
+    },
+    {
+      "date": "2026-01-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.06835316205975067,
+        "mean_overlap": 0.15750955191381716
+      },
+      "spy_vol": 0.11483541107064575,
+      "calm": false,
+      "formation_end": "2025-11-28",
+      "dual": false,
+      "threshold": 0.11023527449587765,
+      "history_last": "2026-01-29"
+    },
+    {
+      "date": "2026-02-27",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.08884174216471649,
+        "mean_overlap": 0.12642445616334858
+      },
+      "spy_vol": 0.10639820008008148,
+      "calm": false,
+      "formation_end": "2025-12-26",
+      "dual": false,
+      "threshold": 0.11006017446137456,
+      "history_last": "2026-02-26"
+    },
+    {
+      "date": "2026-03-31",
+      "used": false,
+      "auxiliary_conflicts": 13,
+      "overlap_estimates": {
+        "lower_overlap": 0.12090342688307366,
+        "mean_overlap": 0.1745925252531937
+      },
+      "spy_vol": 0.14130795968167262,
+      "calm": false,
+      "formation_end": "2026-01-29",
+      "dual": false,
+      "threshold": 0.10881700819050849,
+      "history_last": "2026-03-30",
+      "sign_agreement_count": 2586
+    },
+    {
+      "date": "2026-04-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.13180583109142982,
+        "mean_overlap": 0.13380380472923245
+      },
+      "spy_vol": 0.15148676483207077,
+      "calm": false,
+      "formation_end": "2026-03-02",
+      "dual": false,
+      "threshold": 0.10881700819050849,
+      "history_last": "2026-04-29"
+    },
+    {
+      "date": "2026-05-29",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.1447367738064277,
+        "mean_overlap": 0.16746695905634496
+      },
+      "spy_vol": 0.14346110121942188,
+      "calm": false,
+      "formation_end": "2026-03-30",
+      "dual": false,
+      "threshold": 0.10881700819050849,
+      "history_last": "2026-05-28"
+    },
+    {
+      "date": "2026-06-30",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.1608374433417031,
+        "mean_overlap": 0.21377975076051364
+      },
+      "spy_vol": 0.147237899031196,
+      "calm": false,
+      "formation_end": "2026-04-29",
+      "dual": false,
+      "threshold": 0.10881700819050849,
+      "history_last": "2026-06-29"
+    },
+    {
+      "date": "2026-07-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.17710215723412145,
+        "mean_overlap": 0.19705215689458044
+      },
+      "spy_vol": 0.13641010177461038,
+      "calm": false,
+      "formation_end": "2026-06-01",
+      "dual": false,
+      "threshold": 0.10881700819050849,
+      "history_last": "2026-07-30"
+    },
+    {
+      "date": "2026-08-31",
+      "used": false,
+      "auxiliary_conflicts": 0,
+      "overlap_estimates": {
+        "lower_overlap": 0.20359965043065084,
+        "mean_overlap": 0.2237879647807014
+      },
+      "spy_vol": 0.13705300202005785,
+      "calm": false,
+      "formation_end": "2026-07-01",
+      "dual": false,
+      "threshold": 0.11123793380032848,
+      "history_last": "2026-08-28"
+    }
+  ]
+}

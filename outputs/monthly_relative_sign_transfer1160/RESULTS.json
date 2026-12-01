@@ -1,0 +1,2308 @@
+{
+  "results": {
+    "historical": {
+      "lower_overlap_reference": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 156282.50532475594,
+            "cagr": 0.136445139634924,
+            "sharpe": 0.7382098818969399,
+            "max_drawdown": -0.1827807658700299,
+            "trading_sessions": 881,
+            "total_return": 0.5628250532475594,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 188,
+            "dollar_turnover": 5177774.335218071,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.14556339679730423,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.06313055063654716,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.1687640209496828,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991862,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 123797.91779721336,
+              "cagr": 0.1299951273654254,
+              "sharpe": 0.7758871847302455,
+              "max_drawdown": -0.16716670144390322,
+              "trading_sessions": 443,
+              "total_return": 0.23797917797213364
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 126240.01122599964,
+              "cagr": 0.14294218103377987,
+              "sharpe": 0.7153693820853978,
+              "max_drawdown": -0.18278076587002978,
+              "trading_sessions": 439,
+              "total_return": 0.2624001122599964
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.3283064365386963e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 155487.1595406295,
+            "cagr": 0.1347853413097646,
+            "sharpe": 0.731714169418988,
+            "max_drawdown": -0.1829379360140676,
+            "trading_sessions": 881,
+            "total_return": 0.554871595406295,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 188,
+            "dollar_turnover": 5124038.316098363,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.11871693444129217,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0803394206356991,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.16383675138998588,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10540653346997386,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 122844.29986880014,
+              "cagr": 0.1250038073569788,
+              "sharpe": 0.751833543601522,
+              "max_drawdown": -0.15942456307452002,
+              "trading_sessions": 443,
+              "total_return": 0.22844299868800144
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 126572.54728684401,
+              "cagr": 0.14466747883335418,
+              "sharpe": 0.7229649953724465,
+              "max_drawdown": -0.1829379360140676,
+              "trading_sessions": 439,
+              "total_return": 0.26572547286844017
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.3283064365386963e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 152169.74182625115,
+            "cagr": 0.12779619214830884,
+            "sharpe": 0.7008714402992654,
+            "max_drawdown": -0.1837550052360093,
+            "trading_sessions": 881,
+            "total_return": 0.5216974182625116,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2532.825682374955,
+            "trade_rows": 188,
+            "dollar_turnover": 5065651.364749914,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.1121039184511925,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0740514437783295,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.1552475706633758,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10276452214976461,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 121455.44042432122,
+              "cagr": 0.1177046640879924,
+              "sharpe": 0.7149522226092684,
+              "max_drawdown": -0.1605096703051081,
+              "trading_sessions": 443,
+              "total_return": 0.21455440424321215
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 125288.53486894067,
+              "cagr": 0.13799489193381542,
+              "sharpe": 0.6966191848238478,
+              "max_drawdown": -0.18375500523600918,
+              "trading_sessions": 439,
+              "total_return": 0.2528853486894067
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 3.7834979593753815e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "spy_only_1110": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 157916.7728947117,
+            "cagr": 0.13983685000331514,
+            "sharpe": 0.7542633298613735,
+            "max_drawdown": -0.1734252525073633,
+            "trading_sessions": 881,
+            "total_return": 0.5791677289471171,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 187,
+            "dollar_turnover": 5106202.421104501,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.14556339679730423,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.06313055063654716,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.18098594644543908,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991751,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 123797.91779721336,
+              "cagr": 0.1299951273654254,
+              "sharpe": 0.7758871847302455,
+              "max_drawdown": -0.16716670144390322,
+              "trading_sessions": 443,
+              "total_return": 0.23797917797213364
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 127560.12031913702,
+              "cagr": 0.1497799418416237,
+              "sharpe": 0.744220761002592,
+              "max_drawdown": -0.1734252525073634,
+              "trading_sessions": 439,
+              "total_return": 0.27560120319137016
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.6193447411060333e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 157056.84044444902,
+            "cagr": 0.13805531057860976,
+            "sharpe": 0.7472003673105488,
+            "max_drawdown": -0.17438465741410936,
+            "trading_sessions": 881,
+            "total_return": 0.5705684044444901,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 187,
+            "dollar_turnover": 5055061.6426045885,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.11871693444129217,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0803394206356991,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.17558596804052584,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10540653346997542,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 122844.29986880014,
+              "cagr": 0.1250038073569788,
+              "sharpe": 0.751833543601522,
+              "max_drawdown": -0.15942456307452002,
+              "trading_sessions": 443,
+              "total_return": 0.22844299868800144
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 127850.3281081731,
+              "cagr": 0.15127907483463554,
+              "sharpe": 0.7508529947673277,
+              "max_drawdown": -0.17438465741410936,
+              "trading_sessions": 439,
+              "total_return": 0.27850328108173095
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 153756.6575190183,
+            "cagr": 0.13115293480624635,
+            "sharpe": 0.7168183289470854,
+            "max_drawdown": -0.1746599084034698,
+            "trading_sessions": 881,
+            "total_return": 0.537566575190183,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2499.113190723092,
+            "trade_rows": 187,
+            "dollar_turnover": 4998226.381446185,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.1121039184511925,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0740514437783295,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.1672951727484875,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10276452214976439,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 121455.44042432122,
+              "cagr": 0.1177046640879924,
+              "sharpe": 0.7149522226092684,
+              "max_drawdown": -0.1605096703051081,
+              "trading_sessions": 443,
+              "total_return": 0.21455440424321215
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 126595.11750305162,
+              "cagr": 0.14478450982887425,
+              "sharpe": 0.725370143501282,
+              "max_drawdown": -0.17465990840346968,
+              "trading_sessions": 439,
+              "total_return": 0.26595117503051613
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 3.4924596548080444e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "full_relative_reference": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 157916.7728947117,
+            "cagr": 0.13983685000331514,
+            "sharpe": 0.7542633298613735,
+            "max_drawdown": -0.1734252525073633,
+            "trading_sessions": 881,
+            "total_return": 0.5791677289471171,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 187,
+            "dollar_turnover": 5106202.421104501,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.14556339679730423,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.06313055063654716,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.18098594644543908,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991751,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 123797.91779721336,
+              "cagr": 0.1299951273654254,
+              "sharpe": 0.7758871847302455,
+              "max_drawdown": -0.16716670144390322,
+              "trading_sessions": 443,
+              "total_return": 0.23797917797213364
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 127560.12031913702,
+              "cagr": 0.1497799418416237,
+              "sharpe": 0.744220761002592,
+              "max_drawdown": -0.1734252525073634,
+              "trading_sessions": 439,
+              "total_return": 0.27560120319137016
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.6193447411060333e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 157056.84044444902,
+            "cagr": 0.13805531057860976,
+            "sharpe": 0.7472003673105488,
+            "max_drawdown": -0.17438465741410936,
+            "trading_sessions": 881,
+            "total_return": 0.5705684044444901,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 187,
+            "dollar_turnover": 5055061.6426045885,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.11871693444129217,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0803394206356991,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.17558596804052584,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10540653346997542,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 122844.29986880014,
+              "cagr": 0.1250038073569788,
+              "sharpe": 0.751833543601522,
+              "max_drawdown": -0.15942456307452002,
+              "trading_sessions": 443,
+              "total_return": 0.22844299868800144
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 127850.3281081731,
+              "cagr": 0.15127907483463554,
+              "sharpe": 0.7508529947673277,
+              "max_drawdown": -0.17438465741410936,
+              "trading_sessions": 439,
+              "total_return": 0.27850328108173095
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 153756.6575190183,
+            "cagr": 0.13115293480624635,
+            "sharpe": 0.7168183289470854,
+            "max_drawdown": -0.1746599084034698,
+            "trading_sessions": 881,
+            "total_return": 0.537566575190183,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2499.113190723092,
+            "trade_rows": 187,
+            "dollar_turnover": 4998226.381446185,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.1121039184511925,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0740514437783295,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.1672951727484875,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10276452214976439,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 121455.44042432122,
+              "cagr": 0.1177046640879924,
+              "sharpe": 0.7149522226092684,
+              "max_drawdown": -0.1605096703051081,
+              "trading_sessions": 443,
+              "total_return": 0.21455440424321215
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 126595.11750305162,
+              "cagr": 0.14478450982887425,
+              "sharpe": 0.725370143501282,
+              "max_drawdown": -0.17465990840346968,
+              "trading_sessions": 439,
+              "total_return": 0.26595117503051613
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 3.4924596548080444e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "agree_only": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 157916.7728947117,
+            "cagr": 0.13983685000331514,
+            "sharpe": 0.7542633298613737,
+            "max_drawdown": -0.1734252525073633,
+            "trading_sessions": 881,
+            "total_return": 0.5791677289471171,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 187,
+            "dollar_turnover": 5106202.421104501,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.14556339679730423,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.06313055063654716,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.18098594644543908,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991751,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 123797.91779721336,
+              "cagr": 0.1299951273654254,
+              "sharpe": 0.7758871847302455,
+              "max_drawdown": -0.16716670144390322,
+              "trading_sessions": 443,
+              "total_return": 0.23797917797213364
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 127560.12031913702,
+              "cagr": 0.1497799418416237,
+              "sharpe": 0.7442207610025913,
+              "max_drawdown": -0.1734252525073634,
+              "trading_sessions": 439,
+              "total_return": 0.27560120319137016
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.6193447411060333e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 157056.84044444902,
+            "cagr": 0.13805531057860976,
+            "sharpe": 0.7472003673105493,
+            "max_drawdown": -0.17438465741410936,
+            "trading_sessions": 881,
+            "total_return": 0.5705684044444901,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 187,
+            "dollar_turnover": 5055061.6426045885,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.11871693444129217,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0803394206356991,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.17558596804052584,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10540653346997542,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 122844.29986880014,
+              "cagr": 0.1250038073569788,
+              "sharpe": 0.751833543601522,
+              "max_drawdown": -0.15942456307452002,
+              "trading_sessions": 443,
+              "total_return": 0.22844299868800144
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 127850.3281081731,
+              "cagr": 0.15127907483463554,
+              "sharpe": 0.7508529947673277,
+              "max_drawdown": -0.17438465741410936,
+              "trading_sessions": 439,
+              "total_return": 0.27850328108173095
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 153756.6575190183,
+            "cagr": 0.13115293480624635,
+            "sharpe": 0.7168183289470865,
+            "max_drawdown": -0.1746599084034698,
+            "trading_sessions": 881,
+            "total_return": 0.537566575190183,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2499.113190723092,
+            "trade_rows": 187,
+            "dollar_turnover": 4998226.381446185,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.1121039184511925,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0740514437783295,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.1672951727484875,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10276452214976439,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 121455.44042432122,
+              "cagr": 0.1177046640879924,
+              "sharpe": 0.7149522226092684,
+              "max_drawdown": -0.1605096703051081,
+              "trading_sessions": 443,
+              "total_return": 0.21455440424321215
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 126595.11750305162,
+              "cagr": 0.14478450982887425,
+              "sharpe": 0.725370143501282,
+              "max_drawdown": -0.17465990840346968,
+              "trading_sessions": 439,
+              "total_return": 0.26595117503051613
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 3.4924596548080444e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "disagree_only": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 156282.50532475594,
+            "cagr": 0.136445139634924,
+            "sharpe": 0.7382098818969399,
+            "max_drawdown": -0.1827807658700299,
+            "trading_sessions": 881,
+            "total_return": 0.5628250532475594,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 188,
+            "dollar_turnover": 5177774.335218071,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.14556339679730423,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.06313055063654716,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.1687640209496828,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991862,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 123797.91779721336,
+              "cagr": 0.1299951273654254,
+              "sharpe": 0.7758871847302455,
+              "max_drawdown": -0.16716670144390322,
+              "trading_sessions": 443,
+              "total_return": 0.23797917797213364
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 126240.01122599964,
+              "cagr": 0.14294218103377987,
+              "sharpe": 0.7153693820853978,
+              "max_drawdown": -0.18278076587002978,
+              "trading_sessions": 439,
+              "total_return": 0.2624001122599964
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.3283064365386963e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 155487.1595406295,
+            "cagr": 0.1347853413097646,
+            "sharpe": 0.731714169418988,
+            "max_drawdown": -0.1829379360140676,
+            "trading_sessions": 881,
+            "total_return": 0.554871595406295,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 188,
+            "dollar_turnover": 5124038.316098363,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.11871693444129217,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0803394206356991,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.16383675138998588,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10540653346997386,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 122844.29986880014,
+              "cagr": 0.1250038073569788,
+              "sharpe": 0.751833543601522,
+              "max_drawdown": -0.15942456307452002,
+              "trading_sessions": 443,
+              "total_return": 0.22844299868800144
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 126572.54728684401,
+              "cagr": 0.14466747883335418,
+              "sharpe": 0.7229649953724465,
+              "max_drawdown": -0.1829379360140676,
+              "trading_sessions": 439,
+              "total_return": 0.26572547286844017
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.3283064365386963e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 152169.74182625115,
+            "cagr": 0.12779619214830884,
+            "sharpe": 0.7008714402992654,
+            "max_drawdown": -0.1837550052360093,
+            "trading_sessions": 881,
+            "total_return": 0.5216974182625116,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2532.825682374955,
+            "trade_rows": 188,
+            "dollar_turnover": 5065651.364749914,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.1121039184511925,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": 0.0740514437783295,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.1552475706633758,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10276452214976461,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 121455.44042432122,
+              "cagr": 0.1177046640879924,
+              "sharpe": 0.7149522226092684,
+              "max_drawdown": -0.1605096703051081,
+              "trading_sessions": 443,
+              "total_return": 0.21455440424321215
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 125288.53486894067,
+              "cagr": 0.13799489193381542,
+              "sharpe": 0.6966191848238478,
+              "max_drawdown": -0.18375500523600918,
+              "trading_sessions": 439,
+              "total_return": 0.2528853486894067
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 3.7834979593753815e-10,
+            "terminal_liquidation": false
+          }
+        }
+      }
+    },
+    "ft_pwc": {
+      "lower_overlap_reference": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 143927.5777083986,
+            "cagr": 0.10994811791050951,
+            "sharpe": 0.6241081155057171,
+            "max_drawdown": -0.18837146116279968,
+            "trading_sessions": 881,
+            "total_return": 0.43927577708398613,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4479970.370082342,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.10206474556706024,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.06455865054811738,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.2715766358820795,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991795,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 101325.18600666069,
+              "cagr": 0.007565074489361168,
+              "sharpe": 0.12743733852908223,
+              "max_drawdown": -0.18837146116279968,
+              "trading_sessions": 443,
+              "total_return": 0.013251860066606946
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 142045.2144039858,
+              "cagr": 0.22292052397001805,
+              "sharpe": 0.9945181802640402,
+              "max_drawdown": -0.18301493158491866,
+              "trading_sessions": 439,
+              "total_return": 0.42045214403985787
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 139440.18217823544,
+            "cagr": 0.09992240663777108,
+            "sharpe": 0.5784477345845315,
+            "max_drawdown": -0.19637803544947574,
+            "trading_sessions": 881,
+            "total_return": 0.3944018217823544,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4395231.569987692,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08922601176401512,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0694330865420878,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.247302119178479,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10293690846028114,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 99467.55155664447,
+              "cagr": -0.0030516411360826945,
+              "sharpe": 0.06228186300935532,
+              "max_drawdown": -0.19637803544947574,
+              "trading_sessions": 443,
+              "total_return": -0.0053244844335553765
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 140186.60356671942,
+              "cagr": 0.2137198420875892,
+              "sharpe": 0.9607619630739137,
+              "max_drawdown": -0.18841185871591182,
+              "trading_sessions": 439,
+              "total_return": 0.40186603566719414
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.1641532182693481e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 136620.61099550832,
+            "cagr": 0.09350460184268927,
+            "sharpe": 0.5491112814213734,
+            "max_drawdown": -0.20342497506760127,
+            "trading_sessions": 881,
+            "total_return": 0.3662061099550833,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2174.682403493033,
+            "trade_rows": 185,
+            "dollar_turnover": 4349364.806986066,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08318148415323234,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0750815224023843,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.23895994523712516,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.1006627628092931,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 98414.40995313277,
+              "cagr": -0.009108192562980233,
+              "sharpe": 0.02486308716915908,
+              "max_drawdown": -0.20342497506760127,
+              "trading_sessions": 443,
+              "total_return": -0.015855900468672357
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 138821.75492447725,
+              "cagr": 0.20693025294810852,
+              "sharpe": 0.9366256143841108,
+              "max_drawdown": -0.1889528273153348,
+              "trading_sessions": 439,
+              "total_return": 0.3882175492447726
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.6193447411060333e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "spy_only_1110": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 143927.5777083986,
+            "cagr": 0.10994811791050951,
+            "sharpe": 0.6241081155057164,
+            "max_drawdown": -0.18837146116279968,
+            "trading_sessions": 881,
+            "total_return": 0.43927577708398613,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4479970.370082342,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.10206474556706024,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.06455865054811738,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.2715766358820795,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991795,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 101325.18600666069,
+              "cagr": 0.007565074489361168,
+              "sharpe": 0.12743733852908223,
+              "max_drawdown": -0.18837146116279968,
+              "trading_sessions": 443,
+              "total_return": 0.013251860066606946
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 142045.2144039858,
+              "cagr": 0.22292052397001805,
+              "sharpe": 0.9945181802640395,
+              "max_drawdown": -0.18301493158491866,
+              "trading_sessions": 439,
+              "total_return": 0.42045214403985787
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 139440.18217823544,
+            "cagr": 0.09992240663777108,
+            "sharpe": 0.5784477345845327,
+            "max_drawdown": -0.19637803544947574,
+            "trading_sessions": 881,
+            "total_return": 0.3944018217823544,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4395231.569987692,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08922601176401512,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0694330865420878,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.247302119178479,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10293690846028114,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 99467.55155664447,
+              "cagr": -0.0030516411360826945,
+              "sharpe": 0.06228186300935532,
+              "max_drawdown": -0.19637803544947574,
+              "trading_sessions": 443,
+              "total_return": -0.0053244844335553765
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 140186.60356671942,
+              "cagr": 0.2137198420875892,
+              "sharpe": 0.9607619630739147,
+              "max_drawdown": -0.18841185871591182,
+              "trading_sessions": 439,
+              "total_return": 0.40186603566719414
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.1641532182693481e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 136620.61099550832,
+            "cagr": 0.09350460184268927,
+            "sharpe": 0.5491112814213738,
+            "max_drawdown": -0.20342497506760127,
+            "trading_sessions": 881,
+            "total_return": 0.3662061099550833,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2174.682403493033,
+            "trade_rows": 185,
+            "dollar_turnover": 4349364.806986066,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08318148415323234,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0750815224023843,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.23895994523712516,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.1006627628092931,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 98414.40995313277,
+              "cagr": -0.009108192562980233,
+              "sharpe": 0.02486308716915908,
+              "max_drawdown": -0.20342497506760127,
+              "trading_sessions": 443,
+              "total_return": -0.015855900468672357
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 138821.75492447725,
+              "cagr": 0.20693025294810852,
+              "sharpe": 0.9366256143841107,
+              "max_drawdown": -0.1889528273153348,
+              "trading_sessions": 439,
+              "total_return": 0.3882175492447726
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.6193447411060333e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "full_relative_reference": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 141882.73097099084,
+            "cagr": 0.10540761173252267,
+            "sharpe": 0.601917854874302,
+            "max_drawdown": -0.18837146116279968,
+            "trading_sessions": 881,
+            "total_return": 0.41882730970990845,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4456706.760315608,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.10206474556706024,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.06455865054811738,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.25351074901976123,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991818,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 101325.18600666069,
+              "cagr": 0.007565074489361168,
+              "sharpe": 0.12743733852908223,
+              "max_drawdown": -0.18837146116279968,
+              "trading_sessions": 443,
+              "total_return": 0.013251860066606946
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 140027.11128668845,
+              "cagr": 0.2129278899767646,
+              "sharpe": 0.9543689332885005,
+              "max_drawdown": -0.18301493158491866,
+              "trading_sessions": 439,
+              "total_return": 0.40027111286688455
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 138204.6110101801,
+            "cagr": 0.09712155095380615,
+            "sharpe": 0.5640204630556838,
+            "max_drawdown": -0.19637803544947574,
+            "trading_sessions": 881,
+            "total_return": 0.3820461101018009,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4381174.156284904,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08922601176401512,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0694330865420878,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.23624984922130676,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10293690846028025,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 99467.55155664447,
+              "cagr": -0.0030516411360826945,
+              "sharpe": 0.06228186300935532,
+              "max_drawdown": -0.19637803544947574,
+              "trading_sessions": 443,
+              "total_return": -0.0053244844335553765
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 138944.41840309676,
+              "cagr": 0.20754161709237384,
+              "sharpe": 0.9338284334510205,
+              "max_drawdown": -0.18841185871591193,
+              "trading_sessions": 439,
+              "total_return": 0.3894441840309677
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.0186340659856796e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 135410.4192182649,
+            "cagr": 0.090721000759024,
+            "sharpe": 0.5348058117164617,
+            "max_drawdown": -0.20342497506760127,
+            "trading_sessions": 881,
+            "total_return": 0.3541041921826489,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2167.775362623363,
+            "trade_rows": 185,
+            "dollar_turnover": 4335550.725246725,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08318148415323234,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0750815224023843,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.22798517995731538,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.1006627628092931,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 98414.40995313277,
+              "cagr": -0.009108192562980233,
+              "sharpe": 0.02486308716915908,
+              "max_drawdown": -0.20342497506760127,
+              "trading_sessions": 443,
+              "total_return": -0.015855900468672357
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 137592.06531111704,
+              "cagr": 0.20078859928424242,
+              "sharpe": 0.9098287710523457,
+              "max_drawdown": -0.1889528273153348,
+              "trading_sessions": 439,
+              "total_return": 0.3759206531111703
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 4.0745362639427185e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "agree_only": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 143927.5777083986,
+            "cagr": 0.10994811791050951,
+            "sharpe": 0.6241081155057164,
+            "max_drawdown": -0.18837146116279968,
+            "trading_sessions": 881,
+            "total_return": 0.43927577708398613,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4479970.370082342,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.10206474556706024,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.06455865054811738,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.2715766358820795,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991795,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 101325.18600666069,
+              "cagr": 0.007565074489361168,
+              "sharpe": 0.12743733852908223,
+              "max_drawdown": -0.18837146116279968,
+              "trading_sessions": 443,
+              "total_return": 0.013251860066606946
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 142045.2144039858,
+              "cagr": 0.22292052397001805,
+              "sharpe": 0.9945181802640395,
+              "max_drawdown": -0.18301493158491866,
+              "trading_sessions": 439,
+              "total_return": 0.42045214403985787
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 139440.18217823544,
+            "cagr": 0.09992240663777108,
+            "sharpe": 0.5784477345845327,
+            "max_drawdown": -0.19637803544947574,
+            "trading_sessions": 881,
+            "total_return": 0.3944018217823544,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4395231.569987692,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08922601176401512,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0694330865420878,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.247302119178479,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10293690846028114,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 99467.55155664447,
+              "cagr": -0.0030516411360826945,
+              "sharpe": 0.06228186300935532,
+              "max_drawdown": -0.19637803544947574,
+              "trading_sessions": 443,
+              "total_return": -0.0053244844335553765
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 140186.60356671942,
+              "cagr": 0.2137198420875892,
+              "sharpe": 0.9607619630739147,
+              "max_drawdown": -0.18841185871591182,
+              "trading_sessions": 439,
+              "total_return": 0.40186603566719414
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.1641532182693481e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 136620.61099550832,
+            "cagr": 0.09350460184268927,
+            "sharpe": 0.5491112814213738,
+            "max_drawdown": -0.20342497506760127,
+            "trading_sessions": 881,
+            "total_return": 0.3662061099550833,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2174.682403493033,
+            "trade_rows": 185,
+            "dollar_turnover": 4349364.806986066,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08318148415323234,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0750815224023843,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.23895994523712516,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.1006627628092931,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 98414.40995313277,
+              "cagr": -0.009108192562980233,
+              "sharpe": 0.02486308716915908,
+              "max_drawdown": -0.20342497506760127,
+              "trading_sessions": 443,
+              "total_return": -0.015855900468672357
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 138821.75492447725,
+              "cagr": 0.20693025294810852,
+              "sharpe": 0.9366256143841107,
+              "max_drawdown": -0.1889528273153348,
+              "trading_sessions": 439,
+              "total_return": 0.3882175492447726
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.6193447411060333e-10,
+            "terminal_liquidation": false
+          }
+        }
+      },
+      "disagree_only": {
+        "same_close_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 143927.5777083986,
+            "cagr": 0.10994811791050951,
+            "sharpe": 0.6241081155057171,
+            "max_drawdown": -0.18837146116279968,
+            "trading_sessions": 881,
+            "total_return": 0.43927577708398613,
+            "cost_per_side": 0.0,
+            "execution": "close",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4479970.370082342,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.10206474556706024,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.06455865054811738,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.2715766358820795,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.09793796814991795,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 101325.18600666069,
+              "cagr": 0.007565074489361168,
+              "sharpe": 0.12743733852908223,
+              "max_drawdown": -0.18837146116279968,
+              "trading_sessions": 443,
+              "total_return": 0.013251860066606946
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 142045.2144039858,
+              "cagr": 0.22292052397001805,
+              "sharpe": 0.9945181802640402,
+              "max_drawdown": -0.18301493158491866,
+              "trading_sessions": 439,
+              "total_return": 0.42045214403985787
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.4551915228366852e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_zero": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 139440.18217823544,
+            "cagr": 0.09992240663777108,
+            "sharpe": 0.5784477345845315,
+            "max_drawdown": -0.19637803544947574,
+            "trading_sessions": 881,
+            "total_return": 0.3944018217823544,
+            "cost_per_side": 0.0,
+            "execution": "open",
+            "fees_paid": 0.0,
+            "trade_rows": 185,
+            "dollar_turnover": 4395231.569987692,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08922601176401512,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0694330865420878,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.247302119178479,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.10293690846028114,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 99467.55155664447,
+              "cagr": -0.0030516411360826945,
+              "sharpe": 0.06228186300935532,
+              "max_drawdown": -0.19637803544947574,
+              "trading_sessions": 443,
+              "total_return": -0.0053244844335553765
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 140186.60356671942,
+              "cagr": 0.2137198420875892,
+              "sharpe": 0.9607619630739137,
+              "max_drawdown": -0.18841185871591182,
+              "trading_sessions": 439,
+              "total_return": 0.40186603566719414
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 1.1641532182693481e-10,
+            "terminal_liquidation": false
+          }
+        },
+        "next_open_cost": {
+          "metrics": {
+            "start": "2013-01-31",
+            "end": "2016-07-29",
+            "years": 3.4908314339103472,
+            "final_equity": 136620.61099550832,
+            "cagr": 0.09350460184268927,
+            "sharpe": 0.5491112814213734,
+            "max_drawdown": -0.20342497506760127,
+            "trading_sessions": 881,
+            "total_return": 0.3662061099550833,
+            "cost_per_side": 0.0005,
+            "execution": "open",
+            "fees_paid": 2174.682403493033,
+            "trade_rows": 185,
+            "dollar_turnover": 4349364.806986066,
+            "annual_returns": [
+              {
+                "year": 2013,
+                "return_": 0.08318148415323234,
+                "partial": false
+              },
+              {
+                "year": 2014,
+                "return_": -0.0750815224023843,
+                "partial": false
+              },
+              {
+                "year": 2015,
+                "return_": 0.23895994523712516,
+                "partial": false
+              },
+              {
+                "year": 2016,
+                "return_": 0.1006627628092931,
+                "partial": true
+              }
+            ]
+          },
+          "slices": {
+            "first21": {
+              "start": "2013-01-31",
+              "end": "2014-10-31",
+              "years": 1.7467846704586678,
+              "final_equity": 98414.40995313277,
+              "cagr": -0.009108192562980233,
+              "sharpe": 0.02486308716915908,
+              "max_drawdown": -0.20342497506760127,
+              "trading_sessions": 443,
+              "total_return": -0.015855900468672357
+            },
+            "last21": {
+              "start": "2014-10-31",
+              "end": "2016-07-29",
+              "years": 1.7440467634516794,
+              "final_equity": 138821.75492447725,
+              "cagr": 0.20693025294810852,
+              "sharpe": 0.9366256143841108,
+              "max_drawdown": -0.1889528273153348,
+              "trading_sessions": 439,
+              "total_return": 0.3882175492447726
+            }
+          },
+          "accounting": {
+            "exported_fill_ledger_matches": true,
+            "max_absolute_nav_difference": 2.6193447411060333e-10,
+            "terminal_liquidation": false
+          }
+        }
+      }
+    }
+  },
+  "transfer_support": {
+    "full_relative_reference": false,
+    "agree_only": false,
+    "disagree_only": false
+  },
+  "changed_months": {
+    "historical": {
+      "lower_overlap_reference": {
+        "lower_overlap_reference": [],
+        "spy_only_1110": [
+          {
+            "date": "2015-08-31",
+            "removed": [
+              "NVO"
+            ],
+            "added": [
+              "JPM"
+            ]
+          }
+        ]
+      },
+      "spy_only_1110": {
+        "lower_overlap_reference": [
+          {
+            "date": "2015-08-31",
+            "removed": [
+              "JPM"
+            ],
+            "added": [
+              "NVO"
+            ]
+          }
+        ],
+        "spy_only_1110": []
+      },
+      "full_relative_reference": {
+        "lower_overlap_reference": [
+          {
+            "date": "2015-08-31",
+            "removed": [
+              "JPM"
+            ],
+            "added": [
+              "NVO"
+            ]
+          }
+        ],
+        "spy_only_1110": []
+      },
+      "agree_only": {
+        "lower_overlap_reference": [
+          {
+            "date": "2015-08-31",
+            "removed": [
+              "JPM"
+            ],
+            "added": [
+              "NVO"
+            ]
+          }
+        ],
+        "spy_only_1110": []
+      },
+      "disagree_only": {
+        "lower_overlap_reference": [],
+        "spy_only_1110": [
+          {
+            "date": "2015-08-31",
+            "removed": [
+              "NVO"
+            ],
+            "added": [
+              "JPM"
+            ]
+          }
+        ]
+      }
+    },
+    "ft_pwc": {
+      "lower_overlap_reference": {
+        "lower_overlap_reference": [],
+        "spy_only_1110": []
+      },
+      "spy_only_1110": {
+        "lower_overlap_reference": [],
+        "spy_only_1110": []
+      },
+      "full_relative_reference": {
+        "lower_overlap_reference": [
+          {
+            "date": "2015-03-31",
+            "removed": [
+              "BUD"
+            ],
+            "added": [
+              "research_equity_FB"
+            ]
+          }
+        ],
+        "spy_only_1110": [
+          {
+            "date": "2015-03-31",
+            "removed": [
+              "BUD"
+            ],
+            "added": [
+              "research_equity_FB"
+            ]
+          }
+        ]
+      },
+      "agree_only": {
+        "lower_overlap_reference": [],
+        "spy_only_1110": []
+      },
+      "disagree_only": {
+        "lower_overlap_reference": [],
+        "spy_only_1110": []
+      }
+    }
+  },
+  "coverage": {
+    "historical": {
+      "complete_history": 29,
+      "relative_sign_active": 7
+    },
+    "ft_pwc": {
+      "complete_history": 29,
+      "relative_sign_active": 7
+    }
+  },
+  "reversions": {
+    "same_close_zero": [
+      {
+        "date": "2022-08-31",
+        "cagr": 0.7061063040017024,
+        "diff_vs_reference": 0.006806792907523285
+      },
+      {
+        "date": "2025-02-28",
+        "cagr": 0.7007496747106452,
+        "diff_vs_reference": 0.0014501636164661047
+      }
+    ],
+    "next_open_zero": [
+      {
+        "date": "2022-08-31",
+        "cagr": 0.6835291235148084,
+        "diff_vs_reference": 0.005565106978712819
+      },
+      {
+        "date": "2025-02-28",
+        "cagr": 0.6787135458211608,
+        "diff_vs_reference": 0.0007495292850652202
+      }
+    ],
+    "next_open_cost": [
+      {
+        "date": "2022-08-31",
+        "cagr": 0.6735143360274847,
+        "diff_vs_reference": 0.005532001900245387
+      },
+      {
+        "date": "2025-02-28",
+        "cagr": 0.6686201274601749,
+        "diff_vs_reference": 0.0006377933329355656
+      }
+    ]
+  },
+  "reversion_pass": true,
+  "target_after_reversion": true,
+  "original_training_guard": true,
+  "stability_supported": false,
+  "plan_sha256": "5a5f477aeb0f5277966dde50bc13c2fccfff944f78adecabeb6f9b04fc53432d",
+  "files": {
+    "historical_lower_overlap_reference_same_close_zero.json": "49b653f57fcc6b3c49ab15d5c5549c309af6c28f5f9c972e0f37e680d546ef37",
+    "historical_lower_overlap_reference_next_open_zero.json": "55d9ffc91efff9a2841d7946ffebfe3b39eae642683e94148aa35313f0053652",
+    "historical_lower_overlap_reference_next_open_cost.json": "42afddfa3b06a1c6de0b812cf0245cc0cc959f6b64e296f3431871c0a219b668",
+    "historical_spy_only_1110_same_close_zero.json": "b04a042101090cfba885777cd03dfc046dec906f63509dbb4e290f021d287661",
+    "historical_spy_only_1110_next_open_zero.json": "45c33679496fd4737a0dbfc5c36e5818469bd08f34c3f4b6e2ee3c061f28567f",
+    "historical_spy_only_1110_next_open_cost.json": "ab075f3dbc4a57ac6a42e378439c6bb9153b7b9e4d7dfbf00da03d787774e116",
+    "historical_full_relative_reference_same_close_zero.json": "f9001a7f5536991989c1fd4af5e4929098e746e258e5f43c65da3447fb15d8da",
+    "historical_full_relative_reference_next_open_zero.json": "6190f479e3f4404738e4391cc7924ba51c4fc54d536355cd1e07f1f52922eaf0",
+    "historical_full_relative_reference_next_open_cost.json": "f8b5289ffa2d3ce09344779d1b3c0c9c0195aec68f636f3511d8fad75887a5b9",
+    "historical_agree_only_same_close_zero.json": "0bdaa87ff512a23f5582e011003f518dcfab8c26f556992b245e4c3921aa7b03",
+    "historical_agree_only_next_open_zero.json": "c29ec79dd5931965a7b3f7f75262927e7c75b25490b6911d941307708ea17fe8",
+    "historical_agree_only_next_open_cost.json": "9f830f4d89973a5f01a81032839420a2ca2aaacf42c1ed5d066bddccca3a8d9c",
+    "historical_disagree_only_same_close_zero.json": "314c2dd3ee4bc8099f779618dbc4b49120007033c1b404e07cb916d9c9d31984",
+    "historical_disagree_only_next_open_zero.json": "c3ff522650977d9d705f0bcab73e9f00be4f42bbc758a09699252dc5c988322a",
+    "historical_disagree_only_next_open_cost.json": "90f1653d0640c19bf5bf705fdd495390d850c980219bcb98b76b37b545330f40",
+    "ft_pwc_lower_overlap_reference_same_close_zero.json": "6f9ef2894b6c95d65a21a61121a1f666cba96266fc070c4f93fc3c1368f65b06",
+    "ft_pwc_lower_overlap_reference_next_open_zero.json": "96110da7ff71447ab2a46262bef9623f565e34273f2c72c79ab43d40ba28d718",
+    "ft_pwc_lower_overlap_reference_next_open_cost.json": "5df2510025d514184975f47339e65aad9a005e2f27a89417fc2405f0b2fcccc8",
+    "ft_pwc_spy_only_1110_same_close_zero.json": "b4a3f692a1552e257b646d15997f8ca8816b07fa3d5208901ec5af99a9eaf805",
+    "ft_pwc_spy_only_1110_next_open_zero.json": "e36569fba86ef433e2aa1d6374167e559384c3009c8097efa1ce7b077a3682e6",
+    "ft_pwc_spy_only_1110_next_open_cost.json": "319b455fd2eae2e08e6b6f5bc9202d959aeace2d62700d0916040e61b1fa571c",
+    "ft_pwc_full_relative_reference_same_close_zero.json": "8ad9a9392d5c499e4fdccce9e19959023c0d60d76241e4e01e411b69b73176af",
+    "ft_pwc_full_relative_reference_next_open_zero.json": "9e3229b5ae9258e6def1b8cc0e405efd1aae7d75c939082684cc957cae32ce49",
+    "ft_pwc_full_relative_reference_next_open_cost.json": "5cb6a8020cb9e0bb536ee6f57a0553e7b9f5b0b5489e9ac592df911600c882b4",
+    "ft_pwc_agree_only_same_close_zero.json": "aaafa56a45c806f9ce6e18d99fb9c6d3480fd3c98430c1801058a60f9b45ef2e",
+    "ft_pwc_agree_only_next_open_zero.json": "441b64939ac8c97f2656de8cae09939477dff71c2180938a6b79f6195236737b",
+    "ft_pwc_agree_only_next_open_cost.json": "50f96ae392b432d178eaa486ba5d73b70b0e942b893a51808a89b178dc89a5a6",
+    "ft_pwc_disagree_only_same_close_zero.json": "e5e1800871105dc5a515949e7335111ebc783b013976c2840523cee478c44190",
+    "ft_pwc_disagree_only_next_open_zero.json": "d2a4c7cc7ef21fccce0b1aca566ac6cae9336b0165bc284c90a26a89ac4977ed",
+    "ft_pwc_disagree_only_next_open_cost.json": "2ac1e2762e59f87f3793432f7b1908ef5e2fab35d315bbb917da3705cab3d1b4",
+    "historical_ORDERS.json": "046b605154504475fb8408448caf7835e99f5c3cb1d63cf714d8173a39b9321c",
+    "historical_PREPARED.json": "4d70634d4229f1cefa5a5308bddece7d09edb4c6ca20e82f751847d79f54a83e",
+    "ft_pwc_ORDERS.json": "2524576e48b8bca3fefa02a2b56743ca3a299aa28c54190a3dfaa05f567b3ecb",
+    "ft_pwc_PREPARED.json": "57376e6b2a9afd8083f33cafc8e5b8f9da2a920d6fcd957d9b49c0e58fa058f4"
+  }
+}

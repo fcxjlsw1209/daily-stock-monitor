@@ -28,7 +28,7 @@
 
 ## 独立离线研究
 
-本轮全期回测年化最高的月度候选见 [1116 长期动量策略归档](docs/MONTHLY_TIME_TILT_SEMIVARIANCE1116.md)，含预登记、代码、逐期订单、每日净值、模拟成交和持仓。该候选未通过预登记验证。[1073 参考策略](docs/MONTHLY_OVERLAP_CONSENSUS1073.md)也可查阅。
+本轮全期回测年化最高的月度候选见 [1159 长期动量策略归档](docs/MONTHLY_RELATIVE_SIGN1159.md)，含预登记、代码、逐期订单、每日净值、模拟成交和持仓。该候选尚未通过较早区间迁移检验。[1116 候选](docs/MONTHLY_TIME_TILT_SEMIVARIANCE1116.md)及 [1073 参考策略](docs/MONTHLY_OVERLAP_CONSENSUS1073.md)仍可查阅。
 
 新增 [YXL近似复刻与动能因子增量研究](research/yxl_proxy/README.md)：包含事前实验规则、回测代码、测试和历史结果摘要。与三个冻结监控账户隔离，不上传行情或账本，不自动上线。完整历史重跑需要自备匹配的研究数据。
 

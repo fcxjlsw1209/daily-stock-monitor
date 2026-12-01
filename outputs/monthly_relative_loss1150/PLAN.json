@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-12-01T05:16:03.302915+00:00",
+  "hypothesis": "A stock's negative surprise relative to its broad market benchmark can identify a different type of downside than its own return alone. Compare an absolute benchmark lag with a lag relative to the stock's typical excess return.",
+  "formation": "Retain 1073 and exact 1110 controls, the negative 63-session SPY gate, eligible cohort and active risk-scaled regime. Continue measuring squared deviations from each stock's own 63-day simple-return mean. Reweight each squared deviation by 1.5 for stock simple return below SPY simple return on that same day and by 0.5 otherwise. In the matched arm use the sign of that excess return after subtracting its 63-day sample mean. Both divide by 62 and apply the same half-rank blend with ordinary risk-adjusted momentum. Keep the original long numerator through t-42, stock eligibility, remaining score terms and selector. No beta fitting, coefficient search or alternate window.",
+  "allocation": "Retain the dominant long-momentum weight, initial partial period, three equal month-end holdings and fixed units within each period.",
+  "validation": "Require exact 1073 and 1110 controls, independent scalar check of each classification and variance and four physically truncated price prefixes. Require higher first88 CAGR and Sharpe than the original and both controls in every execution convention and higher early53 and recent35 same-close CAGR than the original. Report full and later34 results for each arm.",
+  "limitations": "Estimated historical pools, retrospective adjusted prices and reused sections. No untouched holdout or forward trading claim.",
+  "related_work": "1113 changed which market days received stock-direction weights; 1114 partitioned fitted and residual stock variance. Here the original stock variation is untouched before reweighting, and daily relative performance supplies a sign without estimating beta.",
+  "paths": [
+    [
+      "same_close_zero",
+      "close",
+      0.0
+    ],
+    [
+      "next_open_zero",
+      "open",
+      0.0
+    ],
+    [
+      "next_open_cost",
+      "open",
+      0.0005
+    ]
+  ],
+  "pins": {
+    "work/monthly_time_tilt_semivariance1116/run.py": "08cac8fbc389b386918f5da45d823d8ecf8d24c34f4d9dec474460eff5757a89",
+    "work/monthly_overlap_consensus1073/run.py": "7f97f5568631ae96b01d373e12c8756d8d0bfc51d5caa79dc22b88965b23de20",
+    "outputs/monthly_overlap_consensus1073/PLAN.json": "502d5ddd63b7e0a6783fe5aeeb5f7d28b6ca4859716a807664b6eaf15a52b737",
+    "outputs/monthly_overlap_consensus1073/PREPARED.json": "2d26807ce7cfe4a9478ac1bb829b562b9ec00e845f7dd402765de0708f44942d",
+    "outputs/monthly_overlap_consensus1073/ORDERS.json": "c602469e9ca6c8739e8843f05283441a528b11fc12447aebc684facd4c456acb",
+    "outputs/monthly_overlap_consensus1073/RESULTS.json": "7fbb06e4ee98fef5992300dc35634b5afd3b10842ff0a4720b2ffb8788ceb103",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_same_close_zero.json": "638d1b11667838dc17bbdf103d6c5298a2cf3f44600430109a20389c6ec6cc98",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_next_open_zero.json": "c133b85bf4c4059e0da51beef6082b69237c90fd654fc4af26f718e0ab336ac9",
+    "outputs/monthly_overlap_consensus1073/lower_overlap_next_open_cost.json": "2fad711d6ff342ab4d5a77510929e3078a868115ddc15c1c9d1aba4f68a03757",
+    "work/monthly_market_return_semivariance1110/run.py": "a1bd73e38928beee5b469ec85fdf2ad03657a29f219a8a5f28d44d4c3aee27ad",
+    "outputs/monthly_market_return_semivariance1110/PLAN.json": "47b221479a7a85818bc961d6ee503b8cbc659a52dc8bb205d3fca4e97ef5be50",
+    "outputs/monthly_market_return_semivariance1110/PREPARED.json": "64d5499396d7559e056bcd33da3335df71f124d8ea3290716d9d4d6c0e06f3d9",
+    "outputs/monthly_market_return_semivariance1110/ORDERS.json": "692ca407986ffe344c92db61cff4e96d0df7d74fa6d87fe39b1c86a5c0c21b02",
+    "outputs/monthly_market_return_semivariance1110/RESULTS.json": "3ede1e839b44ab3b846f5ab65291fcf0bae1e82b032ca447b506e4233d50a940",
+    "outputs/monthly_market_return_semivariance1110/falling_market_downside_same_close_zero.json": "4883709256cd150e00efacd0a3ef87b0e7b5e2988dfd2ff2170f6a0cc4a21094",
+    "outputs/monthly_market_return_semivariance1110/falling_market_downside_next_open_zero.json": "0308c8a054bd61ee507a751ac4d82025cd043414107ab69cb3b3fa3ce3d9c0d9",
+    "outputs/monthly_market_return_semivariance1110/falling_market_downside_next_open_cost.json": "defd464f57313f48168429c3cdb13a1110032bf159ab75707b3b94e4d3c4f154",
+    "work/monthly_relative_loss1150/run.py": "aac521becf00048bfcafeb1ca770ed0c4743857594d05b3045894a50f19d27f6"
+  }
+}

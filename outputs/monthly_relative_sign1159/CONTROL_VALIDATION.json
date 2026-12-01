@@ -1,0 +1,6 @@
+{
+  "plan_sha256": "ee892c9bc1b10f330df158c37538065b38c560889a685db34ea113b519d5139c",
+  "results_sha256": "fe0853f0e9752cd472f86d12ffee618720beca7f6ca8e87de4381edf7012c5ba",
+  "reference_1150_orders_exact": true,
+  "reference_1150_all_daily_nav_paths_exact": true
+}

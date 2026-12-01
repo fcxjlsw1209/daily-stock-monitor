@@ -1,0 +1,2442 @@
+{
+  "plan_sha256": "c8a0e14554e38e594d0069093de11eebe3811d7e17838a78736e29d3abc8cedf",
+  "counts": {
+    "weight_0.52": 95,
+    "momentum_252_return_sessions": 104,
+    "relative_risk_active": 28,
+    "core_only_shared_slots": 198,
+    "core_only_identical_basket": 15,
+    "weight_0.50": 26,
+    "momentum_210_return_sessions": 17
+  },
+  "rows": [
+    {
+      "date": "2016-08-31",
+      "momentum_start": "2015-07-02",
+      "momentum_end": "2016-07-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2016-08-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 43,
+      "core_only_top_three": [
+        "AMZN",
+        "JNJ",
+        "T"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "CVX",
+        "INTC"
+      ]
+    },
+    {
+      "date": "2016-09-30",
+      "momentum_start": "2015-10-01",
+      "momentum_end": "2016-08-02",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "AMZN",
+        "BABA",
+        "T"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "BABA",
+        "research_equity_FB"
+      ]
+    },
+    {
+      "date": "2016-10-31",
+      "momentum_start": "2015-10-30",
+      "momentum_end": "2016-08-31",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "TSM",
+        "WMT",
+        "T"
+      ],
+      "frozen_holdings": [
+        "TSM",
+        "BABA",
+        "WMT"
+      ]
+    },
+    {
+      "date": "2016-11-30",
+      "momentum_start": "2015-10-01",
+      "momentum_end": "2016-09-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2016-11-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 40,
+      "core_only_top_three": [
+        "BABA",
+        "SMH",
+        "AMZN"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "SMH",
+        "SOXX"
+      ]
+    },
+    {
+      "date": "2016-12-30",
+      "momentum_start": "2015-12-31",
+      "momentum_end": "2016-10-31",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 38,
+      "core_only_top_three": [
+        "SMH",
+        "SOXX",
+        "research_equity_FB"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "research_equity_FB",
+        "AMZN"
+      ]
+    },
+    {
+      "date": "2017-01-31",
+      "momentum_start": "2016-02-01",
+      "momentum_end": "2016-11-29",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "BAC",
+        "SOXX",
+        "SMH"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "BABA",
+        "JPM"
+      ]
+    },
+    {
+      "date": "2017-02-28",
+      "momentum_start": "2016-02-29",
+      "momentum_end": "2016-12-27",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 44,
+      "core_only_top_three": [
+        "BAC",
+        "JPM",
+        "SOXX"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "JPM",
+        "AMZN"
+      ]
+    },
+    {
+      "date": "2017-03-31",
+      "momentum_start": "2016-04-01",
+      "momentum_end": "2017-01-31",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 40,
+      "core_only_top_three": [
+        "BAC",
+        "JPM",
+        "SOXX"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "JPM",
+        "AMZN"
+      ]
+    },
+    {
+      "date": "2017-04-28",
+      "momentum_start": "2016-04-28",
+      "momentum_end": "2017-02-28",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 42,
+      "core_only_top_three": [
+        "BAC",
+        "SOXX",
+        "AAPL"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "AAPL",
+        "SOXX"
+      ]
+    },
+    {
+      "date": "2017-05-31",
+      "momentum_start": "2016-03-31",
+      "momentum_end": "2017-03-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2017-05-31",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 42,
+      "core_only_top_three": [
+        "AMZN",
+        "BAC",
+        "JPM"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "AMZN",
+        "JPM"
+      ]
+    },
+    {
+      "date": "2017-06-30",
+      "momentum_start": "2016-05-02",
+      "momentum_end": "2017-05-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2017-06-30",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 37,
+      "core_only_top_three": [
+        "AAPL",
+        "SMH",
+        "UNH"
+      ],
+      "frozen_holdings": [
+        "AAPL",
+        "BAC",
+        "SMH"
+      ]
+    },
+    {
+      "date": "2017-07-31",
+      "momentum_start": "2016-07-29",
+      "momentum_end": "2017-05-31",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 39,
+      "core_only_top_three": [
+        "BAC",
+        "AAPL",
+        "BABA"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "AAPL",
+        "BAC"
+      ]
+    },
+    {
+      "date": "2017-08-31",
+      "momentum_start": "2016-07-01",
+      "momentum_end": "2017-07-03",
+      "skipped_sessions": 42,
+      "risk_last_session": "2017-08-31",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 40,
+      "core_only_top_three": [
+        "BAC",
+        "C",
+        "JPM"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "C",
+        "HSBC"
+      ]
+    },
+    {
+      "date": "2017-09-29",
+      "momentum_start": "2016-08-01",
+      "momentum_end": "2017-08-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2017-09-29",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 41,
+      "core_only_top_three": [
+        "HSBC",
+        "C",
+        "BAC"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "HSBC",
+        "BAC"
+      ]
+    },
+    {
+      "date": "2017-10-31",
+      "momentum_start": "2016-08-31",
+      "momentum_end": "2017-08-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2017-10-31",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 44,
+      "core_only_top_three": [
+        "ARKK",
+        "AAPL",
+        "HSBC"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "AAPL",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2017-11-30",
+      "momentum_start": "2016-11-30",
+      "momentum_end": "2017-10-02",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "BABA",
+        "ARKK",
+        "research_equity_FB"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "research_equity_FB",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2017-12-29",
+      "momentum_start": "2016-12-29",
+      "momentum_end": "2017-10-30",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "BABA",
+        "ARKK",
+        "research_equity_FB"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "AMZN",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2018-01-31",
+      "momentum_start": "2016-11-29",
+      "momentum_end": "2017-11-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-01-31",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "ARKK",
+        "MTUM",
+        "AAPL"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "AMZN",
+        "AAPL"
+      ]
+    },
+    {
+      "date": "2018-02-28",
+      "momentum_start": "2016-12-27",
+      "momentum_end": "2017-12-27",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-02-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 48,
+      "core_only_top_three": [
+        "ARKK",
+        "BA",
+        "BABA"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "WMT",
+        "BA"
+      ]
+    },
+    {
+      "date": "2018-03-29",
+      "momentum_start": "2017-01-27",
+      "momentum_end": "2018-01-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-03-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 47,
+      "core_only_top_three": [
+        "ARKK",
+        "BA",
+        "BABA"
+      ],
+      "frozen_holdings": [
+        "WMT",
+        "AMZN",
+        "UNH"
+      ]
+    },
+    {
+      "date": "2018-04-30",
+      "momentum_start": "2017-02-28",
+      "momentum_end": "2018-02-28",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-04-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 44,
+      "core_only_top_three": [
+        "BA",
+        "ARKK",
+        "MA"
+      ],
+      "frozen_holdings": [
+        "BA",
+        "AMZN",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2018-05-31",
+      "momentum_start": "2017-03-30",
+      "momentum_end": "2018-04-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-05-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 43,
+      "core_only_top_three": [
+        "BA",
+        "MA",
+        "ARKK"
+      ],
+      "frozen_holdings": [
+        "BA",
+        "MA",
+        "AMZN"
+      ]
+    },
+    {
+      "date": "2018-06-29",
+      "momentum_start": "2017-05-01",
+      "momentum_end": "2018-05-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-06-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 40,
+      "core_only_top_three": [
+        "BA",
+        "AMZN",
+        "MA"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "MA",
+        "MSFT"
+      ]
+    },
+    {
+      "date": "2018-07-31",
+      "momentum_start": "2017-05-31",
+      "momentum_end": "2018-05-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-07-31",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 41,
+      "core_only_top_three": [
+        "BA",
+        "AMZN",
+        "MA"
+      ],
+      "frozen_holdings": [
+        "BA",
+        "AMZN",
+        "MSFT"
+      ]
+    },
+    {
+      "date": "2018-08-31",
+      "momentum_start": "2017-07-03",
+      "momentum_end": "2018-07-03",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-08-31",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 39,
+      "core_only_top_three": [
+        "AMZN",
+        "MA",
+        "BA"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "MA",
+        "BA"
+      ]
+    },
+    {
+      "date": "2018-09-28",
+      "momentum_start": "2017-07-31",
+      "momentum_end": "2018-07-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-09-28",
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 44,
+      "core_only_top_three": [
+        "AMZN",
+        "MA",
+        "MSFT"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "BA",
+        "MA"
+      ]
+    },
+    {
+      "date": "2018-10-31",
+      "momentum_start": "2017-08-31",
+      "momentum_end": "2018-08-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-10-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 40,
+      "core_only_top_three": [
+        "AMZN",
+        "CSCO",
+        "MA"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "AAPL",
+        "MSFT"
+      ]
+    },
+    {
+      "date": "2018-11-30",
+      "momentum_start": "2017-10-02",
+      "momentum_end": "2018-10-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-11-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 41,
+      "core_only_top_three": [
+        "AMZN",
+        "CSCO",
+        "MSFT"
+      ],
+      "frozen_holdings": [
+        "AMZN",
+        "CSCO",
+        "MSFT"
+      ]
+    },
+    {
+      "date": "2018-12-31",
+      "momentum_start": "2017-10-27",
+      "momentum_end": "2018-10-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2018-12-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 24,
+      "core_only_top_three": [
+        "MRK",
+        "PFE",
+        "CSCO"
+      ],
+      "frozen_holdings": [
+        "AAPL",
+        "BA",
+        "CSCO"
+      ]
+    },
+    {
+      "date": "2019-01-31",
+      "momentum_start": "2017-11-28",
+      "momentum_end": "2018-11-28",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-01-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 24,
+      "core_only_top_three": [
+        "MRK",
+        "VZ",
+        "UNH"
+      ],
+      "frozen_holdings": [
+        "CSCO",
+        "MSFT",
+        "PFE"
+      ]
+    },
+    {
+      "date": "2019-02-28",
+      "momentum_start": "2017-12-26",
+      "momentum_end": "2018-12-27",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-02-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 15,
+      "core_only_top_three": [
+        "MRK",
+        "PFE",
+        "MA"
+      ],
+      "frozen_holdings": [
+        "MSFT",
+        "PFE",
+        "MA"
+      ]
+    },
+    {
+      "date": "2019-03-29",
+      "momentum_start": "2018-01-26",
+      "momentum_end": "2019-01-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-03-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 33,
+      "core_only_top_three": [
+        "MRK",
+        "MA",
+        "PG"
+      ],
+      "frozen_holdings": [
+        "BA",
+        "MA",
+        "PG"
+      ]
+    },
+    {
+      "date": "2019-04-30",
+      "momentum_start": "2018-04-27",
+      "momentum_end": "2019-02-28",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 40,
+      "core_only_top_three": [
+        "MRK",
+        "PG",
+        "BA"
+      ],
+      "frozen_holdings": [
+        "BA",
+        "MA",
+        "PG"
+      ]
+    },
+    {
+      "date": "2019-05-31",
+      "momentum_start": "2018-03-29",
+      "momentum_end": "2019-04-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-05-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 38,
+      "core_only_top_three": [
+        "MRK",
+        "PG",
+        "V"
+      ],
+      "frozen_holdings": [
+        "MA",
+        "V",
+        "AMZN"
+      ]
+    },
+    {
+      "date": "2019-06-28",
+      "momentum_start": "2018-04-27",
+      "momentum_end": "2019-04-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-06-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 42,
+      "core_only_top_three": [
+        "PG",
+        "MA",
+        "V"
+      ],
+      "frozen_holdings": [
+        "MA",
+        "MSFT",
+        "VGT"
+      ]
+    },
+    {
+      "date": "2019-07-31",
+      "momentum_start": "2018-05-30",
+      "momentum_end": "2019-05-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-07-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 24,
+      "core_only_top_three": [
+        "PG",
+        "DIS",
+        "MRK"
+      ],
+      "frozen_holdings": [
+        "DIS",
+        "NVS",
+        "MA"
+      ]
+    },
+    {
+      "date": "2019-08-30",
+      "momentum_start": "2018-06-29",
+      "momentum_end": "2019-07-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-08-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 36,
+      "core_only_top_three": [
+        "PG",
+        "MRK",
+        "NVS"
+      ],
+      "frozen_holdings": [
+        "MSFT",
+        "NVS",
+        "DIS"
+      ]
+    },
+    {
+      "date": "2019-09-30",
+      "momentum_start": "2018-07-30",
+      "momentum_end": "2019-07-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-09-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 35,
+      "core_only_top_three": [
+        "PG",
+        "MA",
+        "MSFT"
+      ],
+      "frozen_holdings": [
+        "MSFT",
+        "DIS",
+        "MA"
+      ]
+    },
+    {
+      "date": "2019-10-31",
+      "momentum_start": "2018-08-30",
+      "momentum_end": "2019-09-03",
+      "skipped_sessions": 42,
+      "risk_last_session": "2019-10-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 39,
+      "core_only_top_three": [
+        "PG",
+        "GLD",
+        "KO"
+      ],
+      "frozen_holdings": [
+        "MRK",
+        "MA",
+        "PG"
+      ]
+    },
+    {
+      "date": "2019-11-29",
+      "momentum_start": "2018-11-28",
+      "momentum_end": "2019-10-01",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 39,
+      "core_only_top_three": [
+        "PG",
+        "MA",
+        "HD"
+      ],
+      "frozen_holdings": [
+        "TSM",
+        "HD",
+        "MA"
+      ]
+    },
+    {
+      "date": "2019-12-31",
+      "momentum_start": "2018-12-31",
+      "momentum_end": "2019-10-30",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 48,
+      "core_only_top_three": [
+        "AAPL",
+        "MA",
+        "SMH"
+      ],
+      "frozen_holdings": [
+        "AAPL",
+        "TSM",
+        "MA"
+      ]
+    },
+    {
+      "date": "2020-01-31",
+      "momentum_start": "2019-01-31",
+      "momentum_end": "2019-11-29",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 44,
+      "core_only_top_three": [
+        "AAPL",
+        "MSFT",
+        "TSM"
+      ],
+      "frozen_holdings": [
+        "AAPL",
+        "TSM",
+        "MSFT"
+      ]
+    },
+    {
+      "date": "2020-02-28",
+      "momentum_start": "2018-12-27",
+      "momentum_end": "2019-12-27",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-02-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 45,
+      "core_only_top_three": [
+        "T",
+        "AAPL",
+        "PG"
+      ],
+      "frozen_holdings": [
+        "AAPL",
+        "SMH",
+        "SOXX"
+      ]
+    },
+    {
+      "date": "2020-03-31",
+      "momentum_start": "2019-01-30",
+      "momentum_end": "2020-01-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-03-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 44,
+      "core_only_top_three": [
+        "AAPL",
+        "MSFT",
+        "TSM"
+      ],
+      "frozen_holdings": [
+        "AAPL",
+        "NVDA",
+        "MSFT"
+      ]
+    },
+    {
+      "date": "2020-04-30",
+      "momentum_start": "2019-03-01",
+      "momentum_end": "2020-03-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-04-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 40,
+      "core_only_top_three": [
+        "AAPL",
+        "TLT",
+        "GLD"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "AAPL",
+        "MA"
+      ]
+    },
+    {
+      "date": "2020-05-29",
+      "momentum_start": "2019-03-29",
+      "momentum_end": "2020-03-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-05-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 29,
+      "core_only_top_three": [
+        "GLD",
+        "TLT",
+        "NVDA"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "MSFT",
+        "ADBE"
+      ]
+    },
+    {
+      "date": "2020-06-30",
+      "momentum_start": "2019-05-01",
+      "momentum_end": "2020-04-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-06-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 33,
+      "core_only_top_three": [
+        "TSLA",
+        "TLT",
+        "GLD"
+      ],
+      "frozen_holdings": [
+        "TSLA",
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2020-07-31",
+      "momentum_start": "2019-06-03",
+      "momentum_end": "2020-06-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-07-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 34,
+      "core_only_top_three": [
+        "TSLA",
+        "NVDA",
+        "AAPL"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "TSLA",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2020-08-31",
+      "momentum_start": "2019-07-02",
+      "momentum_end": "2020-07-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-08-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 35,
+      "core_only_top_three": [
+        "TSLA",
+        "NVDA",
+        "AAPL"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "PYPL",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2020-09-30",
+      "momentum_start": "2019-08-01",
+      "momentum_end": "2020-07-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-09-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 36,
+      "core_only_top_three": [
+        "TSLA",
+        "NVDA",
+        "TLT"
+      ],
+      "frozen_holdings": [
+        "TSLA",
+        "PYPL",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2020-10-30",
+      "momentum_start": "2019-09-03",
+      "momentum_end": "2020-09-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-10-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 41,
+      "core_only_top_three": [
+        "TSLA",
+        "NVDA",
+        "AAPL"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "AAPL",
+        "TSLA"
+      ]
+    },
+    {
+      "date": "2020-11-30",
+      "momentum_start": "2019-10-01",
+      "momentum_end": "2020-09-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-11-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 36,
+      "core_only_top_three": [
+        "TSLA",
+        "NVDA",
+        "ARKK"
+      ],
+      "frozen_holdings": [
+        "TSLA",
+        "AAPL",
+        "TSM"
+      ]
+    },
+    {
+      "date": "2020-12-31",
+      "momentum_start": "2019-10-31",
+      "momentum_end": "2020-10-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2020-12-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 32,
+      "core_only_top_three": [
+        "TSLA",
+        "NVDA",
+        "ARKK"
+      ],
+      "frozen_holdings": [
+        "TSLA",
+        "TSM",
+        "BABA"
+      ]
+    },
+    {
+      "date": "2021-01-29",
+      "momentum_start": "2019-11-27",
+      "momentum_end": "2020-11-27",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-01-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 41,
+      "core_only_top_three": [
+        "TSLA",
+        "NVDA",
+        "ARKK"
+      ],
+      "frozen_holdings": [
+        "TSLA",
+        "NVDA",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2021-02-26",
+      "momentum_start": "2019-12-26",
+      "momentum_end": "2020-12-24",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-02-26",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "TSLA",
+        "ARKK",
+        "NVDA"
+      ],
+      "frozen_holdings": [
+        "ARKK",
+        "TSLA",
+        "PYPL"
+      ]
+    },
+    {
+      "date": "2021-03-31",
+      "momentum_start": "2020-01-30",
+      "momentum_end": "2021-01-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-03-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 48,
+      "core_only_top_three": [
+        "TSLA",
+        "ARKK",
+        "AMZN"
+      ],
+      "frozen_holdings": [
+        "ARKK",
+        "ASML",
+        "PYPL"
+      ]
+    },
+    {
+      "date": "2021-04-30",
+      "momentum_start": "2020-03-02",
+      "momentum_end": "2021-03-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-04-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "TSLA",
+        "TSM",
+        "PYPL"
+      ],
+      "frozen_holdings": [
+        "PYPL",
+        "ASML",
+        "ARKK"
+      ]
+    },
+    {
+      "date": "2021-05-28",
+      "momentum_start": "2020-03-30",
+      "momentum_end": "2021-03-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-05-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 47,
+      "core_only_top_three": [
+        "TSLA",
+        "XLI",
+        "SPY"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "PYPL",
+        "TSLA"
+      ]
+    },
+    {
+      "date": "2021-06-30",
+      "momentum_start": "2020-04-30",
+      "momentum_end": "2021-04-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-06-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "TSLA",
+        "XLI",
+        "DIS"
+      ],
+      "frozen_holdings": [
+        "ASML",
+        "PYPL",
+        "GOOGL"
+      ]
+    },
+    {
+      "date": "2021-07-30",
+      "momentum_start": "2020-06-01",
+      "momentum_end": "2021-06-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-07-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "TSLA",
+        "TSM",
+        "XLI"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "NVDA",
+        "TSLA"
+      ]
+    },
+    {
+      "date": "2021-08-31",
+      "momentum_start": "2020-08-31",
+      "momentum_end": "2021-07-01",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 43,
+      "core_only_top_three": [
+        "ASML",
+        "BAC",
+        "XLE"
+      ],
+      "frozen_holdings": [
+        "ASML",
+        "NVDA",
+        "BAC"
+      ]
+    },
+    {
+      "date": "2021-09-30",
+      "momentum_start": "2020-07-31",
+      "momentum_end": "2021-08-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-09-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "TSLA",
+        "GOOGL",
+        "ASML"
+      ],
+      "frozen_holdings": [
+        "NKE",
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2021-10-29",
+      "momentum_start": "2020-08-31",
+      "momentum_end": "2021-08-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-10-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "ASML",
+        "GOOGL",
+        "XLF"
+      ],
+      "frozen_holdings": [
+        "LLY",
+        "ASML",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2021-11-30",
+      "momentum_start": "2020-09-30",
+      "momentum_end": "2021-09-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-11-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 44,
+      "core_only_top_three": [
+        "JPM",
+        "GOOGL",
+        "XLF"
+      ],
+      "frozen_holdings": [
+        "ASML",
+        "JPM",
+        "XOM"
+      ]
+    },
+    {
+      "date": "2021-12-31",
+      "momentum_start": "2020-10-30",
+      "momentum_end": "2021-11-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2021-12-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 43,
+      "core_only_top_three": [
+        "XOM",
+        "XLE",
+        "BAC"
+      ],
+      "frozen_holdings": [
+        "BAC",
+        "XOM",
+        "XLE"
+      ]
+    },
+    {
+      "date": "2022-01-31",
+      "momentum_start": "2020-11-30",
+      "momentum_end": "2021-11-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-01-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 41,
+      "core_only_top_three": [
+        "XOM",
+        "GOOGL",
+        "LLY"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "BAC",
+        "XOM"
+      ]
+    },
+    {
+      "date": "2022-02-28",
+      "momentum_start": "2020-12-28",
+      "momentum_end": "2021-12-28",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-02-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 43,
+      "core_only_top_three": [
+        "ABBV",
+        "LLY",
+        "NVDA"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "XLE",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2022-03-31",
+      "momentum_start": "2021-02-01",
+      "momentum_end": "2022-01-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-03-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 42,
+      "core_only_top_three": [
+        "ABBV",
+        "XLE",
+        "XOM"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "XLE",
+        "PFE"
+      ]
+    },
+    {
+      "date": "2022-04-29",
+      "momentum_start": "2021-03-02",
+      "momentum_end": "2022-03-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-04-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 34,
+      "core_only_top_three": [
+        "COST",
+        "UNH",
+        "XLE"
+      ],
+      "frozen_holdings": [
+        "CVX",
+        "XLE",
+        "XOM"
+      ]
+    },
+    {
+      "date": "2022-05-31",
+      "momentum_start": "2021-03-31",
+      "momentum_end": "2022-03-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-05-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 39,
+      "core_only_top_three": [
+        "ABBV",
+        "NVO",
+        "LLY"
+      ],
+      "frozen_holdings": [
+        "NVO",
+        "ABBV",
+        "XOM"
+      ]
+    },
+    {
+      "date": "2022-06-30",
+      "momentum_start": "2021-04-30",
+      "momentum_end": "2022-04-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-06-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 24,
+      "core_only_top_three": [
+        "LLY",
+        "NVO",
+        "CVX"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "XLE",
+        "CVX"
+      ]
+    },
+    {
+      "date": "2022-07-29",
+      "momentum_start": "2021-05-28",
+      "momentum_end": "2022-05-27",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-07-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 20,
+      "core_only_top_three": [
+        "LLY",
+        "CVX",
+        "XOM"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "XLE",
+        "CVX"
+      ]
+    },
+    {
+      "date": "2022-08-31",
+      "momentum_start": "2021-07-01",
+      "momentum_end": "2022-07-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-08-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 14,
+      "core_only_top_three": [
+        "ABBV",
+        "LLY",
+        "PFE"
+      ],
+      "frozen_holdings": [
+        "LLY",
+        "UNH",
+        "NVO"
+      ]
+    },
+    {
+      "date": "2022-09-30",
+      "momentum_start": "2021-08-02",
+      "momentum_end": "2022-08-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-09-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 20,
+      "core_only_top_three": [
+        "XOM",
+        "CVX",
+        "XLE"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "XLE",
+        "CVX"
+      ]
+    },
+    {
+      "date": "2022-10-31",
+      "momentum_start": "2021-08-31",
+      "momentum_end": "2022-08-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-10-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 14,
+      "core_only_top_three": [
+        "XOM",
+        "CVX",
+        "XLE"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "XLE",
+        "SHEL"
+      ]
+    },
+    {
+      "date": "2022-11-30",
+      "momentum_start": "2021-09-30",
+      "momentum_end": "2022-09-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-11-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 10,
+      "core_only_top_three": [
+        "XOM",
+        "CVX",
+        "LLY"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "UNH",
+        "CVX"
+      ]
+    },
+    {
+      "date": "2022-12-30",
+      "momentum_start": "2021-10-29",
+      "momentum_end": "2022-10-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2022-12-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 11,
+      "core_only_top_three": [
+        "XOM",
+        "CVX",
+        "XLE"
+      ],
+      "frozen_holdings": [
+        "CVX",
+        "XLE",
+        "XOM"
+      ]
+    },
+    {
+      "date": "2023-01-31",
+      "momentum_start": "2021-11-29",
+      "momentum_end": "2022-11-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-01-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 17,
+      "core_only_top_three": [
+        "XOM",
+        "MRK",
+        "XLE"
+      ],
+      "frozen_holdings": [
+        "XLE",
+        "XOM",
+        "CVX"
+      ]
+    },
+    {
+      "date": "2023-02-28",
+      "momentum_start": "2021-12-27",
+      "momentum_end": "2022-12-27",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-02-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 17,
+      "core_only_top_three": [
+        "XOM",
+        "MRK",
+        "XLE"
+      ],
+      "frozen_holdings": [
+        "MRK",
+        "NVO",
+        "XOM"
+      ]
+    },
+    {
+      "date": "2023-03-31",
+      "momentum_start": "2022-01-28",
+      "momentum_end": "2023-01-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-03-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 13,
+      "core_only_top_three": [
+        "XOM",
+        "NVO",
+        "LLY"
+      ],
+      "frozen_holdings": [
+        "XOM",
+        "XLE",
+        "NVO"
+      ]
+    },
+    {
+      "date": "2023-04-28",
+      "momentum_start": "2022-02-25",
+      "momentum_end": "2023-02-28",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-04-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 21,
+      "core_only_top_three": [
+        "MRK",
+        "XOM",
+        "NVO"
+      ],
+      "frozen_holdings": [
+        "NVO",
+        "NVDA",
+        "AVGO"
+      ]
+    },
+    {
+      "date": "2023-05-31",
+      "momentum_start": "2022-03-29",
+      "momentum_end": "2023-03-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-05-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 30,
+      "core_only_top_three": [
+        "NVO",
+        "MRK",
+        "XOM"
+      ],
+      "frozen_holdings": [
+        "NVO",
+        "NVDA",
+        "AVGO"
+      ]
+    },
+    {
+      "date": "2023-06-30",
+      "momentum_start": "2022-04-28",
+      "momentum_end": "2023-05-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-06-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 41,
+      "core_only_top_three": [
+        "NVO",
+        "MRK",
+        "LLY"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "research_equity_FB",
+        "NVO"
+      ]
+    },
+    {
+      "date": "2023-07-31",
+      "momentum_start": "2022-05-26",
+      "momentum_end": "2023-05-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-07-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 31,
+      "core_only_top_three": [
+        "NVO",
+        "NVDA",
+        "ORCL"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "research_equity_FB",
+        "LLY"
+      ]
+    },
+    {
+      "date": "2023-08-31",
+      "momentum_start": "2022-06-30",
+      "momentum_end": "2023-07-03",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-08-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "NVDA",
+        "AVGO",
+        "WMT"
+      ],
+      "frozen_holdings": [
+        "AVGO",
+        "NVDA",
+        "ORCL"
+      ]
+    },
+    {
+      "date": "2023-09-29",
+      "momentum_start": "2022-07-29",
+      "momentum_end": "2023-08-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-09-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 46,
+      "core_only_top_three": [
+        "NVDA",
+        "research_equity_FB",
+        "JPM"
+      ],
+      "frozen_holdings": [
+        "AVGO",
+        "JPM",
+        "ORCL"
+      ]
+    },
+    {
+      "date": "2023-10-31",
+      "momentum_start": "2022-08-30",
+      "momentum_end": "2023-08-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-10-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 46,
+      "core_only_top_three": [
+        "NVDA",
+        "research_equity_FB",
+        "AVGO"
+      ],
+      "frozen_holdings": [
+        "AVGO",
+        "LLY",
+        "ADBE"
+      ]
+    },
+    {
+      "date": "2023-11-30",
+      "momentum_start": "2022-09-29",
+      "momentum_end": "2023-10-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-11-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 36,
+      "core_only_top_three": [
+        "NVDA",
+        "research_equity_FB",
+        "ADBE"
+      ],
+      "frozen_holdings": [
+        "ADBE",
+        "NVO",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2023-12-29",
+      "momentum_start": "2022-10-27",
+      "momentum_end": "2023-10-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2023-12-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 37,
+      "core_only_top_three": [
+        "research_equity_FB",
+        "NVDA",
+        "NVO"
+      ],
+      "frozen_holdings": [
+        "NVO",
+        "NVDA",
+        "AVGO"
+      ]
+    },
+    {
+      "date": "2024-01-31",
+      "momentum_start": "2022-11-28",
+      "momentum_end": "2023-11-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-01-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 38,
+      "core_only_top_three": [
+        "research_equity_FB",
+        "NVDA",
+        "MSFT"
+      ],
+      "frozen_holdings": [
+        "NVO",
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2024-02-29",
+      "momentum_start": "2022-12-27",
+      "momentum_end": "2023-12-28",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-02-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 47,
+      "core_only_top_three": [
+        "NVDA",
+        "research_equity_FB",
+        "QQQ"
+      ],
+      "frozen_holdings": [
+        "CRM",
+        "MSFT",
+        "research_equity_FB"
+      ]
+    },
+    {
+      "date": "2024-03-28",
+      "momentum_start": "2023-01-26",
+      "momentum_end": "2024-01-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-03-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "NVDA",
+        "research_equity_FB",
+        "MSFT"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "AMD",
+        "research_equity_FB"
+      ]
+    },
+    {
+      "date": "2024-04-30",
+      "momentum_start": "2023-02-28",
+      "momentum_end": "2024-02-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-04-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "LLY",
+        "NVDA",
+        "research_equity_FB"
+      ],
+      "frozen_holdings": [
+        "research_equity_FB",
+        "NVDA",
+        "AVGO"
+      ]
+    },
+    {
+      "date": "2024-05-31",
+      "momentum_start": "2023-03-30",
+      "momentum_end": "2024-04-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-05-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "LLY",
+        "NVDA",
+        "research_equity_FB"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "research_equity_FB",
+        "AVGO"
+      ]
+    },
+    {
+      "date": "2024-06-28",
+      "momentum_start": "2023-04-27",
+      "momentum_end": "2024-04-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-06-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "NVDA",
+        "LLY",
+        "COST"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "LLY",
+        "TM"
+      ]
+    },
+    {
+      "date": "2024-07-31",
+      "momentum_start": "2023-05-30",
+      "momentum_end": "2024-05-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-07-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 42,
+      "core_only_top_three": [
+        "COST",
+        "LLY",
+        "NFLX"
+      ],
+      "frozen_holdings": [
+        "NVDA",
+        "LLY",
+        "NVO"
+      ]
+    },
+    {
+      "date": "2024-08-30",
+      "momentum_start": "2023-06-30",
+      "momentum_end": "2024-07-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-08-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 46,
+      "core_only_top_three": [
+        "COST",
+        "NVDA",
+        "LLY"
+      ],
+      "frozen_holdings": [
+        "GOOGL",
+        "COST",
+        "LLY"
+      ]
+    },
+    {
+      "date": "2024-09-30",
+      "momentum_start": "2023-07-31",
+      "momentum_end": "2024-07-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-09-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 47,
+      "core_only_top_three": [
+        "COST",
+        "NVDA",
+        "SAP"
+      ],
+      "frozen_holdings": [
+        "SAP",
+        "COST",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2024-10-31",
+      "momentum_start": "2023-08-31",
+      "momentum_end": "2024-09-03",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-10-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 49,
+      "core_only_top_three": [
+        "COST",
+        "research_equity_FB",
+        "SAP"
+      ],
+      "frozen_holdings": [
+        "research_equity_FB",
+        "SAP",
+        "COST"
+      ]
+    },
+    {
+      "date": "2024-11-29",
+      "momentum_start": "2023-09-29",
+      "momentum_end": "2024-10-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-11-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 48,
+      "core_only_top_three": [
+        "research_equity_FB",
+        "NVDA",
+        "SAP"
+      ],
+      "frozen_holdings": [
+        "research_equity_FB",
+        "SAP",
+        "AVGO"
+      ]
+    },
+    {
+      "date": "2024-12-31",
+      "momentum_start": "2023-10-30",
+      "momentum_end": "2024-10-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2024-12-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "NVDA",
+        "COST",
+        "research_equity_FB"
+      ],
+      "frozen_holdings": [
+        "research_equity_FB",
+        "SAP",
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2025-01-31",
+      "momentum_start": "2023-11-28",
+      "momentum_end": "2024-11-27",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-01-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 47,
+      "core_only_top_three": [
+        "WMT",
+        "COST",
+        "NVDA"
+      ],
+      "frozen_holdings": [
+        "NFLX",
+        "TMUS",
+        "WMT"
+      ]
+    },
+    {
+      "date": "2025-02-28",
+      "momentum_start": "2023-12-26",
+      "momentum_end": "2024-12-26",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-02-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 44,
+      "core_only_top_three": [
+        "WMT",
+        "SAP",
+        "NVDA"
+      ],
+      "frozen_holdings": [
+        "NFLX",
+        "TSM",
+        "SAP"
+      ]
+    },
+    {
+      "date": "2025-03-31",
+      "momentum_start": "2024-01-26",
+      "momentum_end": "2025-01-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-03-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 41,
+      "core_only_top_three": [
+        "GLD",
+        "WMT",
+        "JPM"
+      ],
+      "frozen_holdings": [
+        "JPM",
+        "NFLX",
+        "TSLA"
+      ]
+    },
+    {
+      "date": "2025-04-30",
+      "momentum_start": "2024-02-27",
+      "momentum_end": "2025-02-28",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-04-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 42,
+      "core_only_top_three": [
+        "PM",
+        "PLTR",
+        "GLD"
+      ],
+      "frozen_holdings": [
+        "PLTR",
+        "BABA",
+        "NFLX"
+      ]
+    },
+    {
+      "date": "2025-05-30",
+      "momentum_start": "2024-03-27",
+      "momentum_end": "2025-03-31",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-05-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 39,
+      "core_only_top_three": [
+        "PM",
+        "PLTR",
+        "GLD"
+      ],
+      "frozen_holdings": [
+        "BABA",
+        "PM",
+        "SAP"
+      ]
+    },
+    {
+      "date": "2025-06-30",
+      "momentum_start": "2024-04-25",
+      "momentum_end": "2025-04-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-06-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 29,
+      "core_only_top_three": [
+        "PLTR",
+        "PM",
+        "NFLX"
+      ],
+      "frozen_holdings": [
+        "SAP",
+        "PLTR",
+        "PM"
+      ]
+    },
+    {
+      "date": "2025-07-31",
+      "momentum_start": "2024-05-28",
+      "momentum_end": "2025-05-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-07-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 38,
+      "core_only_top_three": [
+        "PLTR",
+        "WMT",
+        "NFLX"
+      ],
+      "frozen_holdings": [
+        "AVGO",
+        "GE",
+        "PLTR"
+      ]
+    },
+    {
+      "date": "2025-08-29",
+      "momentum_start": "2024-08-27",
+      "momentum_end": "2025-07-01",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 39,
+      "core_only_top_three": [
+        "PLTR",
+        "NFLX",
+        "AVGO"
+      ],
+      "frozen_holdings": [
+        "PLTR",
+        "AVGO",
+        "ORCL"
+      ]
+    },
+    {
+      "date": "2025-09-30",
+      "momentum_start": "2024-09-26",
+      "momentum_end": "2025-07-31",
+      "skipped_sessions": 42,
+      "risk_last_session": null,
+      "momentum_weight": 0.5,
+      "relative_risk_active": false,
+      "eligible": 40,
+      "core_only_top_three": [
+        "PLTR",
+        "AVGO",
+        "NFLX"
+      ],
+      "frozen_holdings": [
+        "PLTR",
+        "AVGO",
+        "ORCL"
+      ]
+    },
+    {
+      "date": "2025-10-31",
+      "momentum_start": "2024-08-29",
+      "momentum_end": "2025-09-03",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-10-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 42,
+      "core_only_top_three": [
+        "PLTR",
+        "GE",
+        "NFLX"
+      ],
+      "frozen_holdings": [
+        "ARKK",
+        "AVGO",
+        "GOOGL"
+      ]
+    },
+    {
+      "date": "2025-11-28",
+      "momentum_start": "2024-09-26",
+      "momentum_end": "2025-09-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-11-28",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 42,
+      "core_only_top_three": [
+        "PLTR",
+        "GE",
+        "JPM"
+      ],
+      "frozen_holdings": [
+        "ARKK",
+        "TSLA",
+        "PLTR"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "momentum_start": "2024-10-28",
+      "momentum_end": "2025-10-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2025-12-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 45,
+      "core_only_top_three": [
+        "PLTR",
+        "GE",
+        "AVGO"
+      ],
+      "frozen_holdings": [
+        "GOOGL",
+        "MU",
+        "BABA"
+      ]
+    },
+    {
+      "date": "2026-01-30",
+      "momentum_start": "2024-11-25",
+      "momentum_end": "2025-11-28",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-01-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 44,
+      "core_only_top_three": [
+        "GOOGL",
+        "PLTR",
+        "AVGO"
+      ],
+      "frozen_holdings": [
+        "MU",
+        "GOOGL",
+        "LLY"
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "momentum_start": "2024-12-23",
+      "momentum_end": "2025-12-26",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-02-27",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 43,
+      "core_only_top_three": [
+        "MU",
+        "GOOGL",
+        "JNJ"
+      ],
+      "frozen_holdings": [
+        "MU",
+        "BABA",
+        "GOOGL"
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "momentum_start": "2025-01-28",
+      "momentum_end": "2026-01-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-03-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": true,
+      "eligible": 45,
+      "core_only_top_three": [
+        "MU",
+        "JNJ",
+        "GOOGL"
+      ],
+      "frozen_holdings": [
+        "MU",
+        "ASML",
+        "AMD"
+      ]
+    },
+    {
+      "date": "2026-04-30",
+      "momentum_start": "2025-02-27",
+      "momentum_end": "2026-03-02",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-04-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 43,
+      "core_only_top_three": [
+        "MU",
+        "JNJ",
+        "CAT"
+      ],
+      "frozen_holdings": [
+        "MU",
+        "CAT",
+        "ASML"
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "momentum_start": "2025-03-27",
+      "momentum_end": "2026-03-30",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-05-29",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 36,
+      "core_only_top_three": [
+        "JNJ",
+        "MU",
+        "LRCX"
+      ],
+      "frozen_holdings": [
+        "TSM",
+        "LRCX",
+        "MU"
+      ]
+    },
+    {
+      "date": "2026-06-30",
+      "momentum_start": "2025-04-28",
+      "momentum_end": "2026-04-29",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-06-30",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 41,
+      "core_only_top_three": [
+        "MU",
+        "INTC",
+        "LRCX"
+      ],
+      "frozen_holdings": [
+        "INTC",
+        "AMD",
+        "CAT"
+      ]
+    },
+    {
+      "date": "2026-07-31",
+      "momentum_start": "2025-05-29",
+      "momentum_end": "2026-06-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-07-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 40,
+      "core_only_top_three": [
+        "MU",
+        "INTC",
+        "AMD"
+      ],
+      "frozen_holdings": [
+        "INTC",
+        "AMD",
+        "SOXX"
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "momentum_start": "2025-06-30",
+      "momentum_end": "2026-07-01",
+      "skipped_sessions": 42,
+      "risk_last_session": "2026-08-31",
+      "momentum_weight": 0.52,
+      "relative_risk_active": false,
+      "eligible": 39,
+      "core_only_top_three": [
+        "MU",
+        "INTC",
+        "AMD"
+      ],
+      "frozen_holdings": [
+        "MU",
+        "INTC",
+        "AMD"
+      ]
+    }
+  ],
+  "max_scalar_vs_frozen_delta_abs_error": 3.122502256758253e-17,
+  "selector": {
+    "budget": 0.05,
+    "ceiling": 5,
+    "gap": 0.02
+  },
+  "initial_partial_order_exact": true,
+  "scope": "Score identity on the frozen input bundle, with no performance or publication-vintage claim."
+}
