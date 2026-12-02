@@ -1,0 +1,2967 @@
+[
+  {
+    "date": "2016-08-17",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2016-08-16",
+      "rank32": "CSCO",
+      "rank33": "PEP",
+      "rank_gap_fraction": 0.0070485747933777265,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AMZN",
+      "research_equity_FB",
+      "CVX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "research_equity_FB",
+      "CVX"
+    ]
+  },
+  {
+    "date": "2016-08-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2016-08-30",
+      "rank32": "CSCO",
+      "rank33": "CMCSA",
+      "rank_gap_fraction": 0.005396503470825875,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AMZN",
+      "CVX",
+      "INTC"
+    ],
+    "changed_baskets": {
+      "early/all36": [
+        "AMZN",
+        "CVX",
+        "XOM"
+      ],
+      "early/all_except_focal": [
+        "AMZN",
+        "CVX",
+        "XOM"
+      ],
+      "wide/swap34_keep_tsm_pm": [
+        "AMZN",
+        "CVX",
+        "XOM"
+      ],
+      "wide/all36": [
+        "AMZN",
+        "CVX",
+        "XOM"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "CVX",
+      "INTC"
+    ]
+  },
+  {
+    "date": "2016-09-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2016-09-29",
+      "rank32": "PEP",
+      "rank33": "BAC",
+      "rank_gap_fraction": 0.002448882701956201,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AMZN",
+      "BABA",
+      "research_equity_FB"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "BABA",
+      "research_equity_FB"
+    ]
+  },
+  {
+    "date": "2016-10-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2016-10-28",
+      "rank32": "TSM",
+      "rank33": "HD",
+      "rank_gap_fraction": 0.0007624718722480939,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "TSM",
+      "BABA",
+      "WMT"
+    ],
+    "changed_baskets": {
+      "early/all36": [
+        "BABA",
+        "WMT",
+        "AMZN"
+      ],
+      "early/all_except_focal": [
+        "BABA",
+        "WMT",
+        "AMZN"
+      ],
+      "wide/all36": [
+        "BABA",
+        "WMT",
+        "AMZN"
+      ],
+      "joint/36_nearest": [
+        "BABA",
+        "WMT",
+        "AMZN"
+      ],
+      "joint/36_deeper_all": [
+        "BABA",
+        "WMT",
+        "AMZN"
+      ],
+      "joint/36_deeper_reviewed": [
+        "BABA",
+        "WMT",
+        "AMZN"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "TSM",
+      "BABA",
+      "WMT"
+    ]
+  },
+  {
+    "date": "2016-11-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2016-11-29",
+      "rank32": "C",
+      "rank33": "HD",
+      "rank_gap_fraction": 0.0005095689514742485,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BABA",
+      "SMH",
+      "SOXX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA"
+    ]
+  },
+  {
+    "date": "2016-12-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2016-12-29",
+      "rank32": "MRK",
+      "rank33": "ORCL",
+      "rank_gap_fraction": 0.02542598769775073,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "BABA",
+      "research_equity_FB",
+      "AMZN"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "research_equity_FB",
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2017-01-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-01-30",
+      "rank32": "HD",
+      "rank33": "IBM",
+      "rank_gap_fraction": 0.00908436368017318,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BAC",
+      "BABA",
+      "JPM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "BABA",
+      "JPM"
+    ]
+  },
+  {
+    "date": "2017-02-28",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-02-27",
+      "rank32": "CSCO",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.004313227921191931,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BAC",
+      "JPM",
+      "AMZN"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "JPM",
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2017-03-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-03-30",
+      "rank32": "INTC",
+      "rank33": "CSCO",
+      "rank_gap_fraction": 0.000360701504989569,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BAC",
+      "JPM",
+      "AMZN"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "JPM",
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2017-04-28",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-04-27",
+      "rank32": "PM",
+      "rank33": "CSCO",
+      "rank_gap_fraction": 0.011431145104848994,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BAC",
+      "AAPL",
+      "SOXX"
+    ],
+    "changed_baskets": {
+      "early/all36": [
+        "BAC",
+        "AAPL",
+        "JPM"
+      ],
+      "wide/all36": [
+        "BAC",
+        "AAPL",
+        "JPM"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "AAPL"
+    ]
+  },
+  {
+    "date": "2017-05-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-05-30",
+      "rank32": "HSBC",
+      "rank33": "DIS",
+      "rank_gap_fraction": 0.000787936745431761,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BAC",
+      "AMZN",
+      "JPM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "AMZN",
+      "JPM"
+    ]
+  },
+  {
+    "date": "2017-06-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-06-29",
+      "rank32": "UNH",
+      "rank33": "MRK",
+      "rank_gap_fraction": 0.014530211005138405,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AAPL",
+      "BAC",
+      "SMH"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AAPL",
+      "BAC"
+    ]
+  },
+  {
+    "date": "2017-07-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-07-28",
+      "rank32": "TSM",
+      "rank33": "HD",
+      "rank_gap_fraction": 0.043603162746655766,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "BABA",
+      "AAPL",
+      "BAC"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "AAPL",
+      "BAC"
+    ]
+  },
+  {
+    "date": "2017-08-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-08-30",
+      "rank32": "PM",
+      "rank33": "HD",
+      "rank_gap_fraction": 0.02081691539445396,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "BAC",
+      "C",
+      "HSBC"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "C",
+      "HSBC"
+    ]
+  },
+  {
+    "date": "2017-09-29",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-09-28",
+      "rank32": "CMCSA",
+      "rank33": "INTC",
+      "rank_gap_fraction": 0.0027937450378434647,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BABA",
+      "HSBC",
+      "BAC"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "HSBC",
+      "BAC"
+    ]
+  },
+  {
+    "date": "2017-10-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-10-30",
+      "rank32": "TM",
+      "rank33": "GE",
+      "rank_gap_fraction": 0.048108844103635695,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "BABA",
+      "AAPL",
+      "ARKK"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "AAPL"
+    ]
+  },
+  {
+    "date": "2017-11-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-11-29",
+      "rank32": "CSCO",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.0016575774346871963,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BABA",
+      "research_equity_FB",
+      "ARKK"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "research_equity_FB"
+    ]
+  },
+  {
+    "date": "2017-12-29",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2017-12-28",
+      "rank32": "TM",
+      "rank33": "CSCO",
+      "rank_gap_fraction": 0.000554005030221294,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BABA",
+      "AMZN",
+      "ARKK"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2018-01-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-01-30",
+      "rank32": "C",
+      "rank33": "KO",
+      "rank_gap_fraction": 0.029075657869181093,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "BABA",
+      "AMZN",
+      "AAPL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "AMZN",
+      "AAPL"
+    ]
+  },
+  {
+    "date": "2018-02-28",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-02-27",
+      "rank32": "NVS",
+      "rank33": "CHL",
+      "rank_gap_fraction": 0.018880529803757984,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AMZN",
+      "WMT",
+      "BA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "WMT",
+      "BA"
+    ]
+  },
+  {
+    "date": "2018-03-29",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-03-28",
+      "rank32": "KO",
+      "rank33": "ORCL",
+      "rank_gap_fraction": 0.003449194923459853,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "WMT",
+      "AMZN",
+      "UNH"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "WMT",
+      "AMZN",
+      "UNH"
+    ]
+  },
+  {
+    "date": "2018-04-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-04-27",
+      "rank32": "KO",
+      "rank33": "PG",
+      "rank_gap_fraction": 0.0049196554406139015,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BA",
+      "AMZN",
+      "ARKK"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BA",
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2018-05-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-05-30",
+      "rank32": "CHL",
+      "rank33": "BUD",
+      "rank_gap_fraction": 0.002701012784866119,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BA",
+      "MA",
+      "AMZN"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BA",
+      "MA",
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2018-06-29",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-06-28",
+      "rank32": "TSM",
+      "rank33": "ORCL",
+      "rank_gap_fraction": 0.02878787903789659,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "AMZN",
+      "MA",
+      "MSFT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "MA",
+      "MSFT"
+    ]
+  },
+  {
+    "date": "2018-07-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-07-30",
+      "rank32": "ORCL",
+      "rank33": "HSBC",
+      "rank_gap_fraction": 0.0014314218111084465,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BA",
+      "AMZN",
+      "MSFT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BA",
+      "AMZN",
+      "MSFT"
+    ]
+  },
+  {
+    "date": "2018-08-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-08-30",
+      "rank32": "BUD",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.02043659521798702,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "AMZN",
+      "MA",
+      "BA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "MA",
+      "BA"
+    ]
+  },
+  {
+    "date": "2018-09-28",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-09-27",
+      "rank32": "MRK",
+      "rank33": "C",
+      "rank_gap_fraction": 0.024485519034078473,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "AMZN",
+      "BA",
+      "MA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "BA",
+      "MA"
+    ]
+  },
+  {
+    "date": "2018-10-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-10-30",
+      "rank32": "ORCL",
+      "rank33": "CMCSA",
+      "rank_gap_fraction": 0.06499082773109022,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "AMZN",
+      "AAPL",
+      "MSFT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "AAPL",
+      "MSFT"
+    ]
+  },
+  {
+    "date": "2018-11-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-11-29",
+      "rank32": "ORCL",
+      "rank33": "CMCSA",
+      "rank_gap_fraction": 0.01190081960549505,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AMZN",
+      "CSCO",
+      "MSFT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AMZN",
+      "CSCO",
+      "MSFT"
+    ]
+  },
+  {
+    "date": "2018-12-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2018-12-28",
+      "rank32": "TM",
+      "rank33": "HSBC",
+      "rank_gap_fraction": 0.017890620916034328,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AAPL",
+      "BA",
+      "CSCO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AAPL",
+      "BA",
+      "CSCO"
+    ]
+  },
+  {
+    "date": "2019-01-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-01-30",
+      "rank32": "ORCL",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.031698447581049116,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "CSCO",
+      "MSFT",
+      "PFE"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "CSCO",
+      "MSFT",
+      "PFE"
+    ]
+  },
+  {
+    "date": "2019-02-28",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-02-27",
+      "rank32": "ORCL",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.07350302817542809,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "MSFT",
+      "PFE",
+      "MA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MSFT",
+      "PFE",
+      "MA"
+    ]
+  },
+  {
+    "date": "2019-03-29",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-03-28",
+      "rank32": "ORCL",
+      "rank33": "CMCSA",
+      "rank_gap_fraction": 0.0010589797361546527,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BA",
+      "MA",
+      "PG"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BA",
+      "MA",
+      "PG"
+    ]
+  },
+  {
+    "date": "2019-04-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-04-29",
+      "rank32": "CMCSA",
+      "rank33": "CHL",
+      "rank_gap_fraction": 0.009705665997835844,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "BA",
+      "MA",
+      "PG"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BA",
+      "MA",
+      "PG"
+    ]
+  },
+  {
+    "date": "2019-05-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-05-30",
+      "rank32": "TSM",
+      "rank33": "CHL",
+      "rank_gap_fraction": 0.033150937755219934,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "MA",
+      "V",
+      "AMZN"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MA",
+      "V",
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2019-06-28",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-06-27",
+      "rank32": "ORCL",
+      "rank33": "CMCSA",
+      "rank_gap_fraction": 0.00032131018685266355,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "MA",
+      "MSFT",
+      "VGT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MA",
+      "MSFT"
+    ]
+  },
+  {
+    "date": "2019-07-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-07-30",
+      "rank32": "BUD",
+      "rank33": "BA",
+      "rank_gap_fraction": 0.016555686598891617,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "DIS",
+      "NVS",
+      "MA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "DIS",
+      "NVS",
+      "MA"
+    ]
+  },
+  {
+    "date": "2019-08-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-08-29",
+      "rank32": "PFE",
+      "rank33": "PEP",
+      "rank_gap_fraction": 0.033266062104847505,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "MSFT",
+      "NVS",
+      "DIS"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MSFT",
+      "NVS",
+      "DIS"
+    ]
+  },
+  {
+    "date": "2019-09-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-09-27",
+      "rank32": "PFE",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.02720828100223205,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "MSFT",
+      "DIS",
+      "MA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MSFT",
+      "DIS",
+      "MA"
+    ]
+  },
+  {
+    "date": "2019-10-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-10-30",
+      "rank32": "BA",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.010648039754843852,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "MRK",
+      "MA",
+      "PG"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MRK",
+      "MA",
+      "PG"
+    ]
+  },
+  {
+    "date": "2019-11-29",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-11-27",
+      "rank32": "TM",
+      "rank33": "CSCO",
+      "rank_gap_fraction": 0.030180055545760753,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "TSM",
+      "HD",
+      "MA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "TSM",
+      "HD",
+      "MA"
+    ]
+  },
+  {
+    "date": "2019-12-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2019-12-30",
+      "rank32": "TM",
+      "rank33": "PEP",
+      "rank_gap_fraction": 0.03958024039042618,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "AAPL",
+      "TSM",
+      "MA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AAPL",
+      "TSM",
+      "MA"
+    ]
+  },
+  {
+    "date": "2020-01-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-01-30",
+      "rank32": "WFC",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.0019801116354636328,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AAPL",
+      "TSM",
+      "MSFT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AAPL",
+      "TSM",
+      "MSFT"
+    ]
+  },
+  {
+    "date": "2020-02-28",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-02-27",
+      "rank32": "WFC",
+      "rank33": "CSCO",
+      "rank_gap_fraction": 0.034034907819132654,
+      "opposite_one_pct_can_reverse": false
+    },
+    "selected": [
+      "AAPL",
+      "SMH",
+      "SOXX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AAPL"
+    ]
+  },
+  {
+    "date": "2020-03-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-03-30",
+      "rank32": "ORCL",
+      "rank33": "XOM",
+      "rank_gap_fraction": 0.017831602914484046,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "AAPL",
+      "NVDA",
+      "MSFT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AAPL",
+      "NVDA",
+      "MSFT"
+    ]
+  },
+  {
+    "date": "2020-04-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-04-29",
+      "rank32": "TM",
+      "rank33": "SHEL",
+      "rank_gap_fraction": 0.003958212978688369,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "NVDA",
+      "AAPL",
+      "MA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "AAPL",
+      "MA"
+    ]
+  },
+  {
+    "date": "2020-05-29",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-05-28",
+      "rank32": "CMCSA",
+      "rank33": "TM",
+      "rank_gap_fraction": 0.004981635189364786,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "NVDA",
+      "MSFT",
+      "ADBE"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "MSFT",
+      "ADBE"
+    ]
+  },
+  {
+    "date": "2020-06-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-06-29",
+      "rank32": "PEP",
+      "rank33": "PFE",
+      "rank_gap_fraction": 0.0031096159042829363,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "TSLA",
+      "MSFT",
+      "NVDA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "TSLA",
+      "MSFT",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2020-07-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-07-30",
+      "rank32": "NVS",
+      "rank33": "PEP",
+      "rank_gap_fraction": 0.004635200475145318,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "NVDA",
+      "TSLA",
+      "ARKK"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "TSLA"
+    ]
+  },
+  {
+    "date": "2020-08-31",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-08-28",
+      "rank32": "SAP",
+      "rank33": "NVS",
+      "rank_gap_fraction": 0.0012977857223703815,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "NVDA",
+      "PYPL",
+      "ARKK"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "PYPL"
+    ]
+  },
+  {
+    "date": "2020-09-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-09-29",
+      "rank32": "NVS",
+      "rank33": "NKE",
+      "rank_gap_fraction": 0.01640360686066966,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "TSLA",
+      "PYPL",
+      "NVDA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "TSLA",
+      "PYPL",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2020-10-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-10-29",
+      "rank32": "TMO",
+      "rank33": "ABT",
+      "rank_gap_fraction": 0.004115302958247913,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "NVDA",
+      "AAPL",
+      "TSLA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "AAPL",
+      "TSLA"
+    ]
+  },
+  {
+    "date": "2020-11-30",
+    "status": "proxy_early",
+    "evidence": {
+      "cutoff": "2020-11-27",
+      "rank32": "MRK",
+      "rank33": "PEP",
+      "rank_gap_fraction": 0.011097910524286103,
+      "opposite_one_pct_can_reverse": true
+    },
+    "selected": [
+      "TSLA",
+      "AAPL",
+      "TSM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "TSLA",
+      "AAPL",
+      "TSM"
+    ]
+  },
+  {
+    "date": "2020-12-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2020-12-30",
+      "rank32": "CRM",
+      "rank33": "MRK",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 260,
+        "registry_exclusion": 20,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 4,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "TSLA",
+      "TSM",
+      "BABA"
+    ],
+    "changed_baskets": {
+      "deep_1186": [
+        "TSLA",
+        "TSM",
+        "NVDA"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "TSLA",
+      "TSM",
+      "BABA"
+    ]
+  },
+  {
+    "date": "2021-01-29",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-01-28",
+      "rank32": "CRM",
+      "rank33": "PDD",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 261,
+        "registry_exclusion": 19,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 4,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "TSLA",
+      "NVDA",
+      "ARKK"
+    ],
+    "changed_baskets": {
+      "wide/swap34_keep_tsm_pm": [
+        "TSLA",
+        "PDD",
+        "NVDA"
+      ],
+      "wide/swap33_keep_three_pairs": [
+        "TSLA",
+        "PDD",
+        "NVDA"
+      ],
+      "wide/all36": [
+        "TSLA",
+        "PDD",
+        "NVDA"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "TSLA",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2021-02-26",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-02-25",
+      "rank32": "CRM",
+      "rank33": "PDD",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 242,
+        "registry_exclusion": 19,
+        "retrospective_interval": 1,
+        "same_date_cap": 19,
+        "official_lifecycle_exclusion": 4,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "ARKK",
+      "TSLA",
+      "PYPL"
+    ],
+    "changed_baskets": {
+      "wide/swap34_keep_tsm_pm": [
+        "PDD",
+        "TSLA",
+        "ARKK"
+      ],
+      "wide/swap33_keep_three_pairs": [
+        "PDD",
+        "TSLA",
+        "ARKK"
+      ],
+      "wide/all36": [
+        "PDD",
+        "TSLA",
+        "ARKK"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "TSLA",
+      "PYPL"
+    ]
+  },
+  {
+    "date": "2021-03-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-03-30",
+      "rank32": "TM",
+      "rank33": "ABT",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 232,
+        "registry_exclusion": 19,
+        "retrospective_interval": 1,
+        "same_date_cap": 29,
+        "official_lifecycle_exclusion": 4,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "ARKK",
+      "ASML",
+      "PYPL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "ASML",
+      "PYPL"
+    ]
+  },
+  {
+    "date": "2021-04-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-04-29",
+      "rank32": "CSCO",
+      "rank33": "CRM",
+      "additional_issuer_evidence_counts": {
+        "same_date_cap": 137,
+        "quote_adjusted": 125,
+        "registry_exclusion": 19,
+        "official_lifecycle_exclusion": 3,
+        "filing_or_event_scenario": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "PYPL",
+      "ASML",
+      "ARKK"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "PYPL",
+      "ASML"
+    ]
+  },
+  {
+    "date": "2021-05-28",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-05-27",
+      "rank32": "NFLX",
+      "rank33": "PFE",
+      "additional_issuer_evidence_counts": {
+        "same_date_cap": 18,
+        "quote_adjusted": 244,
+        "registry_exclusion": 19,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 3,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "BAC",
+      "PYPL",
+      "TSLA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "PYPL",
+      "TSLA"
+    ]
+  },
+  {
+    "date": "2021-06-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-06-29",
+      "rank32": "CRM",
+      "rank33": "ORCL",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 262,
+        "registry_exclusion": 19,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 3,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "ASML",
+      "PYPL",
+      "GOOGL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "ASML",
+      "PYPL",
+      "GOOGL"
+    ]
+  },
+  {
+    "date": "2021-07-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-07-29",
+      "rank32": "LLY",
+      "rank33": "CSCO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 263,
+        "registry_exclusion": 18,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 2,
+        "filing_or_event_scenario": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "BAC",
+      "NVDA",
+      "TSLA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "NVDA",
+      "TSLA"
+    ]
+  },
+  {
+    "date": "2021-08-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-08-30",
+      "rank32": "TM",
+      "rank33": "KO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 264,
+        "registry_exclusion": 17,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 2,
+        "filing_or_event_scenario": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "ASML",
+      "NVDA",
+      "BAC"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "ASML",
+      "NVDA",
+      "BAC"
+    ]
+  },
+  {
+    "date": "2021-09-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-09-29",
+      "rank32": "NKE",
+      "rank33": "KO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 265,
+        "registry_exclusion": 16,
+        "retrospective_interval": 1,
+        "filing_or_event_scenario": 2,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "NKE",
+      "TSLA",
+      "NVDA"
+    ],
+    "changed_baskets": {
+      "deep_1186": [
+        "TSLA",
+        "NVDA",
+        "GOOGL"
+      ],
+      "wide/swap34_keep_tsm_pm": [
+        "TSLA",
+        "NVDA",
+        "GOOGL"
+      ],
+      "wide/swap33_keep_three_pairs": [
+        "TSLA",
+        "NVDA",
+        "GOOGL"
+      ],
+      "wide/all36": [
+        "TSLA",
+        "NVDA",
+        "GOOGL"
+      ],
+      "joint/33_deeper_all": [
+        "TSLA",
+        "NVDA",
+        "GOOGL"
+      ],
+      "joint/36_deeper_all": [
+        "TSLA",
+        "NVDA",
+        "GOOGL"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "NKE",
+      "TSLA",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2021-10-29",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-10-28",
+      "rank32": "LLY",
+      "rank33": "PFE",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 266,
+        "registry_exclusion": 15,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 2,
+        "filing_or_event_scenario": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "LLY",
+      "ASML",
+      "NVDA"
+    ],
+    "changed_baskets": {
+      "deep_1186": [
+        "ASML",
+        "NVDA",
+        "NKE"
+      ],
+      "wide/swap34_keep_tsm_pm": [
+        "ASML",
+        "NVDA",
+        "NKE"
+      ],
+      "wide/swap33_keep_three_pairs": [
+        "ASML",
+        "NVDA",
+        "NKE"
+      ],
+      "wide/all36": [
+        "ASML",
+        "NVDA",
+        "NKE"
+      ],
+      "joint/33_deeper_all": [
+        "ASML",
+        "NVDA",
+        "NKE"
+      ],
+      "joint/36_deeper_all": [
+        "ASML",
+        "NVDA",
+        "NKE"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "LLY",
+      "ASML",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2021-11-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-11-29",
+      "rank32": "COST",
+      "rank33": "LLY",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 267,
+        "registry_exclusion": 14,
+        "retrospective_interval": 1,
+        "filing_or_event_scenario": 3,
+        "official_lifecycle_exclusion": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "ASML",
+      "JPM",
+      "XOM"
+    ],
+    "changed_baskets": {
+      "wide/swap34_keep_tsm_pm": [
+        "LLY",
+        "ASML",
+        "JPM"
+      ],
+      "wide/swap33_keep_three_pairs": [
+        "LLY",
+        "ASML",
+        "JPM"
+      ],
+      "wide/all36": [
+        "LLY",
+        "ASML",
+        "JPM"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "ASML",
+      "JPM",
+      "XOM"
+    ]
+  },
+  {
+    "date": "2021-12-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2021-12-30",
+      "rank32": "NVO",
+      "rank33": "TM",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 270,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 1,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "BAC",
+      "XOM",
+      "XLE"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BAC",
+      "XOM"
+    ]
+  },
+  {
+    "date": "2022-01-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-01-28",
+      "rank32": "AVGO",
+      "rank33": "NKE",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 270,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 1,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "NVDA",
+      "BAC",
+      "XOM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "BAC",
+      "XOM"
+    ]
+  },
+  {
+    "date": "2022-02-28",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-02-25",
+      "rank32": "NVO",
+      "rank33": "COST",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 84,
+        "same_date_cap": 185,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 2,
+        "filing_or_event_scenario": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "XOM",
+      "XLE",
+      "NVDA"
+    ],
+    "changed_baskets": {
+      "deep_1186": [
+        "XOM",
+        "XLE",
+        "ABBV"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2022-03-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-03-30",
+      "rank32": "CSCO",
+      "rank33": "TMO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 268,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 2,
+        "filing_or_event_scenario": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "XOM",
+      "XLE",
+      "PFE"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "PFE"
+    ]
+  },
+  {
+    "date": "2022-04-29",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-04-28",
+      "rank32": "MRK",
+      "rank33": "DIS",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 271,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "CVX",
+      "XLE",
+      "XOM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "date": "2022-05-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-05-27",
+      "rank32": "SHEL",
+      "rank33": "TMO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 271,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 1
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "NVO",
+      "ABBV",
+      "XOM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVO",
+      "ABBV",
+      "XOM"
+    ]
+  },
+  {
+    "date": "2022-06-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-06-29",
+      "rank32": "COST",
+      "rank33": "AZN",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 269,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "filing_or_event_scenario": 1,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "XOM",
+      "XLE",
+      "CVX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "CVX"
+    ]
+  },
+  {
+    "date": "2022-07-29",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-07-28",
+      "rank32": "TM",
+      "rank33": "AVGO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 270,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "XOM",
+      "XLE",
+      "CVX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "CVX"
+    ]
+  },
+  {
+    "date": "2022-08-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-08-30",
+      "rank32": "ASML",
+      "rank33": "AVGO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 270,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "LLY",
+      "UNH",
+      "NVO"
+    ],
+    "changed_baskets": {
+      "deep_1186": [
+        "LLY",
+        "UNH",
+        "XOM"
+      ],
+      "wide/swap34_keep_tsm_pm": [
+        "LLY",
+        "UNH",
+        "XOM"
+      ],
+      "wide/swap33_keep_three_pairs": [
+        "LLY",
+        "UNH",
+        "XOM"
+      ],
+      "wide/all36": [
+        "LLY",
+        "UNH",
+        "XOM"
+      ]
+    },
+    "selected_issuer_lineage_gaps": [
+      "LLY",
+      "UNH",
+      "NVO"
+    ]
+  },
+  {
+    "date": "2022-09-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-09-29",
+      "rank32": "TM",
+      "rank33": "SHEL",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 230,
+        "same_date_cap": 39,
+        "registry_exclusion": 13,
+        "retrospective_interval": 1,
+        "filing_or_event_scenario": 1,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "XOM",
+      "XLE",
+      "CVX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "CVX"
+    ]
+  },
+  {
+    "date": "2022-10-31",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-10-28",
+      "rank32": "TMO",
+      "rank33": "DIS",
+      "additional_issuer_evidence_counts": {
+        "same_date_cap": 227,
+        "quote_adjusted": 44,
+        "registry_exclusion": 13,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "XOM",
+      "XLE",
+      "SHEL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "SHEL"
+    ]
+  },
+  {
+    "date": "2022-11-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-11-29",
+      "rank32": "BABA",
+      "rank33": "AVGO",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 270,
+        "registry_exclusion": 12,
+        "retrospective_interval": 1,
+        "filing_or_event_scenario": 1,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "XOM",
+      "UNH",
+      "CVX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "UNH",
+      "CVX"
+    ]
+  },
+  {
+    "date": "2022-12-30",
+    "status": "proxy_middle",
+    "evidence": {
+      "cutoff": "2022-12-29",
+      "rank32": "TMO",
+      "rank33": "AZN",
+      "additional_issuer_evidence_counts": {
+        "quote_adjusted": 270,
+        "registry_exclusion": 11,
+        "retrospective_interval": 1,
+        "filing_or_event_scenario": 2,
+        "official_lifecycle_exclusion": 2
+      },
+      "covered_outside_top32_above_32nd_in_vendor": []
+    },
+    "selected": [
+      "CVX",
+      "XLE",
+      "XOM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "date": "2023-01-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:38.222287+00:00",
+      "response_sha256": "391dcd17290181064b2ddc0f5511adc5f8d7a2acaa52ef73edfa1da0c88d81c6",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "XLE",
+      "XOM",
+      "CVX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "CVX"
+    ]
+  },
+  {
+    "date": "2023-02-28",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:39.763319+00:00",
+      "response_sha256": "440001d579721f00065257aff26f4c901bb7cc2697a392e5ea3ef846607661c4",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "MRK",
+      "NVO",
+      "XOM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MRK",
+      "NVO",
+      "XOM"
+    ]
+  },
+  {
+    "date": "2023-03-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:41.364813+00:00",
+      "response_sha256": "cef2d016a6c7375a5ac48212ede31605fe4a3ccc1fda0e714c5c8bf38920a81e",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "XOM",
+      "XLE",
+      "NVO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "XOM",
+      "NVO"
+    ]
+  },
+  {
+    "date": "2023-04-28",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:42.959471+00:00",
+      "response_sha256": "00f82be890f871fa74c6ec8de17fc1244a0ddb677372da8374a6c0ffff60738a",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVO",
+      "NVDA",
+      "AVGO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVO",
+      "NVDA",
+      "AVGO"
+    ]
+  },
+  {
+    "date": "2023-05-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:44.564843+00:00",
+      "response_sha256": "a574ec00b0907f8fe248f5c1c19a250d030f62b629058de79e579d9ee0ddd74c",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVO",
+      "NVDA",
+      "AVGO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVO",
+      "NVDA",
+      "AVGO"
+    ]
+  },
+  {
+    "date": "2023-06-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:46.112395+00:00",
+      "response_sha256": "0183c060ba912ad2d8c7e1456ca8c3d343a4deda919bb14697bb8f98c99ccc8c",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVDA",
+      "research_equity_FB",
+      "NVO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "research_equity_FB",
+      "NVO"
+    ]
+  },
+  {
+    "date": "2023-07-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:47.653761+00:00",
+      "response_sha256": "d313bf8faa9aa00e9c4d69e71bddfd04ae8a3eb9302f1ae06d50831daa64754f",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVDA",
+      "research_equity_FB",
+      "LLY"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "research_equity_FB",
+      "LLY"
+    ]
+  },
+  {
+    "date": "2023-08-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:49.200875+00:00",
+      "response_sha256": "639c321ba466b73bf1dc7321c4b250ceda8ed8d6790e07af9050b9c1c5765a89",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "AVGO",
+      "NVDA",
+      "ORCL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AVGO",
+      "NVDA",
+      "ORCL"
+    ]
+  },
+  {
+    "date": "2023-09-29",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:50.789701+00:00",
+      "response_sha256": "00bbd0c99cd1a35d280eca09d3914dca7fef5b3cd855de44fecfd7d3647616ba",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "AVGO",
+      "JPM",
+      "ORCL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AVGO",
+      "JPM",
+      "ORCL"
+    ]
+  },
+  {
+    "date": "2023-10-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:52.332104+00:00",
+      "response_sha256": "86c369d920345e595968548d55673a79a35ea365fa079cf67ab33e055cb9388d",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "AVGO",
+      "LLY",
+      "ADBE"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AVGO",
+      "LLY",
+      "ADBE"
+    ]
+  },
+  {
+    "date": "2023-11-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:53.878631+00:00",
+      "response_sha256": "b485e1d588632b2ac7c95c73f0b891f2c6b280cf1a76dd4c571d79ea260b2d09",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "ADBE",
+      "NVO",
+      "NVDA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "ADBE",
+      "NVO",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2023-12-29",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:55.435592+00:00",
+      "response_sha256": "0dbdaf9bc714f6f9a72715c1bdd14b85c904479bb7d6281100ccc5d428fe97f2",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVO",
+      "NVDA",
+      "AVGO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVO",
+      "NVDA",
+      "AVGO"
+    ]
+  },
+  {
+    "date": "2024-01-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:57.019448+00:00",
+      "response_sha256": "7d0c9abaa08d2fb4c5f071825ac94aaba2980585fcbd34415975b2f247a5d98f",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVO",
+      "MSFT",
+      "NVDA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVO",
+      "MSFT",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2024-02-29",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:40:58.609976+00:00",
+      "response_sha256": "e004f981b468628ced7ef9f4e84b86925a64d37678889ae435acc24cf386801e",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "CRM",
+      "MSFT",
+      "research_equity_FB"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "CRM",
+      "MSFT",
+      "research_equity_FB"
+    ]
+  },
+  {
+    "date": "2024-03-28",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:00.164140+00:00",
+      "response_sha256": "e68a0ffc6d57971850154434dfdf77b6ac2c95649f9807842c8df901100fc007",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVDA",
+      "AMD",
+      "research_equity_FB"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "AMD",
+      "research_equity_FB"
+    ]
+  },
+  {
+    "date": "2024-04-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:01.757532+00:00",
+      "response_sha256": "cc3d824a3ddea322f7123100a124933040458712d15984340780d30514901f27",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "research_equity_FB",
+      "NVDA",
+      "AVGO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "research_equity_FB",
+      "NVDA",
+      "AVGO"
+    ]
+  },
+  {
+    "date": "2024-05-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:03.301606+00:00",
+      "response_sha256": "3e0a72e190332d2dcbf594cd0063f89ed44dae3ed66805f6cd17ed1895578c2f",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVDA",
+      "research_equity_FB",
+      "AVGO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "research_equity_FB",
+      "AVGO"
+    ]
+  },
+  {
+    "date": "2024-06-28",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:04.851394+00:00",
+      "response_sha256": "90a0e4144cceb668ab76ce5010e045337930ebd00efec473b89d7043470415c8",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVDA",
+      "LLY",
+      "TM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "LLY",
+      "TM"
+    ]
+  },
+  {
+    "date": "2024-07-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:06.446204+00:00",
+      "response_sha256": "788b22cd1f844836659d727e5926e5ce75647ee935365da6f36c2f144e66b1b9",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NVDA",
+      "LLY",
+      "NVO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NVDA",
+      "LLY",
+      "NVO"
+    ]
+  },
+  {
+    "date": "2024-08-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:08.004804+00:00",
+      "response_sha256": "77c71b373462c2fa065dc283740f0549fef999f6d7c8bd4ea7f5d34ffdb2620b",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "GOOGL",
+      "COST",
+      "LLY"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "GOOGL",
+      "COST",
+      "LLY"
+    ]
+  },
+  {
+    "date": "2024-09-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:09.560309+00:00",
+      "response_sha256": "1740b2257cf1a92800665bb5364d6387517f75f0564b9306369599c8f00d5db2",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "SAP",
+      "COST",
+      "NVDA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "SAP",
+      "COST",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2024-10-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:11.114471+00:00",
+      "response_sha256": "f8e74c91f9db413bb0594c65c22696096f99cf39f707aebd503f79c51d54fa53",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "research_equity_FB",
+      "SAP",
+      "COST"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "research_equity_FB",
+      "SAP",
+      "COST"
+    ]
+  },
+  {
+    "date": "2024-11-29",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:12.657332+00:00",
+      "response_sha256": "242dbd283a2df03ba5d273d2ec2a1fdf9fd663ee5c126060a193d354c963598c",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "research_equity_FB",
+      "SAP",
+      "AVGO"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "research_equity_FB",
+      "SAP",
+      "AVGO"
+    ]
+  },
+  {
+    "date": "2024-12-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:14.194773+00:00",
+      "response_sha256": "83e54ac36d1fd3ef9144288bea1e12fc7dbba4f1b13a9b2654b77a5069e417f4",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "research_equity_FB",
+      "SAP",
+      "NVDA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "research_equity_FB",
+      "SAP",
+      "NVDA"
+    ]
+  },
+  {
+    "date": "2025-01-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:15.584979+00:00",
+      "response_sha256": "207e6d5883e0f1d9f600dcad69a4a4e833dce0ec1fd979aa16bfa7f5543ad99f",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NFLX",
+      "TMUS",
+      "WMT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NFLX",
+      "TMUS",
+      "WMT"
+    ]
+  },
+  {
+    "date": "2025-02-28",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:39:12.571103+00:00",
+      "response_sha256": "0ca5fde3d84554a05bd9293133fc1dfe6f45204a438a5fc34c353f272e709b5d",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "NFLX",
+      "TSM",
+      "SAP"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "NFLX",
+      "TSM",
+      "SAP"
+    ]
+  },
+  {
+    "date": "2025-03-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:17.130021+00:00",
+      "response_sha256": "b8a40dbd3616b991279063f4cb8ecd224be0b1c70dc95fcced3519a89e37ae4c",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "JPM",
+      "NFLX",
+      "TSLA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "JPM",
+      "NFLX",
+      "TSLA"
+    ]
+  },
+  {
+    "date": "2025-04-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:18.714700+00:00",
+      "response_sha256": "507247e6e09da331913aee386869d714bc9ea2ee50473448cf78def1020fbf78",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "PLTR",
+      "BABA",
+      "NFLX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "PLTR",
+      "BABA",
+      "NFLX"
+    ]
+  },
+  {
+    "date": "2025-05-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:20.312784+00:00",
+      "response_sha256": "541e5f1f3ba807eac6e57e93f57e34d147fbf8a17afcf01a4b68efffc00abbe1",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "BABA",
+      "PM",
+      "SAP"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "BABA",
+      "PM",
+      "SAP"
+    ]
+  },
+  {
+    "date": "2025-06-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:21.864991+00:00",
+      "response_sha256": "bb14b85ba1aa222d503de6bc1aa55158094bc6fc5f1353fbd7b11e0053b98b17",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "SAP",
+      "PLTR",
+      "PM"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "SAP",
+      "PLTR",
+      "PM"
+    ]
+  },
+  {
+    "date": "2025-07-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:23.480929+00:00",
+      "response_sha256": "325a750370db8e91e5cde83fd0cc3535c16cba084262f62d3099bcdd00bcde86",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "AVGO",
+      "GE",
+      "PLTR"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AVGO",
+      "GE",
+      "PLTR"
+    ]
+  },
+  {
+    "date": "2025-08-29",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:25.074007+00:00",
+      "response_sha256": "d3b234cb0b805de2ba10f78b1447c160963ecbab5580831e1d394f4f38af9c02",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "PLTR",
+      "AVGO",
+      "ORCL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "PLTR",
+      "AVGO",
+      "ORCL"
+    ]
+  },
+  {
+    "date": "2025-09-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:26.702616+00:00",
+      "response_sha256": "22f2396bbecfb13572c45b29ee4eaac09abc044f4b7d948577ad038a462c2837",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "PLTR",
+      "AVGO",
+      "ORCL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "PLTR",
+      "AVGO",
+      "ORCL"
+    ]
+  },
+  {
+    "date": "2025-10-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:28.270623+00:00",
+      "response_sha256": "47039648f169d48c997056c0841a5be00643833798ab0e491cb0db684adc6624",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "ARKK",
+      "AVGO",
+      "GOOGL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "AVGO",
+      "GOOGL"
+    ]
+  },
+  {
+    "date": "2025-11-28",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:29.877647+00:00",
+      "response_sha256": "e868fe4c8aebcf3f5a024f65d6f672cd0f87cf8e0309ec13e52f082a30c4c813",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "ARKK",
+      "TSLA",
+      "PLTR"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "TSLA",
+      "PLTR"
+    ]
+  },
+  {
+    "date": "2025-12-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:31.432763+00:00",
+      "response_sha256": "bfe35021d778878796bbb107b91d2e9b1dd54513095efee3e27ff2487259aea4",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "GOOGL",
+      "MU",
+      "BABA"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "GOOGL",
+      "MU",
+      "BABA"
+    ]
+  },
+  {
+    "date": "2026-01-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:33.040935+00:00",
+      "response_sha256": "f91b36aaa822fa733ed136ed2db036394892485c3dda8fdd72df5a384dbc8789",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "MU",
+      "GOOGL",
+      "LLY"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MU",
+      "GOOGL",
+      "LLY"
+    ]
+  },
+  {
+    "date": "2026-02-27",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:34.586721+00:00",
+      "response_sha256": "c8fbdff4863fbe38a2c011d6dc6a7ae447551009d2e793aee640a9d788dd37af",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "MU",
+      "BABA",
+      "GOOGL"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MU",
+      "BABA",
+      "GOOGL"
+    ]
+  },
+  {
+    "date": "2026-03-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:36.189144+00:00",
+      "response_sha256": "4d3d039efdc44ba28e25413127680273431d3688c90f42eb3fa33456354ab7b6",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "MU",
+      "ASML",
+      "AMD"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MU",
+      "ASML",
+      "AMD"
+    ]
+  },
+  {
+    "date": "2026-04-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:37.738593+00:00",
+      "response_sha256": "bf323532eb302d7a86fd59ead4c0414dcb0e3cac5b7c01da7df07e39ec519204",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "MU",
+      "CAT",
+      "ASML"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MU",
+      "CAT",
+      "ASML"
+    ]
+  },
+  {
+    "date": "2026-05-29",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:39.342025+00:00",
+      "response_sha256": "1d1d044b45e74649a148077b4c89845fe33b45df3937c154431c89fbb4dc76ac",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "TSM",
+      "LRCX",
+      "MU"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "TSM",
+      "LRCX",
+      "MU"
+    ]
+  },
+  {
+    "date": "2026-06-30",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:40.952547+00:00",
+      "response_sha256": "67abcb0721f5267bf598e0620285a2ae5502b183d68da24226b386d17625a237",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "INTC",
+      "AMD",
+      "CAT"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "INTC",
+      "AMD",
+      "CAT"
+    ]
+  },
+  {
+    "date": "2026-07-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:42.551888+00:00",
+      "response_sha256": "fcc6bf76e6b6c93d9f4c2a9ac6017327a6269601d0713976c1a8dbf60ee83309",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "INTC",
+      "AMD",
+      "SOXX"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "INTC",
+      "AMD"
+    ]
+  },
+  {
+    "date": "2026-08-31",
+    "status": "recaptured_late",
+    "evidence": {
+      "matches_top32_and_35": true,
+      "retrieved_utc": "2026-12-01T05:41:44.139533+00:00",
+      "response_sha256": "e07263373322c0b73b2190f934640480b606545f9421b1c8ab3df6465f0b8639",
+      "publication_vintage_verified": false
+    },
+    "selected": [
+      "MU",
+      "INTC",
+      "AMD"
+    ],
+    "changed_baskets": {},
+    "selected_issuer_lineage_gaps": [
+      "MU",
+      "INTC",
+      "AMD"
+    ]
+  }
+]

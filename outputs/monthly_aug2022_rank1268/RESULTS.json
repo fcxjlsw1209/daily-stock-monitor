@@ -1,0 +1,74 @@
+{
+  "plan_sha256": "ca30a11ca0d0b79dd5b6a564cea41e02543bcd22e057ca59224b77fae7d1d41f",
+  "cutoff": "2022-08-30",
+  "archived_order": [
+    "TM",
+    "ASML",
+    "AVGO",
+    "DIS",
+    "AZN"
+  ],
+  "cutoff_public_proxy_order": [
+    "TM",
+    "DIS",
+    "AVGO",
+    "AZN",
+    "ASML"
+  ],
+  "later_avgo_only_proxy_order": [
+    "TM",
+    "AVGO",
+    "DIS",
+    "AZN",
+    "ASML"
+  ],
+  "cutoff_public_proxy_caps": {
+    "DIS": {
+      "shares": 1823057777,
+      "quote_usd": 112.43,
+      "proxy_usd": 204966385868.11
+    },
+    "AZN": {
+      "shares": 1549489389,
+      "quote_usd": 63.38,
+      "proxy_usd": 196413274949.64
+    },
+    "TM": {
+      "shares": 13722367214,
+      "quote_usd": 150.17,
+      "proxy_usd": 206068788452.638
+    },
+    "ASML": {
+      "shares": 397200000,
+      "quote_usd": 493.02,
+      "proxy_usd": 195827544000.0
+    },
+    "AVGO": {
+      "shares": 403817700,
+      "quote_usd": 506.39,
+      "proxy_usd": 204489245103.0
+    }
+  },
+  "dis_lead_vs_avgo_usd": 477140765.11,
+  "dis_lead_vs_later_avgo_usd": -122301435.73,
+  "avgo_additional_shares_at_tie": 942239.7067675112,
+  "previous_entrant_replays_same_close_cagr": {
+    "AVGO": {
+      "original_score_common": 0.7075622764607861,
+      "corrected_alternate": 0.7110325050332271,
+      "consensus": 0.7061063040017024
+    },
+    "ASML": {
+      "original_score_common": 0.7075622764607861,
+      "corrected_alternate": 0.7124926814583901,
+      "consensus": 0.7075622764607861
+    },
+    "DIS": {
+      "original_score_common": 0.7075622764607861,
+      "corrected_alternate": 0.7110325050332271,
+      "consensus": 0.7075622764607861
+    }
+  },
+  "strict_pit_certified": false,
+  "observer_modified": false
+}

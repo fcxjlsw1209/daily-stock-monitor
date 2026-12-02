@@ -26,3 +26,9 @@
 - [晚段名单复核](../outputs/monthly_rank_coverage1167/RESULTS.json)、[中段名单核验](../outputs/monthly_middle_boundary_vintages1172/RESULTS.json)、[全期股票池压力测试](../outputs/monthly_full_boundary_stress1176/RESULTS.json)、[边界情景回放](../outputs/monthly_supported_boundary1180/RESULTS.json)。
 
 在仓库根目录运行 `shasum -a 256 -c docs/MONTHLY_RELATIVE_SIGN1159_SHA256SUMS` 可校验归档字节。完整重跑需要本地研究环境、已登记的原始数据及其上游依赖。
+
+## 2026-12-02 复核
+
+[122 期股票池证据覆盖](../outputs/monthly_pit_coverage1260/RESULTS.json)区分了早期 53 期和中段 25 期的估算重建，以及后段 44 期按日期重新取得的排名。整段历史仍缺少逐期可证的原始发布版本。
+
+[2022 年 8 月边界复核](../outputs/monthly_aug2022_rank1268/RESULTS.json)显示，按截止日前已披露股数估算，DIS 市值领先 AVGO 约 4.77 亿美元。[三种入池假设的回放](../outputs/monthly_aug2022_sources1267/RESULTS.json)中，采用 1159 原评分的共同持仓方案均维持全期 70.76% 年化，并均低于前 88 期的较强对照。这是同收盘零成本的历史敏感性测试。
