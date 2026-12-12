@@ -1,0 +1,176 @@
+name: Daily Market-Close Tracker
+
+on:
+  schedule:
+    # Covers 16:30 America/New_York across both EDT (20:30 UTC) and EST (21:30 UTC).
+    # The NY-time gate below skips the off-season slot so it executes exactly once per trading day.
+    - cron: '30 20 * * 1-5'
+    - cron: '30 21 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      strategy:
+        description: 'Active IBKR MOO draft strategy'
+        required: false
+        default: 'SUPER8_B1_EWMA'
+        type: choice
+        options:
+          - SUPER8_B1_EWMA
+          - SUPER3_B1_EWMA
+          - ETF_LTCG_Lock
+          - W2
+      capital:
+        description: 'Reference capital (USD) for IBKR MOO draft'
+        required: false
+        default: '100000'
+        type: string
+      force_monthly:
+        description: 'Force full monthly Top32 pool + ML cache rebuild'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-close-tracker
+  cancel-in-progress: false
+
+jobs:
+  daily-close:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check America/New_York 16:30 DST gate
+        id: tz_gate
+        shell: python
+        run: |
+          import os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          event = os.environ.get("GITHUB_EVENT_NAME", "")
+          now_ny = datetime.now(ZoneInfo("America/New_York"))
+          hhmm = now_ny.hour * 100 + now_ny.minute
+          print(f"Event={event} | NY time={now_ny.isoformat()} (hhmm={hhmm})")
+
+          if event == "workflow_dispatch":
+              should_run = True
+          else:
+              # Execute only during the 16:15–17:20 NY window (ignores the off-DST UTC cron)
+              should_run = 1615 <= hhmm <= 1720
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"should_run={'true' if should_run else 'false'}\n")
+              f.write(f"ny_date={now_ny.date().isoformat()}\n")
+
+      - name: Checkout repository
+        if: steps.tz_gate.outputs.should_run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        if: steps.tz_gate.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        if: steps.tz_gate.outputs.should_run == 'true'
+        run: |
+          python -m pip install --upgrade pip
+          pip install .
+          pip install -r requirements-research.txt
+
+      - name: Check NYSE trading session (skip US market holidays on schedule)
+        id: session_gate
+        if: steps.tz_gate.outputs.should_run == 'true'
+        shell: python
+        run: |
+          import os
+          import exchange_calendars as xcals
+          import pandas as pd
+
+          event = os.environ.get("GITHUB_EVENT_NAME", "")
+          ny_date = "${{ steps.tz_gate.outputs.ny_date }}"
+          xnys = xcals.get_calendar("XNYS")
+          is_open = bool(xnys.is_session(pd.Timestamp(ny_date)))
+          print(f"NYSE session check for {ny_date}: is_session={is_open}")
+
+          should_run = True if event == "workflow_dispatch" else is_open
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"run_tracker={'true' if should_run else 'false'}\n")
+
+      - name: Restore market data caches
+        if: steps.session_gate.outputs.run_tracker == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            work/monthly_1159_data/panel
+            work/monthly_1159_data/raw_prices
+            work/monthly_1159_data/LOCAL_LINEAR_TRAIN.npz
+            work/monthly_1159_data/LOCAL_LINEAR_TRAIN_META.json
+            work/daily_w2_research/DAILY_1159_SCORES.npz
+            work/daily_w2_research/etf_tracker_live_panel.pkl
+            work/daily_w2_research/us_etf_nonmom_ohlc.pkl
+            work/stock_monitor_cache
+          key: market-data-v1-${{ github.run_id }}
+          restore-keys: |
+            market-data-v1-
+
+      - name: Run daily close tracker + IBKR MOO draft
+        if: steps.session_gate.outputs.run_tracker == 'true'
+        env:
+          STRATEGY: ${{ inputs.strategy || 'SUPER8_B1_EWMA' }}
+          CAPITAL: ${{ inputs.capital || '100000' }}
+          FORCE_MONTHLY: ${{ inputs.force_monthly || 'false' }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "$FORCE_MONTHLY" = "true" ]; then
+            EXTRA_ARGS="--force-monthly"
+          fi
+          python work/run_daily_close.py \
+            --strategy "$STRATEGY" \
+            --capital "$CAPITAL" \
+            --cash-buffer 0.015 \
+            $EXTRA_ARGS | tee work/ibkr_drafts/run_output.txt
+
+      - name: Publish GitHub Actions Step Summary
+        if: steps.session_gate.outputs.run_tracker == 'true'
+        run: |
+          {
+            echo "## Daily Close Execution Summary"
+            echo ""
+            echo '```text'
+            tail -n 60 work/ibkr_drafts/run_output.txt || true
+            echo '```'
+            echo ""
+            cat work/DAILY_MONTHLY_REPORT.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload daily report & IBKR MOO BasketTrader CSV
+        if: steps.session_gate.outputs.run_tracker == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-close-${{ steps.tz_gate.outputs.ny_date }}
+          path: |
+            work/DAILY_MONTHLY_REPORT.md
+            work/ibkr_drafts/*.csv
+            work/ibkr_drafts/*_summary.md
+            work/daily_w2_research/SUPER_B1_EWMA_LIVE.json
+            work/daily_w2_research/ETF_TAX_STRATEGIES_LIVE.json
+          retention-days: 30
+
+      - name: Commit updated daily report (and month-end pools if changed)
+        if: steps.session_gate.outputs.run_tracker == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add work/DAILY_MONTHLY_REPORT.md work/monthly_1159_data/POOLS.json
+          if git diff --cached --quiet; then
+            echo "No report or pool changes to commit."
+          else
+            git pull --rebase origin main
+            git commit -m "chore(tracker): daily close report ${{ steps.tz_gate.outputs.ny_date }} [skip ci]"
+            git push origin main
+          fi
