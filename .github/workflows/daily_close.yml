@@ -125,6 +125,8 @@ jobs:
           CAPITAL: ${{ inputs.capital || '100000' }}
           FORCE_MONTHLY: ${{ inputs.force_monthly || 'false' }}
         run: |
+          set -o pipefail
+          mkdir -p work/ibkr_drafts
           EXTRA_ARGS=""
           if [ "$FORCE_MONTHLY" = "true" ]; then
             EXTRA_ARGS="--force-monthly"
