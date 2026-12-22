@@ -16,6 +16,8 @@ on:
         options:
           - SUPER8_B1_EWMA
           - SUPER3_B1_EWMA
+          - SUPER8_B1_V2
+          - COMBO_A_AW
           - ETF_LTCG_Lock
           - W2
       capital:
@@ -113,6 +115,7 @@ jobs:
             work/daily_w2_research/DAILY_1159_SCORES.npz
             work/daily_w2_research/etf_tracker_live_panel.pkl
             work/daily_w2_research/us_etf_nonmom_ohlc.pkl
+            work/daily_w2_research/b1_v2_extra_etf.pkl
             work/stock_monitor_cache
           key: market-data-v1-${{ github.run_id }}
           restore-keys: |
