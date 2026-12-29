@@ -37,7 +37,7 @@ def is_us_month_end_today() -> bool:
 def main() -> None:
     ap = argparse.ArgumentParser(description='One-command daily close tracker + IBKR MOO draft runner.')
     ap.add_argument('--strategy', default='SUPER8_B1_EWMA',
-                    choices=['SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'ETF_LTCG_Lock', 'W2'])
+                    choices=['SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'SUPER8_B1_V2', 'COMBO_A_AW', 'ETF_LTCG_Lock', 'W2'])
     ap.add_argument('--capital', type=float, default=100000.0)
     ap.add_argument('--cash-buffer', type=float, default=0.015)
     ap.add_argument('--no-refresh', action='store_true')
@@ -79,21 +79,33 @@ def main() -> None:
     etf = json.loads((ROOT / 'work/daily_w2_research/ETF_TAX_STRATEGIES_LIVE.json').read_text())
     s8 = b1['strategies']['SUPER8_B1_EWMA']['live']
     s3 = b1['strategies']['SUPER3_B1_EWMA']['live']
+    s8_v2 = b1['strategies'].get('SUPER8_B1_V2', {}).get('live')
+    combo_a = b1['strategies'].get('COMBO_A_AW', {}).get('live')
     sens = b1['sensors']
     r1d = sens['r1_safe_detail']
+    v2s = sens.get('v2_sensors')
     lt = etf['etf_ltcg_lock']['live']
 
-    print('\n' + '=' * 72)
+    print('\n' + '=' * 78)
     print(f"每日收盘速报（行情截至：{b1['as_of']}｜IBKR 主力：{args.strategy}）")
-    print('=' * 72)
-    for nm, lv in [('SUPER8_B1_EWMA', s8), ('SUPER3_B1_EWMA', s3)]:
+    print('=' * 78)
+    summary_rows = [('SUPER8_B1_EWMA', s8), ('SUPER3_B1_EWMA', s3)]
+    if s8_v2:
+        summary_rows.append(('SUPER8_B1_V2', s8_v2))
+    if combo_a:
+        summary_rows.append(('COMBO_A_AW', combo_a))
+    for nm, lv in summary_rows:
         w_s = ', '.join(f"{k} {v:.0%}" for k, v in lv['target_weights'].items())
         act = lv['next_open_order']['action']
         flag = '✅ HOLD（不动）' if act == 'HOLD' else f"⚠️ 明日开盘调仓 [{lv['next_open_order']['reason']}]"
-        print(f"  {nm:16s} | 体制={lv['regime']:4s} (自 {lv['regime_since']}) | 持仓={w_s:20s} | {flag}")
+        print(f"  {nm:16s} | 体制={lv['regime']:14s} (自 {lv['regime_since']}) | 持仓={w_s:26s} | {flag}")
     print(f"  传感器速览       | 宏观绿灯={sens['macro_lights']}/3 | EWMA相关性={sens['ewma_corr21_hl21']:.3f} (<0.62) | QQQ RSI(2)={r1d['qqq_rsi2']:.1f} (买点<{r1d['dip_entry_threshold']:.0f})")
+    if v2s:
+        vr_s = f"{v2s['vix_vix3m_ratio']:.3f}" if v2s['vix_vix3m_ratio'] is not None else 'N/A'
+        shk_s = f"{v2s['shock18_vol5_over_vol63']:.2f}x" if v2s['shock18_vol5_over_vol63'] is not None else 'N/A'
+        print(f"  V2 传感器速览    | VIX/VIX3M={vr_s} (<0.95) | Shock1.8={shk_s} (<=1.8x) | QQQ Vol21={v2s['qqq_vol21']:.1%} (抄底系数 {v2s['dip_scale_if_triggered']:.0%})")
     print(f"  ETF_LTCG_Lock    | 持仓={lt['held_symbol']} (#{lt['held_rank']}, {lt['unrealized_return']:+.1%}, 距解锁{lt['days_to_ltcg']}天) | {lt['month_end_preview']}")
-    print('=' * 72)
+    print('=' * 78)
     print(proc2.stdout)
 
 

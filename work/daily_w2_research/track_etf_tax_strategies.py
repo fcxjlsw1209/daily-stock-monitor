@@ -335,6 +335,22 @@ def run_etf_ltcg_lock_live(
     ltcg_unlock_date = str((buy_date + pd.Timedelta(days=ltcg_lock_days)).date())
     days_to_ltcg = max(0, ltcg_lock_days - held_days_now)
 
+    pair_tlh_map = {
+        'XLK': 'VGT', 'VGT': 'XLK',
+        'SMH': 'SOXX', 'SOXX': 'SMH',
+        'XLE': 'VDE', 'VDE': 'XLE',
+        'XLV': 'VHT', 'VHT': 'XLV',
+        'QQQ': 'VUG', 'VUG': 'QQQ',
+    }
+    twin_sym = pair_tlh_map.get(cur_sym)
+    pair_tlh_triggered = bool(cur_rk == 1 and held_days_now < ltcg_lock_days and unr_ret <= tlh_loss_thr and twin_sym is not None)
+    if pair_tlh_triggered:
+        pair_tlh_preview = f'⚠️ 触发 Pair-TLH 无缝收割税损：{cur_sym} ({unr_ret:+.1%} <= -8%，仍居#1) → 换入孪生标的 {twin_sym}（合规避开 30 天 Wash Sale）'
+    elif twin_sym is not None and held_days_now < ltcg_lock_days:
+        pair_tlh_preview = f'未触发（若浮亏跌破 -8.0%，可无缝切换至孪生 ETF `{twin_sym}` 收割短期税损并保留敞口）'
+    else:
+        pair_tlh_preview = '不适用（已满 366 天或无孪生标的）'
+
     # Month-end preview action (if today were month-end!)
     if cur_rk == 1:
         me_action = 'HOLD（当前持仓仍居 7-ETF 第 1 名）'
@@ -386,6 +402,9 @@ def run_etf_ltcg_lock_live(
             'days_to_ltcg': days_to_ltcg,
             'leader_symbol': ranked_now[0],
             'month_end_preview': me_action,
+            'pair_tlh_twin': twin_sym,
+            'pair_tlh_triggered': pair_tlh_triggered,
+            'pair_tlh_preview': pair_tlh_preview,
             'leaderboard': leaderboard,
         },
         'recent_trades': log[-8:],

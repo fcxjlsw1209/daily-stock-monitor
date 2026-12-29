@@ -93,6 +93,18 @@ def load_latest_close_prices() -> dict[str, float]:
             if not str(sym).startswith('^') and float(px) > 0:
                 prices.setdefault(str(sym), float(px))
 
+    # 6. V2 extra ETF cache (includes UUP, DBA unadjusted Close for IBKR share sizing)
+    v2_extra_pkl = ROOT / 'work/daily_w2_research/b1_v2_extra_etf.pkl'
+    if v2_extra_pkl.exists():
+        import pickle
+        d_v2 = pickle.loads(v2_extra_pkl.read_bytes())
+        raw_df = d_v2.get('RawClose') if isinstance(d_v2, dict) else None
+        if raw_df is not None:
+            last_v2 = raw_df.iloc[-1].dropna()
+            for sym, px in last_v2.items():
+                if not str(sym).startswith('^') and float(px) > 0:
+                    prices.setdefault(str(sym), float(px))
+
     return prices
 
 
@@ -102,7 +114,7 @@ def load_strategy_target(strategy: str) -> tuple[str, dict[str, float], str]:
     etf_json = ROOT / 'work/daily_w2_research/ETF_TAX_STRATEGIES_LIVE.json'
     w2_json = ROOT / 'work/monthly_1159_optimization/W2_DASHBOARD_DATA.json'
 
-    if strategy in ('SUPER8_B1_EWMA', 'SUPER3_B1_EWMA'):
+    if strategy in ('SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'SUPER8_B1_V2', 'COMBO_A_AW'):
         d = json.loads(b1_json.read_text())
         st = d['strategies'][strategy]
         lv = st['live']
@@ -291,7 +303,7 @@ def stage_orders_to_local_tws(orders: list[dict], strategy: str, host: str, port
 def main():
     ap = argparse.ArgumentParser(description='Generate IBKR MOO Draft Orders (BasketTrader CSV + optional TWS transmit=False).')
     ap.add_argument('--strategy', default='SUPER8_B1_EWMA',
-                    choices=['SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'ETF_LTCG_Lock', 'W2'])
+                    choices=['SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'SUPER8_B1_V2', 'COMBO_A_AW', 'ETF_LTCG_Lock', 'W2'])
     ap.add_argument('--capital', type=float, default=None, help='Total pool capital in USD (used if no positions recorded yet; default $100,000)')
     ap.add_argument('--cash-buffer', type=float, default=0.015, help='Cash reserve fraction for MOO open-auction gap protection (default 1.5%%)')
     ap.add_argument('--min-trade-usd', type=float, default=500.0, help='Skip tiny rebalance trades below this USD notional')

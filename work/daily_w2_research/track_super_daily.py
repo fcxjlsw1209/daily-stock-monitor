@@ -65,6 +65,7 @@ def run_super_live_engine(
     vt_win: int = 21,
     vt_min_scale: float = 0.45,
     vt_step: float = 0.08,
+    vol_shock_thr: float = 0.0,
     fee_bps: float = 5.0,
 ) -> dict:
     """Run exact causal simulation from start_date through latest available session AND evaluate
@@ -107,8 +108,16 @@ def run_super_live_engine(
         p_r = np.nan_to_num(ret1[t - vt_win + 1:t + 1, j_c], 0.0)
         av = float(np.std(p_r, ddof=1) * np.sqrt(252.0))
         if not np.isfinite(av) or av <= 1e-6:
-            return 1.0, 0.0
-        return float(np.clip(vt_target / av, vt_min_scale, 1.0)), av
+            sc = 1.0
+            av = 0.0
+        else:
+            sc = float(np.clip(vt_target / av, vt_min_scale, 1.0))
+        if vol_shock_thr > 0.0 and t >= 65:
+            v5 = float(np.std(np.nan_to_num(ret1[t - 4:t + 1, j_c], 0.0), ddof=1))
+            v63 = max(float(np.std(np.nan_to_num(ret1[t - 62:t + 1, j_c], 0.0), ddof=1)), 1e-6)
+            if v5 / v63 > vol_shock_thr:
+                sc = min(sc, 0.50)
+        return sc, av
 
     units = {shv_j: 1.0 / A[t0, shv_j]}
     nav = np.zeros(t1 - t0 + 1)
@@ -322,6 +331,16 @@ def run_super_live_engine(
                     'current_scale': float(cur_vt),
                     'proposed_scale': float(new_vt),
                     'if_idle_safe_asset': cols[safe_j],
+                    'vol_shock_thr': float(vol_shock_thr),
+                    'vol5_over_vol63': (
+                        round(
+                            float(np.std(np.nan_to_num(ret1[t - 4:t + 1, new_champ], 0.0), ddof=1))
+                            / max(float(np.std(np.nan_to_num(ret1[t - 62:t + 1, new_champ], 0.0), ddof=1)), 1e-6),
+                            3,
+                        )
+                        if (new_champ is not None and t >= 65)
+                        else None
+                    ),
                 },
             }
             break
@@ -401,6 +420,7 @@ def compute_super_daily_live(refresh_scores: bool = False) -> dict:
 
     s3 = run_super_live_engine(adj, adj_open, feat, xfeat, score_raw, elig, sl63, clen90, vt_target=0.0)
     s8 = run_super_live_engine(adj, adj_open, feat, xfeat, score_raw, elig, sl63, clen90, vt_target=0.44)
+    s8_shk = run_super_live_engine(adj, adj_open, feat, xfeat, score_raw, elig, sl63, clen90, vt_target=0.44, vol_shock_thr=1.8)
 
     # Sample weekly + daily tail since 2026-08-31 for compact dashboard charting
     idx = s3['nav'].index
@@ -429,11 +449,23 @@ def compute_super_daily_live(refresh_scores: bool = False) -> dict:
                 'recent_trades': s8['recent_trades'],
                 'curve': [round(float(s8['nav'].loc[d]), 4) for d in curve_idx],
             },
+            'SUPER8_VT44_SHOCK18': {
+                'name': 'SUPER8_R3_VT44_SHOCK18',
+                'label': '日频高夏普升级引擎 (SUPER8_VT44 + 5d/63d 1.8x 波动突刺熔断)',
+                'metrics': s8_shk['metrics'],
+                'live': s8_shk['live'],
+                'recent_trades': s8_shk['recent_trades'],
+                'curve': [round(float(s8_shk['nav'].loc[d]), 4) for d in curve_idx],
+            },
         },
     }
     out_fp = DAILY_RES_DIR / 'SUPER_DAILY_LIVE.json'
     out_fp.write_text(json.dumps(payload, indent=2) + '\n')
-    nav_df = pd.DataFrame({'SUPER3': s3['nav'], 'SUPER8_VT44': s8['nav']})
+    nav_df = pd.DataFrame({
+        'SUPER3': s3['nav'],
+        'SUPER8_VT44': s8['nav'],
+        'SUPER8_VT44_SHOCK18': s8_shk['nav'],
+    })
     nav_df.index.name = 'date'
     nav_df.to_csv(DAILY_RES_DIR / 'SUPER_DAILY_NAV.csv')
     return payload

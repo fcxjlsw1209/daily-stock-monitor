@@ -281,20 +281,37 @@ def format_report(
         r1d = sens['r1_safe_detail']
         s8 = b1_ewma['strategies']['SUPER8_B1_EWMA']
         s3 = b1_ewma['strategies']['SUPER3_B1_EWMA']
+        s8_v2 = b1_ewma['strategies'].get('SUPER8_B1_V2')
+        combo_a = b1_ewma['strategies'].get('COMBO_A_AW')
+        v2s = sens.get('v2_sensors')
 
         lines += [
-            f"## 🏆 全天候双层体制冠军：`SUPER8_B1_EWMA` & `SUPER3_B1_EWMA`（行情截至：{b1_ewma['as_of']}）",
+            f"## 🏆 全天候双层体制冠军：`SUPER8_B1_V2` / `COMBO_A_AW` & `SUPER8/3_B1_EWMA`（行情截至：{b1_ewma['as_of']}）",
             '',
-            '> 规则：慢层（每月末）`12M跑赢P2` 且 `EWMA(Corr21d, hl=21) < 0.62` → 否则切非动量 `P2`；快层（每周五）`策略净值 > MA63` 或 `宏观三灯 >= 2/3` → 否则切避险滤网 `R1_Safe`。已剔除无护盾裸跑旧版与表现落后的 `QLD_QQQ_3Tier`。',
+            '> 规则：原版慢层（每月末）`12M跑赢P2` 且 `EWMA(Corr21d, hl=21) < 0.62` → 否则切 `P2`；快层（每周五）`净值 > MA63` 或 `宏观三灯 >= 2/3` → 否则切 `R1_Safe`。**新冠军 `SUPER8_B1_V2`** 升级为 `Shock1.8`（5日/63日波动突刺>1.8x限仓50%）+ **三档渐进回血**（`STK 100% / HALF 50% / FAST 0%`）+ **`R1_CTA_K3_VD25`**（6资产宏观CTA Top-3 + 波动率自适应抄底）；**`COMBO_A_AW`** = `75% SUPER8_B1_V2 + 25% Balanced_AW`。',
             '',
             '| 全天候冠军 | 19.5Y 年化 / 夏普 / 回撤 | 07–16 黑暗期 | 16–26 近10Y | 2026 YTD / Q4 | 当前体制（起始日 / 区间） | 当前目标持仓 | 下一开盘动作 |',
             '|---|---:|---:|---:|---:|---|---|---|',
         ]
-        for lbl, st in [('**SUPER8_B1_EWMA**（综合最高夏普）', s8), ('**SUPER3_B1_EWMA**（极致收益）', s3)]:
+        rows_b1 = [
+            ('**SUPER8_B1_EWMA**（原版高夏普）', s8),
+            ('**SUPER3_B1_EWMA**（原版极致收益）', s3),
+        ]
+        if s8_v2:
+            rows_b1.append(('🏆 **SUPER8_B1_V2**（19.5Y新冠军 MOO）', s8_v2))
+        if combo_a:
+            rows_b1.append(('🥇 **COMBO_A_AW**（75% V2 + 25% BalAW）', combo_a))
+
+        reg_map = {
+            'STK': '🚀 STK（进攻个股）',
+            'HALF': '🌗 HALF（半仓回血）',
+            'FAST': '🛡️ FAST（快防）',
+            'SLOW': '🧭 SLOW（慢防 P2）',
+        }
+        for lbl, st in rows_b1:
             m20 = st['metrics_20y_verified']
             m6 = st['metrics_6y_live']
             lv = st['live']
-            reg_map = {'STK': '🚀 STK（进攻个股）', 'FAST': '🛡️ FAST（快防 R1_Safe）', 'SLOW': '🧭 SLOW（慢防 P2）'}
             reg_s = f"{reg_map.get(lv['regime'], lv['regime'])} (`{lv['regime_since']}`, {lv['regime_return']:+.1%})"
             pos_s = ', '.join(f"**{k} {v:.0%}**" for k, v in lv['target_weights'].items())
             ord_n = lv['next_open_order']
@@ -326,7 +343,19 @@ def format_report(
             f"- **慢层（大时代开关，每月末检视）**：`SUPER8` 12M 超额 vs `P2` = **`{s8['live']['live_12m_edge_vs_p2']:+.1%}`**（`SUPER3`: `{s3['live']['live_12m_edge_vs_p2']:+.1%}`）｜{corr_ok} 稳健相关性 `EWMA(C21, hl=21)` = **`{sens['ewma_corr21_hl21']:.3f}`**（阈值 `< {sens['corr_threshold']:.2f}`；参考 `Winsor126d = {sens['winsor126_corr_ref']:.3f}`）",
             f"- **快层（防崩盘开关，每周五检视）**：`SUPER8` 净值 vs MA63 = **`{s8['live']['live_ec_vs_ma63']:+.2%}`**（`SUPER3`: `{s3['live']['live_ec_vs_ma63']:+.2%}`）｜宏观三灯：**`{sens['macro_lights']} / 3` 绿灯**",
             f"  - {l_xlu} `XLU/SPY` vs MA63: `{md['xlu_spy_vs_ma63']:+.2%}`（防御警报）｜{l_cyc} `XLY/XLP` vs MA63: `{md['xly_xlp_vs_ma63']:+.2%}`（消费增长）｜{l_crd} `HYG/IEF` vs MA63: `{md['hyg_ief_vs_ma63']:+.2%}`（信用利差）｜通胀状态：{inf_txt}",
-            f"- **快防引擎 `R1_Safe` 监控**：{dip_s}｜`GLD ${r1d['gld_close']:.2f}` ({gld_s})｜`IEF ${r1d['ief_close']:.2f}` ({ief_s}) → 当前防守权重：**`{r1_w_s}`**",
+            f"- **原版快防 `R1_Safe` 监控**：{dip_s}｜`GLD ${r1d['gld_close']:.2f}` ({gld_s})｜`IEF ${r1d['ief_close']:.2f}` ({ief_s}) → 当前防守权重：**`{r1_w_s}`**",
+        ]
+        if v2s:
+            vr_txt = f"{v2s['vix_vix3m_ratio']:.3f} ({'🟢 Contango <0.95' if v2s['vix_contango_ok'] else '🔴 >=0.95'})" if v2s['vix_vix3m_ratio'] is not None else 'N/A'
+            shk_txt = f"{v2s['shock18_vol5_over_vol63']:.2f}x ({'⚠️ 触发限仓50%' if v2s['shock18_active'] else '✅ 正常 <=1.8x'})" if v2s['shock18_vol5_over_vol63'] is not None else 'N/A'
+            r1v2_w_s = ', '.join(f"{k} {v:.0%}" for k, v in v2s['r1_cta_k3_weights'].items())
+            baw_w_s = ', '.join(f"{k} {v:.0%}" for k, v in v2s['balanced_aw_weights'].items())
+            ec21_txt = f"`{s8_v2['live']['live_ec_vs_ma21']:+.2%}`" if s8_v2 else 'N/A'
+            lines += [
+                f"- **新冠军 V2 传感器**：`VIX/VIX3M` = **{vr_txt}**（`VIX {v2s['vix_close']}` / `VIX3M {v2s['vix3m_close']}`）｜`SUPER8_V2` vs MA21 = {ec21_txt}｜`Shock1.8 (v5/v63)` = **{shk_txt}**｜`QQQ Vol21 = {v2s['qqq_vol21']:.1%}`（若触发抄底缩仓至 `{v2s['dip_scale_if_triggered']:.0%}`）",
+                f"- **V2 快防 `R1_CTA_K3_VD25` 当前权重**：**`{r1v2_w_s}`**｜**`Balanced_AW`（25% 底仓）权重**：`{baw_w_s}`",
+            ]
+        lines += [
             f"- **慢防引擎 `P2` 实时参考权重**：`{p2_w_s}`",
             '',
         ]
@@ -374,6 +403,10 @@ def format_report(
             ),
             '',
             f"- 持仓状态：**`{ll['held_symbol']}`**（排名 **#{ll['held_rank']}**，成本 `${ll['buy_price']:.2f}` → 现价 `${ll['current_close']:.2f}`，浮盈亏 `{ll['unrealized_return']:+.2%}`）｜{lock_badge}｜TLH 止损线 `-8.0%`",
+        ]
+        if ll.get('pair_tlh_preview'):
+            lines.append(f"- **Pair-TLH 无缝税损收割（美股应税增强，+0.59%/yr）**：{ll['pair_tlh_preview']}")
+        lines += [
             '',
             '| 7-ETF 慢动量排名 | 标的 | 综合得分 | 6个月动量 | 12-1个月动量 | 最新收盘 | 状态 |',
             '|---:|---|---:|---:|---:|---:|---|',

@@ -49,9 +49,12 @@ def filter_safe_havens(w_df: pd.DataFrame, close: pd.DataFrame, ma_len: int = 63
     return w
 
 OUT_JSON = DAILY_RES_DIR / 'SUPER_B1_EWMA_LIVE.json'
+EXTRA_V2_PKL = DAILY_RES_DIR / 'b1_v2_extra_etf.pkl'
+EXTRA_V2_TICKERS = ['UUP', 'DBA', '^VIX3M']
+CTA_POOL = ['GLD', 'IEF', 'TLT', 'UUP', 'DBC', 'DBA']
 SECS9 = ['XLK', 'XLV', 'XLF', 'XLE', 'XLI', 'XLY', 'XLP', 'XLU', 'XLB']
 
-# Verified 19.5Y full-cycle reference metrics (2007-06-01 -> 2026-12-11, cached audit)
+# Verified 19.5Y full-cycle reference metrics (2007-06-01 -> 2026-12-21, audited)
 VERIFIED_20Y = {
     'SUPER8_B1_EWMA': {
         'cagr_19_5y': 0.3904, 'sharpe_19_5y': 1.381, 'dd_19_5y': -0.316,
@@ -62,6 +65,17 @@ VERIFIED_20Y = {
         'cagr_19_5y': 0.4124, 'sharpe_19_5y': 1.262, 'dd_19_5y': -0.362,
         'cagr_07_16': 0.1354, 'dd_07_16': -0.222,
         'cagr_16_26': 0.7165, 'y2008': 0.009, 'y2022': 0.787, 'q4_26': -0.083,
+    },
+    # True Next-Open MOO + 5bps 19.5Y audited champions (Sprint 8: 2007-06-01 -> 2026-12-21)
+    'SUPER8_B1_V2': {
+        'cagr_19_5y': 0.3431, 'sharpe_19_5y': 1.163, 'dd_19_5y': -0.340,
+        'cagr_07_16': 0.1190, 'dd_07_16': -0.340,
+        'cagr_16_26': 0.5800, 'cagr_16_26_9': 0.6392, 'y2008': -0.110, 'y2022': 0.505, 'q4_26': -0.214,
+    },
+    'COMBO_A_AW': {
+        'cagr_19_5y': 0.2957, 'sharpe_19_5y': 1.195, 'dd_19_5y': -0.274,
+        'cagr_07_16': 0.1150, 'dd_07_16': -0.274,
+        'cagr_16_26': 0.4810, 'cagr_16_26_9': 0.5270, 'y2008': -0.084, 'y2022': 0.426, 'q4_26': -0.179,
     },
 }
 
@@ -90,6 +104,107 @@ def refresh_etf_ohlc(target_as_of: str | None = None, refresh: bool = True) -> d
     except Exception as exc:
         print(f'[b1-ewma] Warning: incremental ETF refresh skipped ({exc})', flush=True)
     return data
+
+
+def refresh_v2_extra_etf(idx: pd.DatetimeIndex, target_as_of: str | None = None, refresh: bool = True) -> dict[str, pd.DataFrame]:
+    """Load or incrementally refresh supplemental V2 tickers (UUP, DBA, ^VIX3M)."""
+    data = None
+    if EXTRA_V2_PKL.exists():
+        data = pd.read_pickle(EXTRA_V2_PKL)
+        if not ('AdjClose' in data and 'RawClose' in data and all(t in data['AdjClose'].columns for t in EXTRA_V2_TICKERS)):
+            data = None
+
+    if data is None:
+        raw = yf.download(EXTRA_V2_TICKERS, start='2004-01-01', auto_adjust=False, progress=False, threads=True)
+        adj_c = raw['Adj Close'].reindex(columns=EXTRA_V2_TICKERS).ffill(limit=5)
+        raw_c = raw['Close'].reindex(columns=EXTRA_V2_TICKERS).ffill(limit=5)
+        data = {'AdjClose': adj_c, 'RawClose': raw_c}
+        pd.to_pickle(data, EXTRA_V2_PKL)
+    elif refresh:
+        last_dt = data['AdjClose'].index[-1]
+        if not (target_as_of and str(last_dt.date()) >= target_as_of):
+            start_dl = (last_dt - timedelta(days=10)).strftime('%Y-%m-%d')
+            end_dl = (datetime.now(timezone.utc) + timedelta(days=2)).strftime('%Y-%m-%d')
+            try:
+                raw = yf.download(EXTRA_V2_TICKERS, start=start_dl, end=end_dl, auto_adjust=False, progress=False, threads=True)
+                if len(raw) > 0 and 'Adj Close' in raw:
+                    for key, yf_col in [('AdjClose', 'Adj Close'), ('RawClose', 'Close')]:
+                        sub = raw[yf_col].reindex(columns=EXTRA_V2_TICKERS)
+                        new_rows = sub.loc[sub.index > data[key].index[-1]]
+                        if target_as_of:
+                            new_rows = new_rows.loc[new_rows.index <= pd.Timestamp(target_as_of)]
+                        if len(new_rows) > 0:
+                            data[key] = pd.concat([data[key], new_rows]).ffill(limit=5)
+                    pd.to_pickle(data, EXTRA_V2_PKL)
+            except Exception as exc:
+                print(f'[b1-v2] Warning: extra ETF refresh skipped ({exc})', flush=True)
+
+    return {
+        'AdjClose': data['AdjClose'].reindex(idx).ffill(limit=5),
+        'RawClose': data['RawClose'].reindex(idx).ffill(limit=5),
+    }
+
+
+def _build_macro_cta_weights(
+    c_all: pd.DataFrame,
+    pool: list[str],
+    top_k: int,
+    rebal_set: set,
+    ma_filter: int = 63,
+    mom_windows: tuple[int, ...] = (21, 63, 126),
+) -> tuple[pd.DataFrame, list[dict]]:
+    """Weekly/Monthly defensive Macro CTA allocator (Top-K > MA63 & > SHV, InvVol weighted, SHV fallback)."""
+    cols = list(dict.fromkeys(pool + ['SHV']))
+    w = pd.DataFrame(0.0, index=c_all.index, columns=cols)
+    rets = c_all[pool].pct_change(fill_method=None)
+    vol = rets.rolling(21).std() * np.sqrt(252.0)
+    score = pd.DataFrame(0.0, index=c_all.index, columns=pool)
+    for win in mom_windows:
+        r_p = c_all[pool].pct_change(win, fill_method=None)
+        r_s = c_all['SHV'].pct_change(win, fill_method=None)
+        score = score + r_p.sub(r_s, axis=0) / len(mom_windows)
+    ma = c_all[pool].rolling(ma_filter).mean()
+    above_ma = c_all[pool] > ma
+
+    cur = {'SHV': 1.0}
+    for dt in c_all.index:
+        if dt in rebal_set:
+            sc = score.loc[dt]
+            ab = above_ma.loc[dt]
+            v = vol.loc[dt]
+            qual = [s for s in pool if pd.notna(sc[s]) and pd.notna(v[s]) and sc[s] > 0.0 and bool(ab[s])]
+            qual.sort(key=lambda s: float(sc[s]), reverse=True)
+            chosen = qual[:top_k]
+            if not chosen:
+                cur = {'SHV': 1.0}
+            else:
+                iv = np.array([1.0 / max(float(v[s]), 0.04) for s in chosen])
+                ws = iv / iv.sum()
+                fill_frac = len(chosen) / float(top_k)
+                cur = {s: float(wt * fill_frac) for s, wt in zip(chosen, ws)}
+                if fill_frac < 0.999:
+                    cur['SHV'] = cur.get('SHV', 0.0) + (1.0 - fill_frac)
+        for k, val in cur.items():
+            w.at[dt, k] = val
+
+    # Live diagnostics on last day
+    last_dt = c_all.index[-1]
+    diag = []
+    for s in pool:
+        sc_v = float(score.at[last_dt, s]) if pd.notna(score.at[last_dt, s]) else None
+        px_v = float(c_all.at[last_dt, s]) if pd.notna(c_all.at[last_dt, s]) else None
+        ma_v = float(ma.at[last_dt, s]) if pd.notna(ma.at[last_dt, s]) else None
+        ab_v = bool(above_ma.at[last_dt, s]) if pd.notna(above_ma.at[last_dt, s]) else False
+        diag.append({
+            'symbol': s,
+            'close': round(px_v, 2) if px_v is not None else None,
+            'ma63': round(ma_v, 2) if ma_v is not None else None,
+            'above_ma63': ab_v,
+            'avg_ex_mom': round(sc_v, 4) if sc_v is not None else None,
+            'qualified': bool(ab_v and sc_v is not None and sc_v > 0.0),
+        })
+    diag.sort(key=lambda x: x['avg_ex_mom'] if x['avg_ex_mom'] is not None else -999.0, reverse=True)
+    return w, diag
 
 
 def _roll_avg_corr(rets_mat: np.ndarray, idx: pd.DatetimeIndex, win: int, winsor: float | None = None) -> pd.Series:
@@ -357,10 +472,308 @@ def compute_super_b1_ewma_live(super_daily: dict | None = None, refresh: bool = 
             'recent_switches': recent_switches[-8:],
         }
 
+    # 5. Audited 19.5Y V2 Champions: SUPER8_B1_V2 (#1B: Shock1.8 + 3Tier_Weekly + R1_CTA_K3_VD25)
+    #    & COMBO_A_AW (75% SUPER8_B1_V2 + 25% Balanced_AW)
+    extra_v2 = refresh_v2_extra_etf(idx, target_as_of=str(last_dt.date()), refresh=refresh)
+    c_ext = pd.concat([c, extra_v2['AdjClose']], axis=1)
+    w_cta_k3, cta_diag = _build_macro_cta_weights(c_ext, CTA_POOL, top_k=3, rebal_set=we_set, ma_filter=63)
+    w_cta_k2_w, _ = _build_macro_cta_weights(c_ext, CTA_POOL, top_k=2, rebal_set=we_set, ma_filter=63)
+    w_cta_k2_m, _ = _build_macro_cta_weights(c_ext, CTA_POOL, top_k=2, rebal_set=me_set, ma_filter=63)
+
+    qqq_vol21 = (c_ext['QQQ'].pct_change(fill_method=None).rolling(21).std() * np.sqrt(252.0)).clip(lower=0.08)
+    vix_ratio = (c_ext['^VIX'] / c_ext['^VIX3M']).ffill()
+
+    cols_r1v2 = list(dict.fromkeys(['QQQ', 'SMH'] + CTA_POOL + ['SHV']))
+    w_r1_k3_vd25 = pd.DataFrame(0.0, index=idx, columns=cols_r1v2)
+    w_r1_k2_vd20 = pd.DataFrame(0.0, index=idx, columns=cols_r1v2)
+    dip_on_series = (w_r1['QQQ'] > 0.0)
+    for dt in idx:
+        v21_d = float(qqq_vol21.at[dt]) if pd.notna(qqq_vol21.at[dt]) else 0.20
+        cta3_row = {col: float(w_cta_k3.at[dt, col]) for col in w_cta_k3.columns if w_cta_k3.at[dt, col] > 1e-4}
+        cta2_row = {col: float(w_cta_k2_w.at[dt, col]) for col in w_cta_k2_w.columns if w_cta_k2_w.at[dt, col] > 1e-4}
+        if bool(dip_on_series.at[dt]):
+            sz25 = float(np.clip(0.25 / v21_d, 0.35, 1.0))
+            w_r1_k3_vd25.at[dt, 'QQQ'] = 0.5 * sz25
+            w_r1_k3_vd25.at[dt, 'SMH'] = 0.5 * sz25
+            for k_s, val_s in cta3_row.items():
+                w_r1_k3_vd25.at[dt, k_s] = w_r1_k3_vd25.at[dt, k_s] + (1.0 - sz25) * val_s
+
+            sz20 = float(np.clip(0.20 / v21_d, 0.35, 1.0))
+            w_r1_k2_vd20.at[dt, 'QQQ'] = 0.5 * sz20
+            w_r1_k2_vd20.at[dt, 'SMH'] = 0.5 * sz20
+            for k_s, val_s in cta2_row.items():
+                w_r1_k2_vd20.at[dt, k_s] = w_r1_k2_vd20.at[dt, k_s] + (1.0 - sz20) * val_s
+        else:
+            for k_s, val_s in cta3_row.items():
+                w_r1_k3_vd25.at[dt, k_s] = val_s
+            for k_s, val_s in cta2_row.items():
+                w_r1_k2_vd20.at[dt, k_s] = val_s
+
+    # P2_CTA_VolDip20 & Balanced_AW (50% P2_CTA_VolDip20 + 50% R1_CTA_K2_VD20)
+    cols_p2v2 = list(dict.fromkeys(['XLK', 'SMH', 'QQQ', 'XLE', 'XLV'] + CTA_POOL + ['SHV']))
+    w_u3_cta = pd.DataFrame(0.0, index=idx, columns=cols_p2v2)
+    cw_u = {'XLK': 0.5, 'SMH': 0.5}
+    for dt in idx:
+        if dt in we_set and pd.notna(ma_xlu.at[dt]):
+            if xlu_spy.at[dt] < ma_xlu.at[dt]:
+                cw_u = {'XLK': 0.5, 'SMH': 0.5}
+            else:
+                cw_u = {col: float(w_cta_k2_w.at[dt, col]) for col in w_cta_k2_w.columns if w_cta_k2_w.at[dt, col] > 1e-4}
+        for k_s, val_s in cw_u.items():
+            w_u3_cta.at[dt, k_s] = val_s
+
+    w_m2_cta = pd.DataFrame(0.0, index=idx, columns=cols_p2v2)
+    cm_u = {'QQQ': 1.0}
+    for dt in idx:
+        if dt in me_set and pd.notna(ma_xlu.at[dt]):
+            sc = int(macro_score.at[dt])
+            inf = bool(v_inf.at[dt])
+            cta_d = {col: float(w_cta_k2_m.at[dt, col]) for col in w_cta_k2_m.columns if w_cta_k2_m.at[dt, col] > 1e-4}
+            if sc == 3:
+                cm_u = {'XLK': 0.5, 'SMH': 0.5} if not inf else {'QQQ': 0.4, 'SMH': 0.3, 'XLE': 0.3}
+            elif sc == 2:
+                base_d = {'QQQ': 0.5, 'XLK': 0.25} if not inf else {'QQQ': 0.4, 'XLE': 0.3}
+                rem_d = 1.0 - sum(base_d.values())
+                cm_u = dict(base_d)
+                for k_s, val_s in cta_d.items():
+                    cm_u[k_s] = cm_u.get(k_s, 0.0) + rem_d * val_s
+            elif sc == 1:
+                eq_s = 'XLV' if not inf else 'XLE'
+                cm_u = {eq_s: 0.30}
+                for k_s, val_s in cta_d.items():
+                    cm_u[k_s] = cm_u.get(k_s, 0.0) + 0.70 * val_s
+            else:
+                cm_u = dict(cta_d)
+        for k_s, val_s in cm_u.items():
+            w_m2_cta.at[dt, k_s] = val_s
+
+    w_p2_cta = 0.40 * w_u3_cta + 0.35 * w_m2_cta + 0.25 * w_r1_k2_vd20.reindex(columns=cols_p2v2, fill_value=0.0)
+    w_bal_aw = 0.50 * w_p2_cta + 0.50 * w_r1_k2_vd20.reindex(columns=cols_p2v2, fill_value=0.0)
+
+    eq_r1_k3, _, _ = sim_weights(c_ext[cols_r1v2], w_r1_k3_vd25, '2020-12-31')
+    eq_bal_aw, _, _ = sim_weights(c_ext[cols_p2v2], w_bal_aw, '2020-12-31')
+    r1_k3_al = eq_r1_k3.reindex(common_idx).ffill()
+    bal_aw_al = eq_bal_aw.reindex(common_idx).ffill()
+    vr_al = vix_ratio.reindex(common_idx).ffill()
+
+    # Evaluate SUPER8_B1_V2 (SUPER8_VT44_SHOCK18 + 3Tier_Weekly + R1_CTA_K3_VD25)
+    v2_base_key = 'SUPER8_VT44_SHOCK18' if 'SUPER8_VT44_SHOCK18' in nav_df.columns else 'SUPER8_VT44'
+    sa_v2 = nav_df[v2_base_key].reindex(common_idx).ffill()
+    edge12_v2 = (sa_v2 / p2_al) / (sa_v2 / p2_al).shift(252) - 1.0
+    ec_ma63_v2 = sa_v2.rolling(63).mean()
+    ec_ma21_v2 = sa_v2.rolling(21).mean()
+    ec_rel63_v2 = sa_v2 / ec_ma63_v2 - 1.0
+    ec_rel21_v2 = sa_v2 / ec_ma21_v2 - 1.0
+
+    r_stk_v2 = sa_v2.pct_change(fill_method=None).fillna(0.0)
+    r_slw_v2 = p2_al.pct_change(fill_method=None).fillna(0.0)
+    r_fst_v2 = r1_k3_al.pct_change(fill_method=None).fillna(0.0)
+
+    cur_slow_v2 = True
+    state_v2 = 'STK'
+    state_entry_v2 = common_idx[0]
+    nav_v2 = 1.0
+    nav_vals_v2 = [1.0]
+    recent_sw_v2 = []
+    prev_day_state_v2 = 'STK'
+
+    for i in range(1, len(common_idx)):
+        dt = common_idx[i]
+        prev_day_state_v2 = state_v2
+        if state_v2 == 'STK':
+            r_d = r_stk_v2.iloc[i]
+        elif state_v2 == 'HALF':
+            r_d = 0.5 * r_stk_v2.iloc[i] + 0.5 * r_fst_v2.iloc[i]
+        elif state_v2 == 'SLOW':
+            r_d = r_slw_v2.iloc[i]
+        else:
+            r_d = r_fst_v2.iloc[i]
+        nav_v2 *= (1.0 + r_d)
+
+        if dt in me_set and pd.notna(edge12_v2.iloc[i]) and pd.notna(ewma_al.iloc[i]):
+            cur_slow_v2 = bool(edge12_v2.iloc[i] > 0.0 and ewma_al.iloc[i] < 0.62)
+        if dt in we_set and pd.notna(ec_ma63_v2.iloc[i]) and pd.notna(ms_al.iloc[i]):
+            above63_i = bool(sa_v2.iloc[i] > ec_ma63_v2.iloc[i])
+            above21_i = bool(pd.notna(ec_ma21_v2.iloc[i]) and sa_v2.iloc[i] > ec_ma21_v2.iloc[i])
+            ms_i = int(ms_al.iloc[i])
+            vr_i = float(vr_al.iloc[i]) if pd.notna(vr_al.iloc[i]) else 0.90
+            if not cur_slow_v2:
+                nxt_v2 = 'SLOW'
+            elif above63_i or ms_i >= 2:
+                nxt_v2 = 'STK'
+            elif above21_i or (ms_i == 1 and vr_i < 0.95):
+                nxt_v2 = 'HALF'
+            else:
+                nxt_v2 = 'FAST'
+            if nxt_v2 != state_v2:
+                half_step = ({state_v2, nxt_v2} & {'HALF'}) and len({state_v2, nxt_v2} - {'SLOW'}) == 2
+                nav_v2 *= (1.0 - (0.0005 if half_step else 0.0010))
+                recent_sw_v2.append({
+                    'signal_date': str(dt.date()),
+                    'from': state_v2,
+                    'to': nxt_v2,
+                    'edge12_vs_p2': round(float(edge12_v2.iloc[i]), 4) if pd.notna(edge12_v2.iloc[i]) else None,
+                    'ewma_corr21': round(float(ewma_al.iloc[i]), 4) if pd.notna(ewma_al.iloc[i]) else None,
+                    'ec_vs_ma63': round(float(ec_rel63_v2.iloc[i]), 4) if pd.notna(ec_rel63_v2.iloc[i]) else None,
+                    'macro_lights': ms_i,
+                    'vix_vix3m': round(vr_i, 3),
+                })
+                state_v2 = nxt_v2
+                state_entry_v2 = dt
+        nav_vals_v2.append(nav_v2)
+
+    eq_v2 = pd.Series(nav_vals_v2, index=common_idx)
+
+    def _stats_6y(eq_s: pd.Series) -> dict:
+        y_6 = (common_idx[-1] - common_idx[0]).days / 365.25
+        rr = eq_s.pct_change(fill_method=None).dropna()
+        cg = float((eq_s.iloc[-1] / eq_s.iloc[0]) ** (1.0 / y_6) - 1.0)
+        sh = float((rr.mean() * 252.0) / max(rr.std() * np.sqrt(252.0), 1e-12))
+        dd = float((eq_s / eq_s.cummax() - 1.0).min())
+        ytd_b = eq_s.loc[:f'{common_idx[-1].year - 1}-12-31'].iloc[-1]
+        ytd_r = float(eq_s.iloc[-1] / ytd_b - 1.0)
+        q4_s = eq_s.loc['2026-09-30':]
+        q4_r = float(q4_s.iloc[-1] / q4_s.iloc[0] - 1.0) if len(q4_s) >= 2 else 0.0
+        return {
+            'cagr': round(cg, 4), 'sharpe': round(sh, 3), 'dd': round(dd, 4),
+            'multiple': round(float(eq_s.iloc[-1]), 2), 'ytd': round(ytd_r, 4), 'q4_2026': round(q4_r, 4),
+        }
+
+    base_lv_v2 = super_daily['strategies'][v2_base_key]['live']
+    stk_tw_v2 = {k_s: round(float(v_s), 4) for k_s, v_s in base_lv_v2['next_open_order']['target_weights'].items() if float(v_s) > 1e-4}
+    r1_v2_now = _clean_weights(w_r1_k3_vd25.loc[last_dt])
+    r1_v2_prev = _clean_weights(w_r1_k3_vd25.loc[idx[-2]])
+    p2_now = _clean_weights(w_p2.loc[last_dt])
+    p2_prev = _clean_weights(w_p2.loc[idx[-2]])
+
+    if state_v2 == 'STK':
+        tw_v2 = stk_tw_v2
+        sub_act_v2 = base_lv_v2['next_open_order']['action']
+        sub_rsn_v2 = base_lv_v2['next_open_order']['reason']
+    elif state_v2 == 'HALF':
+        merged_h: dict[str, float] = {}
+        for k_s, v_s in stk_tw_v2.items():
+            merged_h[k_s] = merged_h.get(k_s, 0.0) + 0.5 * v_s
+        for k_s, v_s in r1_v2_now.items():
+            merged_h[k_s] = merged_h.get(k_s, 0.0) + 0.5 * v_s
+        tw_v2 = _clean_weights(pd.Series(merged_h))
+        r1_chg = (r1_v2_now != r1_v2_prev)
+        stk_chg = (base_lv_v2['next_open_order']['action'] != 'HOLD')
+        sub_act_v2 = 'REBALANCE' if (r1_chg or stk_chg) else 'HOLD'
+        sub_rsn_v2 = '+'.join([x for x in [('STK_' + base_lv_v2['next_open_order']['reason']) if stk_chg else '', 'R1_CTA_REBAL' if r1_chg else ''] if x]) or 'HOLD'
+    elif state_v2 == 'SLOW':
+        tw_v2 = p2_now
+        sub_act_v2 = 'REBALANCE' if p2_now != p2_prev else 'HOLD'
+        sub_rsn_v2 = 'SLOW_P2_REBAL' if sub_act_v2 == 'REBALANCE' else 'HOLD'
+    else:  # FAST -> R1_CTA_K3_VD25
+        tw_v2 = r1_v2_now
+        sub_act_v2 = 'REBALANCE' if r1_v2_now != r1_v2_prev else 'HOLD'
+        sub_rsn_v2 = 'FAST_R1_CTA_REBAL' if sub_act_v2 == 'REBALANCE' else 'HOLD'
+
+    if state_v2 != prev_day_state_v2:
+        nxt_act_v2 = 'REBALANCE'
+        nxt_rsn_v2 = f'REGIME_SWITCH_{prev_day_state_v2}_TO_{state_v2}'
+    else:
+        nxt_act_v2 = sub_act_v2
+        nxt_rsn_v2 = sub_rsn_v2
+
+    strategies_out['SUPER8_B1_V2'] = {
+        'name': 'SUPER8_B1_V2',
+        'base_stock_engine': v2_base_key,
+        'label': '19.5Y全天候新冠军 #1B (Shock1.8 + 三档渐进回血 + R1_CTA_K3_VD25)',
+        'metrics_20y_verified': VERIFIED_20Y['SUPER8_B1_V2'],
+        'metrics_6y_live': _stats_6y(eq_v2),
+        'live': {
+            'regime': state_v2,
+            'regime_since': str(state_entry_v2.date()),
+            'regime_return': round(float(eq_v2.iloc[-1] / eq_v2.loc[state_entry_v2] - 1.0), 4),
+            'slow_gate_ok': cur_slow_v2,
+            'fast_gate_ok': (state_v2 == 'STK'),
+            'live_12m_edge_vs_p2': round(float(edge12_v2.iloc[-1]), 4),
+            'live_ec_vs_ma63': round(float(ec_rel63_v2.iloc[-1]), 4),
+            'live_ec_vs_ma21': round(float(ec_rel21_v2.iloc[-1]), 4),
+            'target_weights': tw_v2,
+            'next_open_order': {
+                'action': nxt_act_v2,
+                'reason': nxt_rsn_v2,
+                'target_weights': tw_v2,
+            },
+            'underlying_stock_signal': {
+                'holdings': base_lv_v2['holdings'],
+                'next_open_weights': base_lv_v2['next_open_order']['target_weights'],
+            },
+        },
+        'recent_switches': recent_sw_v2[-8:],
+    }
+
+    # COMBO_A_AW: 75% SUPER8_B1_V2 + 25% Balanced_AW (monthly rebalanced 6Y live curve)
+    r_v2_d = eq_v2.pct_change(fill_method=None).fillna(0.0)
+    r_aw_d = bal_aw_al.pct_change(fill_method=None).fillna(0.0)
+    cw_a, cw_b = 0.75, 0.25
+    nav_ca = [1.0]
+    for i in range(1, len(common_idx)):
+        pr_i = cw_a * r_v2_d.iloc[i] + cw_b * r_aw_d.iloc[i]
+        nv = nav_ca[-1] * (1.0 + pr_i)
+        cw_a *= (1.0 + r_v2_d.iloc[i])
+        cw_b *= (1.0 + r_aw_d.iloc[i])
+        tot_w = max(cw_a + cw_b, 1e-12)
+        cw_a /= tot_w
+        cw_b /= tot_w
+        if common_idx[i] in me_set:
+            nv *= (1.0 - 0.0005 * (abs(cw_a - 0.75) + abs(cw_b - 0.25)))
+            cw_a, cw_b = 0.75, 0.25
+        nav_ca.append(nv)
+    eq_ca = pd.Series(nav_ca, index=common_idx)
+
+    bal_aw_now = _clean_weights(w_bal_aw.loc[last_dt])
+    bal_aw_prev = _clean_weights(w_bal_aw.loc[idx[-2]])
+    combo_w_raw: dict[str, float] = {}
+    for k_s, v_s in tw_v2.items():
+        combo_w_raw[k_s] = combo_w_raw.get(k_s, 0.0) + 0.75 * v_s
+    for k_s, v_s in bal_aw_now.items():
+        combo_w_raw[k_s] = combo_w_raw.get(k_s, 0.0) + 0.25 * v_s
+    tw_ca = _clean_weights(pd.Series(combo_w_raw))
+    ca_rebal = (nxt_act_v2 != 'HOLD') or (bal_aw_now != bal_aw_prev) or (last_dt in me_set)
+    ca_rsn = '+'.join([x for x in [nxt_rsn_v2 if nxt_act_v2 != 'HOLD' else '', 'BAL_AW_REBAL' if bal_aw_now != bal_aw_prev else '', 'MONTH_END_75_25' if last_dt in me_set else ''] if x]) or 'HOLD'
+
+    strategies_out['COMBO_A_AW'] = {
+        'name': 'COMBO_A_AW',
+        'base_stock_engine': f'75% SUPER8_B1_V2 + 25% Balanced_AW',
+        'label': '19.5Y最高夏普低回撤组合 (75% SUPER8_B1_V2 + 25% Balanced_AW)',
+        'metrics_20y_verified': VERIFIED_20Y['COMBO_A_AW'],
+        'metrics_6y_live': _stats_6y(eq_ca),
+        'live': {
+            'regime': f'75%{state_v2}+25%AW',
+            'regime_since': str(state_entry_v2.date()),
+            'regime_return': round(float(eq_ca.iloc[-1] / eq_ca.loc[state_entry_v2] - 1.0), 4),
+            'slow_gate_ok': cur_slow_v2,
+            'fast_gate_ok': (state_v2 == 'STK'),
+            'live_12m_edge_vs_p2': round(float(edge12_v2.iloc[-1]), 4),
+            'live_ec_vs_ma63': round(float(ec_rel63_v2.iloc[-1]), 4),
+            'target_weights': tw_ca,
+            'next_open_order': {
+                'action': 'REBALANCE' if ca_rebal else 'HOLD',
+                'reason': ca_rsn,
+                'target_weights': tw_ca,
+            },
+            'underlying_stock_signal': {
+                'holdings': base_lv_v2['holdings'],
+                'next_open_weights': base_lv_v2['next_open_order']['target_weights'],
+            },
+        },
+        'recent_switches': recent_sw_v2[-8:],
+    }
+
     # Global live sensor dashboard
     gld_ma63 = float(c['GLD'].rolling(63).mean().loc[last_dt])
     ief_ma63 = float(c['IEF'].rolling(63).mean().loc[last_dt])
     tlt_ma63 = float(c['TLT'].rolling(63).mean().loc[last_dt])
+    qqq_v21_now = float(qqq_vol21.loc[last_dt]) if pd.notna(qqq_vol21.loc[last_dt]) else 0.20
+    vix_c_now = float(c_ext.loc[last_dt, '^VIX']) if pd.notna(c_ext.loc[last_dt, '^VIX']) else None
+    vix3m_c_now = float(c_ext.loc[last_dt, '^VIX3M']) if pd.notna(c_ext.loc[last_dt, '^VIX3M']) else None
+    vr_now = float(vix_ratio.loc[last_dt]) if pd.notna(vix_ratio.loc[last_dt]) else None
+    vt_shk = super_daily['strategies'][v2_base_key]['live']['vt']
+
     sensors = {
         'ewma_corr21_hl21': round(float(ewma_c21.loc[last_dt]), 4),
         'corr_threshold': 0.62,
@@ -393,6 +806,19 @@ def compute_super_b1_ewma_live(super_daily: dict | None = None, refresh: bool = 
             'tlt_close': round(float(c.loc[last_dt, 'TLT']), 2),
             'tlt_ma63': round(tlt_ma63, 2),
             'live_weights': _clean_weights(w_r1_safe.loc[last_dt]),
+        },
+        'v2_sensors': {
+            'vix_close': round(vix_c_now, 2) if vix_c_now is not None else None,
+            'vix3m_close': round(vix3m_c_now, 2) if vix3m_c_now is not None else None,
+            'vix_vix3m_ratio': round(vr_now, 3) if vr_now is not None else None,
+            'vix_contango_ok': bool(vr_now is not None and vr_now < 0.95),
+            'qqq_vol21': round(qqq_v21_now, 4),
+            'dip_scale_if_triggered': round(float(np.clip(0.25 / qqq_v21_now, 0.35, 1.0)), 4),
+            'r1_cta_k3_weights': r1_v2_now,
+            'balanced_aw_weights': bal_aw_now,
+            'cta_pool_diag': cta_diag,
+            'shock18_vol5_over_vol63': vt_shk.get('vol5_over_vol63'),
+            'shock18_active': bool(vt_shk.get('vol5_over_vol63') is not None and vt_shk['vol5_over_vol63'] > 1.8),
         },
         'p2_live_weights': _clean_weights(w_p2.loc[last_dt]),
         'watchlist_super': super_daily['strategies']['SUPER3']['live']['watchlist'],
