@@ -349,6 +349,7 @@ def compute_super_b1_ewma_live(super_daily: dict | None = None, refresh: bool = 
     ewma_al = ewma_c21.reindex(common_idx).ffill()
 
     strategies_out = {}
+    eq_curves: dict[str, pd.Series] = {}
     for out_key, base_key, label in [
         ('SUPER8_B1_EWMA', 'SUPER8_VT44', '全天候高夏普冠军 (SUPER8_VT44 + 慢层P2/EWMA + 快防R1_Safe)'),
         ('SUPER3_B1_EWMA', 'SUPER3', '全天候极致收益冠军 (SUPER3 + 慢层P2/EWMA + 快防R1_Safe)'),
@@ -400,6 +401,7 @@ def compute_super_b1_ewma_live(super_daily: dict | None = None, refresh: bool = 
             nav_vals.append(nav)
 
         eq_ser = pd.Series(nav_vals, index=common_idx)
+        eq_curves[out_key] = eq_ser
         # Compute 6Y & YTD & Q4 live stats
         yrs_6 = (common_idx[-1] - common_idx[0]).days / 365.25
         r_6 = eq_ser.pct_change(fill_method=None).dropna()
@@ -829,10 +831,71 @@ def compute_super_b1_ewma_live(super_daily: dict | None = None, refresh: bool = 
         'spy_bull': super_daily['strategies']['SUPER3']['live']['bull_regime'],
     }
 
+    # Tracking performance vs SPY & QQQ benchmarks (since daily tracking start 2026-12-11 close & V2 launch 2026-12-18 close)
+    eq_curves['SUPER8_B1_V2'] = eq_v2
+    eq_curves['COMBO_A_AW'] = eq_ca
+    eq_curves['SPY'] = c['SPY'].reindex(common_idx).ffill()
+    eq_curves['QQQ'] = c['QQQ'].reindex(common_idx).ffill()
+
+    track_start_str = '2026-12-11'   # Last close before daily tracking cron began (2026-12-12)
+    v2_start_str = '2026-12-18'      # Last close before SUPER8_B1_V2 / COMBO_A_AW live tracking
+    mtd_anchor = common_idx[common_idx < pd.Timestamp(year=last_dt.year, month=last_dt.month, day=1)][-1]
+    ytd_anchor = common_idx[common_idx <= pd.Timestamp(f'{last_dt.year - 1}-12-31')][-1]
+    q4_anchor = common_idx[common_idx <= pd.Timestamp('2026-09-30')][-1]
+    tr_anchor = common_idx[common_idx <= pd.Timestamp(track_start_str)][-1]
+    v2_anchor = common_idx[common_idx <= pd.Timestamp(v2_start_str)][-1]
+
+    def _window_stats(ser: pd.Series, anchor: pd.Timestamp) -> tuple[float, float]:
+        sub = ser.loc[anchor:]
+        ret = float(sub.iloc[-1] / sub.iloc[0] - 1.0) if len(sub) >= 2 else 0.0
+        dd = float((sub / sub.cummax() - 1.0).min()) if len(sub) >= 2 else 0.0
+        return round(ret, 4), round(dd, 4)
+
+    perf_rows: dict[str, dict] = {}
+    for key in ['SUPER8_B1_V2', 'COMBO_A_AW', 'SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'SPY', 'QQQ']:
+        ser = eq_curves[key]
+        r1d = round(float(ser.iloc[-1] / ser.iloc[-2] - 1.0), 4) if len(ser) >= 2 else 0.0
+        r_tr, dd_tr = _window_stats(ser, tr_anchor)
+        r_v2, dd_v2 = _window_stats(ser, v2_anchor)
+        r_mtd, _ = _window_stats(ser, mtd_anchor)
+        r_q4, dd_q4 = _window_stats(ser, q4_anchor)
+        r_ytd, _ = _window_stats(ser, ytd_anchor)
+        perf_rows[key] = {
+            'ret_1d': r1d,
+            'since_tracking': r_tr,
+            'since_tracking_dd': dd_tr,
+            'since_v2': r_v2,
+            'since_v2_dd': dd_v2,
+            'mtd': r_mtd,
+            'q4_2026': r_q4,
+            'q4_2026_dd': dd_q4,
+            'ytd': r_ytd,
+        }
+    spy_tr = perf_rows['SPY']['since_tracking']
+    qqq_tr = perf_rows['QQQ']['since_tracking']
+    spy_v2 = perf_rows['SPY']['since_v2']
+    qqq_v2 = perf_rows['QQQ']['since_v2']
+    for key, row in perf_rows.items():
+        row['vs_spy_tracking'] = round(row['since_tracking'] - spy_tr, 4)
+        row['vs_qqq_tracking'] = round(row['since_tracking'] - qqq_tr, 4)
+        row['vs_spy_v2'] = round(row['since_v2'] - spy_v2, 4)
+        row['vs_qqq_v2'] = round(row['since_v2'] - qqq_v2, 4)
+
+    tracking_performance = {
+        'as_of': str(last_dt.date()),
+        'tracking_start': str(tr_anchor.date()),
+        'v2_start': str(v2_anchor.date()),
+        'mtd_anchor': str(mtd_anchor.date()),
+        'q4_anchor': str(q4_anchor.date()),
+        'ytd_anchor': str(ytd_anchor.date()),
+        'rows': perf_rows,
+    }
+
     payload = {
         'generated_utc': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'),
         'as_of': str(last_dt.date()),
         'sensors': sensors,
+        'tracking_performance': tracking_performance,
         'strategies': strategies_out,
     }
     OUT_JSON.write_text(json.dumps(payload, indent=2) + '\n')

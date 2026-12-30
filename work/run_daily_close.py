@@ -105,6 +105,20 @@ def main() -> None:
         shk_s = f"{v2s['shock18_vol5_over_vol63']:.2f}x" if v2s['shock18_vol5_over_vol63'] is not None else 'N/A'
         print(f"  V2 传感器速览    | VIX/VIX3M={vr_s} (<0.95) | Shock1.8={shk_s} (<=1.8x) | QQQ Vol21={v2s['qqq_vol21']:.1%} (抄底系数 {v2s['dip_scale_if_triggered']:.0%})")
     print(f"  ETF_LTCG_Lock    | 持仓={lt['held_symbol']} (#{lt['held_rank']}, {lt['unrealized_return']:+.1%}, 距解锁{lt['days_to_ltcg']}天) | {lt['month_end_preview']}")
+    tp = b1.get('tracking_performance')
+    if tp and tp.get('rows'):
+        print('-' * 78)
+        print(f"  业绩对比 vs 基准（跟踪起点 {tp['tracking_start']}｜V2起点 {tp['v2_start']}｜截至 {tp['as_of']}）")
+        print(f"  {'策略/基准':16s} | {'今日':>7s} | {'跟踪以来':>8s} {'超SPY':>7s} | {'V2以来':>8s} | {'本月MTD':>8s} | {'Q4':>8s} | {'YTD':>8s}")
+        for key in ['SUPER8_B1_V2', 'COMBO_A_AW', 'SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'SPY', 'QQQ']:
+            r = tp['rows'].get(key)
+            if not r:
+                continue
+            alpha_s = '    —  ' if key == 'SPY' else f"{r['vs_spy_tracking']:+6.2%}"
+            print(
+                f"  {key:16s} | {r['ret_1d']:+6.2%} | {r['since_tracking']:+7.2%} {alpha_s:>7s} | "
+                f"{r['since_v2']:+7.2%} | {r['mtd']:+7.2%} | {r['q4_2026']:+7.2%} | {r['ytd']:+7.2%}"
+            )
     print('=' * 78)
     print(proc2.stdout)
 

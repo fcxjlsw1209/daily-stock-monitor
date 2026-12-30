@@ -360,6 +360,26 @@ def format_report(
             '',
         ]
 
+        tp = b1_ewma.get('tracking_performance')
+        if tp and tp.get('rows'):
+            lines += [
+                f"### 📊 跟踪以来实盘业绩 vs 基准（跟踪起点 `{tp['tracking_start']}`｜V2 起点 `{tp['v2_start']}`｜截至 `{tp['as_of']}`）",
+                '',
+                '| 策略 / 基准 | 今日 (1D) | 跟踪以来 (`12/11→今`) | 相对 SPY 超额 | V2 以来 (`12/18→今`) | 本月 MTD | Q4 2026 | 全年 YTD |',
+                '|---|---:|---:|---:|---:|---:|---:|---:|',
+            ]
+            for key in ['SUPER8_B1_V2', 'COMBO_A_AW', 'SUPER8_B1_EWMA', 'SUPER3_B1_EWMA', 'SPY', 'QQQ']:
+                r = tp['rows'].get(key)
+                if not r:
+                    continue
+                lbl = f"**{key}**" if key in ('SUPER8_B1_V2', 'COMBO_A_AW') else (f"*{key} (基准)*" if key in ('SPY', 'QQQ') else key)
+                alpha_s = '—' if key == 'SPY' else f"{r['vs_spy_tracking']:+.2%}"
+                lines.append(
+                    f"| {lbl} | {r['ret_1d']:+.2%} | **{r['since_tracking']:+.2%}** (DD {r['since_tracking_dd']:+.1%}) | "
+                    f"{alpha_s} | {r['since_v2']:+.2%} | {r['mtd']:+.2%} | {r['q4_2026']:+.2%} | {r['ytd']:+.2%} |"
+                )
+            lines.append('')
+
         # Underlying 3-stock watchlist (ready for instant entry once STK regime returns)
         reg_txt = '牛市 (`SPY > SMA50`，启用 `Slope63`)' if sens['spy_bull'] else '弱势 (`SPY <= SMA50`，启用 `Clenow90` + `bear_rk6`)'
         ch = sens['challenger_super']
