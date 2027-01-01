@@ -36,10 +36,16 @@ STATE_FILE = DRAFTS_DIR / 'account_state.json'
 
 
 def next_us_business_day(as_of_str: str) -> str:
-    d = date.fromisoformat(as_of_str) + timedelta(days=1)
-    while d.weekday() >= 5:  # Sat/Sun -> Mon
-        d += timedelta(days=1)
-    return d.isoformat()
+    try:
+        import exchange_calendars as xcals
+        import pandas as pd
+        xnys = xcals.get_calendar('XNYS')
+        return str(xnys.next_session(pd.Timestamp(as_of_str)).date())
+    except Exception:
+        d = date.fromisoformat(as_of_str) + timedelta(days=1)
+        while d.weekday() >= 5:  # Sat/Sun -> Mon
+            d += timedelta(days=1)
+        return d.isoformat()
 
 
 def load_latest_close_prices() -> dict[str, float]:

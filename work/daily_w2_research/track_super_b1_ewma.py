@@ -253,18 +253,21 @@ def compute_super_b1_ewma_live(super_daily: dict | None = None, refresh: bool = 
     # only completed month-ends and week-ends trigger transitions; Friday = week-end)
     me_list = month_ends(idx)
     we_list = week_ends(idx)
-    # Only treat the very last index date as month-end if it is actually the last business day of the month,
-    # and as week-end if it is Friday (weekday == 4) or next business day is in a new week.
+    # Only treat the very last index date as month-end/week-end if the NEXT actual NYSE trading session
+    # is in the next month / next ISO week (properly handles holiday-shortened weeks like Thu 12/31 before New Year's Day!).
     last_dt = idx[-1]
+    next_sess = None
+    try:
+        import exchange_calendars as xcals
+        xnys = xcals.get_calendar('XNYS')
+        next_sess = pd.Timestamp(xnys.next_session(last_dt).date())
+    except Exception:
+        next_sess = last_dt + pd.offsets.BDay(1)
     me_set = set(me_list.tolist())
-    if last_dt in me_set:
-        # Check if month is actually completed (next calendar day is month+1 or weekend before month+1)
-        next_bday = last_dt + pd.offsets.BDay(1)
-        if next_bday.month == last_dt.month:
-            me_set.discard(last_dt)
+    if last_dt in me_set and next_sess.month == last_dt.month:
+        me_set.discard(last_dt)
     we_set = set(we_list.tolist())
-    if last_dt in we_set and last_dt.weekday() < 4:
-        # Mid-week (Mon-Thu): week not closed yet
+    if last_dt in we_set and next_sess.isocalendar()[:2] == last_dt.isocalendar()[:2]:
         we_set.discard(last_dt)
 
     # 1. Macro Intermarket Ratios (all 63d MA)
