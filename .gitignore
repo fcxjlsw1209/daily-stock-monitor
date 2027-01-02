@@ -22,6 +22,7 @@ DAILY_STATUS.md
 # Observer runtime: publish source/config only, never local state.
 work/*
 !work/run_daily_close.py
+!work/run_daily.sh
 !work/track_all.py
 !work/draft_ibkr_orders.py
 !work/DAILY_MONTHLY_REPORT.md

@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-10T22:32:36.665554+00:00",
-  "as_of": "2026-12-10",
-  "month_count": 72,
+  "generated_utc": "2027-01-01T05:14:40.647061+00:00",
+  "as_of": "2026-12-31",
+  "month_count": 73,
   "first_month": "2020-12-31",
-  "last_month": "2026-11-30",
+  "last_month": "2026-12-31",
   "theme17_etfs": [
     "SPY",
     "QQQ",
@@ -2579,6 +2579,40 @@
       "CSCO",
       "HD",
       "MRK"
+    ],
+    "2026-12-31": [
+      "AAPL",
+      "GOOGL",
+      "MSFT",
+      "NVDA",
+      "AMZN",
+      "SPCX",
+      "ANT",
+      "AVGO",
+      "META",
+      "TSM",
+      "TSLA",
+      "BRK-B",
+      "LLY",
+      "WMT",
+      "MU",
+      "V",
+      "JPM",
+      "AMD",
+      "XOM",
+      "JNJ",
+      "SKHY",
+      "MA",
+      "CSCO",
+      "ASML",
+      "ABBV",
+      "PLTR",
+      "COST",
+      "PANW",
+      "CVX",
+      "PG",
+      "KO",
+      "ORCL"
     ]
   },
   "pool_sources": {
@@ -2653,7 +2687,8 @@
     "2026-08-31": "repo_archive_1167",
     "2026-09-30": "cmc_historical_cap_chart_us_filtered",
     "2026-10-30": "cmc_historical_cap_chart_us_filtered",
-    "2026-11-30": "cmc_historical_cap_chart_us_filtered"
+    "2026-11-30": "cmc_historical_cap_chart_us_filtered",
+    "2026-12-31": "cmc_historical_cap_chart_us_filtered"
   },
   "recent_details": {
     "2026-09-30": {
@@ -3277,208 +3312,208 @@
       ],
       "candidate_count": 80
     },
-    "2026-12-10": {
+    "2026-12-31": {
       "top32": [
         {
           "symbol": "AAPL",
-          "market_cap_usd": 5119251800000.0,
+          "market_cap_usd": 5023339600000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "GOOGL",
-          "market_cap_usd": 3424985300000.0,
+          "market_cap_usd": 3555424700000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "MSFT",
-          "market_cap_usd": 3400380200000.0,
+          "market_cap_usd": 3465285200000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "NVDA",
-          "market_cap_usd": 3207204700000.0,
+          "market_cap_usd": 3403919900000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "AMZN",
-          "market_cap_usd": 2784923500000.0,
+          "market_cap_usd": 2965070400000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "SPCX",
-          "market_cap_usd": 1873915200000.0,
-          "exchange": "NMS"
-        },
-        {
-          "symbol": "TSM",
-          "market_cap_usd": 1770817500000.0,
-          "exchange": "NYQ"
-        },
-        {
-          "symbol": "META",
-          "market_cap_usd": 1664547600000.0,
+          "market_cap_usd": 2107102100000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "ANT",
-          "market_cap_usd": 1583546200000.0,
+          "market_cap_usd": 2099231300000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "AVGO",
-          "market_cap_usd": 1510233300000.0,
+          "market_cap_usd": 1905840600000.0,
           "exchange": "NMS"
         },
         {
-          "symbol": "TSLA",
-          "market_cap_usd": 1379591500000.0,
+          "symbol": "META",
+          "market_cap_usd": 1883668600000.0,
           "exchange": "NMS"
         },
         {
-          "symbol": "LLY",
-          "market_cap_usd": 1253892800000.0,
+          "symbol": "TSM",
+          "market_cap_usd": 1805463100000.0,
           "exchange": "NYQ"
         },
         {
+          "symbol": "TSLA",
+          "market_cap_usd": 1555489200000.0,
+          "exchange": "NMS"
+        },
+        {
           "symbol": "BRK-B",
-          "market_cap_usd": 1214141600000.0,
+          "market_cap_usd": 1248877500000.0,
+          "exchange": "NYQ"
+        },
+        {
+          "symbol": "LLY",
+          "market_cap_usd": 1202336600000.0,
           "exchange": "NYQ"
         },
         {
           "symbol": "WMT",
-          "market_cap_usd": 999469300000.0,
+          "market_cap_usd": 987512400000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "MU",
-          "market_cap_usd": 838807300000.0,
+          "market_cap_usd": 859512700000.0,
           "exchange": "NMS"
         },
         {
-          "symbol": "JPM",
-          "market_cap_usd": 830382600000.0,
+          "symbol": "V",
+          "market_cap_usd": 834106100000.0,
           "exchange": "NYQ"
         },
         {
-          "symbol": "V",
-          "market_cap_usd": 820429600000.0,
+          "symbol": "JPM",
+          "market_cap_usd": 827222400000.0,
           "exchange": "NYQ"
         },
         {
           "symbol": "AMD",
-          "market_cap_usd": 724670500000.0,
+          "market_cap_usd": 796252000000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "XOM",
-          "market_cap_usd": 666177800000.0,
+          "market_cap_usd": 653328300000.0,
+          "exchange": "NYQ"
+        },
+        {
+          "symbol": "JNJ",
+          "market_cap_usd": 620508300000.0,
           "exchange": "NYQ"
         },
         {
           "symbol": "SKHY",
-          "market_cap_usd": 655957800000.0,
+          "market_cap_usd": 620305200000.0,
           "exchange": "NMS"
         },
         {
-          "symbol": "JNJ",
-          "market_cap_usd": 641740800000.0,
-          "exchange": "NYQ"
-        },
-        {
           "symbol": "MA",
-          "market_cap_usd": 589524900000.0,
+          "market_cap_usd": 597182500000.0,
           "exchange": "NYQ"
         },
         {
-          "symbol": "ABBV",
-          "market_cap_usd": 515330900000.0,
-          "exchange": "NYQ"
+          "symbol": "CSCO",
+          "market_cap_usd": 525252400000.0,
+          "exchange": "NMS"
         },
         {
           "symbol": "ASML",
-          "market_cap_usd": 504604300000.0,
+          "market_cap_usd": 518209600000.0,
+          "exchange": "NMS"
+        },
+        {
+          "symbol": "ABBV",
+          "market_cap_usd": 517239900000.0,
+          "exchange": "NYQ"
+        },
+        {
+          "symbol": "PLTR",
+          "market_cap_usd": 501561000000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "COST",
-          "market_cap_usd": 479133600000.0,
+          "market_cap_usd": 466765200000.0,
           "exchange": "NMS"
         },
         {
-          "symbol": "CSCO",
-          "market_cap_usd": 475341000000.0,
-          "exchange": "NMS"
-        },
-        {
-          "symbol": "PLTR",
-          "market_cap_usd": 453973400000.0,
+          "symbol": "PANW",
+          "market_cap_usd": 411279900000.0,
           "exchange": "NMS"
         },
         {
           "symbol": "CVX",
-          "market_cap_usd": 414387700000.0,
-          "exchange": "NYQ"
-        },
-        {
-          "symbol": "KO",
-          "market_cap_usd": 413326800000.0,
+          "market_cap_usd": 409236400000.0,
           "exchange": "NYQ"
         },
         {
           "symbol": "PG",
-          "market_cap_usd": 409158200000.0,
+          "market_cap_usd": 409065600000.0,
           "exchange": "NYQ"
         },
         {
-          "symbol": "PANW",
-          "market_cap_usd": 374269300000.0,
-          "exchange": "NMS"
+          "symbol": "KO",
+          "market_cap_usd": 404680000000.0,
+          "exchange": "NYQ"
         },
         {
-          "symbol": "GE",
-          "market_cap_usd": 357663800000.0,
+          "symbol": "ORCL",
+          "market_cap_usd": 376859200000.0,
           "exchange": "NYQ"
         }
       ],
       "boundary33_40": [
         {
-          "symbol": "HD",
-          "market_cap_usd": 349867000000.0,
+          "symbol": "GE",
+          "market_cap_usd": 372130700000.0,
           "exchange": "NYQ"
         },
         {
           "symbol": "MRK",
-          "market_cap_usd": 349843000000.0,
+          "market_cap_usd": 342324000000.0,
           "exchange": "NYQ"
         },
         {
-          "symbol": "UNH",
-          "market_cap_usd": 322281400000.0,
+          "symbol": "HD",
+          "market_cap_usd": 331686100000.0,
           "exchange": "NYQ"
         },
         {
           "symbol": "BAC",
-          "market_cap_usd": 320445700000.0,
+          "market_cap_usd": 327414900000.0,
           "exchange": "NYQ"
         },
         {
-          "symbol": "ORCL",
-          "market_cap_usd": 309744300000.0,
+          "symbol": "UNH",
+          "market_cap_usd": 313921500000.0,
           "exchange": "NYQ"
         },
         {
           "symbol": "INTC",
-          "market_cap_usd": 305878200000.0,
+          "market_cap_usd": 303327100000.0,
           "exchange": "NMS"
         },
         {
-          "symbol": "NVS",
-          "market_cap_usd": 295645100000.0,
+          "symbol": "ANET",
+          "market_cap_usd": 296318400000.0,
           "exchange": "NYQ"
         },
         {
-          "symbol": "AZN",
-          "market_cap_usd": 292287300000.0,
+          "symbol": "NVS",
+          "market_cap_usd": 288109500000.0,
           "exchange": "NYQ"
         }
       ],
@@ -3497,7 +3532,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 341.42999267578125
+      "lastPrice": 337.3299865722656
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -3505,7 +3540,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 271.9800109863281
+      "lastPrice": 281.25
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -3513,7 +3548,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 441.6000061035156
+      "lastPrice": 457.30999755859375
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -3521,7 +3556,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 125.56999969482422
+      "lastPrice": 134.85000610351562
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -3529,7 +3564,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 249.88999938964844
+      "lastPrice": 270.0199890136719
     },
     "SPCX": {
       "symbol": "SPCX",
@@ -3537,23 +3572,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 139.22000122070312
-    },
-    "TSM": {
-      "symbol": "TSM",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 324.260009765625
-    },
-    "META": {
-      "symbol": "META",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 649.3400268554688
+      "lastPrice": 152.33999633789062
     },
     "ANT": {
       "symbol": "ANT",
@@ -3561,7 +3580,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 116.19999694824219
+      "lastPrice": 144.6999969482422
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -3569,7 +3588,23 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 322.6600036621094
+      "lastPrice": 386.8500061035156
+    },
+    "META": {
+      "symbol": "META",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 703.1300048828125
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 339.0899963378906
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -3577,15 +3612,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 347.8699951171875
-    },
-    "LLY": {
-      "symbol": "LLY",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 1369.97998046875
+      "lastPrice": 389.989990234375
     },
     "BRK-B": {
       "symbol": "BRK-B",
@@ -3593,7 +3620,15 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 563.5499877929688
+      "lastPrice": 587.010009765625
+    },
+    "LLY": {
+      "symbol": "LLY",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 1326.72998046875
     },
     "WMT": {
       "symbol": "WMT",
@@ -3601,15 +3636,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 124.62000274658203
-    },
-    "MU": {
-      "symbol": "MU",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 709.77001953125
+      "lastPrice": 123.20999908447266
     },
     "JPM": {
       "symbol": "JPM",
@@ -3617,7 +3644,7 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 303.17999267578125
+      "lastPrice": 305.2900085449219
     },
     "V": {
       "symbol": "V",
@@ -3625,7 +3652,7 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 430.510009765625
+      "lastPrice": 434.239990234375
     },
     "AMD": {
       "symbol": "AMD",
@@ -3633,15 +3660,15 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 407.45001220703125
+      "lastPrice": 466.3699951171875
     },
-    "SKHY": {
-      "symbol": "SKHY",
+    "MU": {
+      "symbol": "MU",
       "us_listed": true,
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 124.62000274658203
+      "lastPrice": 680.030029296875
     },
     "XOM": {
       "symbol": "XOM",
@@ -3649,7 +3676,7 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 161.00999450683594
+      "lastPrice": 163.72999572753906
     },
     "JNJ": {
       "symbol": "JNJ",
@@ -3657,7 +3684,15 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 257.19000244140625
+      "lastPrice": 257.0899963378906
+    },
+    "SKHY": {
+      "symbol": "SKHY",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 115.23999786376953
     },
     "MA": {
       "symbol": "MA",
@@ -3665,31 +3700,7 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 663.3400268554688
-    },
-    "ABBV": {
-      "symbol": "ABBV",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 293.0400085449219
-    },
-    "ASML": {
-      "symbol": "ASML",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 1247.010009765625
-    },
-    "COST": {
-      "symbol": "COST",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 1066.3199462890625
+      "lastPrice": 663.5999755859375
     },
     "CSCO": {
       "symbol": "CSCO",
@@ -3697,7 +3708,23 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 116.08000183105469
+      "lastPrice": 134.30999755859375
+    },
+    "ASML": {
+      "symbol": "ASML",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 1354.2900390625
+    },
+    "ABBV": {
+      "symbol": "ABBV",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 290.7799987792969
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -3705,31 +3732,15 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 180.8699951171875
+      "lastPrice": 210.5399932861328
     },
-    "CVX": {
-      "symbol": "CVX",
+    "COST": {
+      "symbol": "COST",
       "us_listed": true,
-      "exchange": "NYQ",
+      "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 210.0800018310547
-    },
-    "KO": {
-      "symbol": "KO",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 95.18000030517578
-    },
-    "PG": {
-      "symbol": "PG",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 173.72999572753906
+      "lastPrice": 1051.3699951171875
     },
     "PANW": {
       "symbol": "PANW",
@@ -3737,7 +3748,31 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 439.1199951171875
+      "lastPrice": 514.1699829101562
+    },
+    "CVX": {
+      "symbol": "CVX",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 215.8699951171875
+    },
+    "KO": {
+      "symbol": "KO",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 93.23999786376953
+    },
+    "PG": {
+      "symbol": "PG",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 172.6300048828125
     },
     "GE": {
       "symbol": "GE",
@@ -3745,39 +3780,7 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 335.0
-    },
-    "HD": {
-      "symbol": "HD",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 345.1499938964844
-    },
-    "MRK": {
-      "symbol": "MRK",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 139.47999572753906
-    },
-    "BAC": {
-      "symbol": "BAC",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 45.31999969482422
-    },
-    "UNH": {
-      "symbol": "UNH",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 346.0199890136719
+      "lastPrice": 340.9599914550781
     },
     "ORCL": {
       "symbol": "ORCL",
@@ -3785,31 +3788,39 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 96.76000213623047
+      "lastPrice": 111.04000091552734
     },
-    "NVS": {
-      "symbol": "NVS",
+    "MRK": {
+      "symbol": "MRK",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 152.08999633789062
+      "lastPrice": 137.38999938964844
     },
-    "AZN": {
-      "symbol": "AZN",
+    "BAC": {
+      "symbol": "BAC",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 183.9199981689453
+      "lastPrice": 46.4900016784668
     },
-    "PM": {
-      "symbol": "PM",
+    "HD": {
+      "symbol": "HD",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 181.91000366210938
+      "lastPrice": 319.8599853515625
+    },
+    "UNH": {
+      "symbol": "UNH",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 350.1000061035156
     },
     "INTC": {
       "symbol": "INTC",
@@ -3817,119 +3828,7 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 53.279998779296875
-    },
-    "RTX": {
-      "symbol": "RTX",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 204.72000122070312
-    },
-    "SHEL": {
-      "symbol": "SHEL",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 97.87000274658203
-    },
-    "HSBC": {
-      "symbol": "HSBC",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 79.58999633789062
-    },
-    "IBM": {
-      "symbol": "IBM",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 278.3800048828125
-    },
-    "AMGN": {
-      "symbol": "AMGN",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 471.6700134277344
-    },
-    "MS": {
-      "symbol": "MS",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 162.3699951171875
-    },
-    "TMO": {
-      "symbol": "TMO",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 673.8800048828125
-    },
-    "RY": {
-      "symbol": "RY",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 181.1699981689453
-    },
-    "TXN": {
-      "symbol": "TXN",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 269.7900085449219
-    },
-    "NFLX": {
-      "symbol": "NFLX",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 59.9900016784668
-    },
-    "CAT": {
-      "symbol": "CAT",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 530.2000122070312
-    },
-    "TM": {
-      "symbol": "TM",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 206.58999633789062
-    },
-    "CRWD": {
-      "symbol": "CRWD",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 234.57000732421875
-    },
-    "DELL": {
-      "symbol": "DELL",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 329.989990234375
+      "lastPrice": 55.52000045776367
     },
     "ANET": {
       "symbol": "ANET",
@@ -3937,31 +3836,135 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 188.07000732421875
+      "lastPrice": 228.02000427246094
     },
-    "AMAT": {
-      "symbol": "AMAT",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 296.8999938964844
-    },
-    "LIN": {
-      "symbol": "LIN",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 507.9800109863281
-    },
-    "WFC": {
-      "symbol": "WFC",
+    "PM": {
+      "symbol": "PM",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 76.80999755859375
+      "lastPrice": 183.75
+    },
+    "NVS": {
+      "symbol": "NVS",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 149.72000122070312
+    },
+    "RTX": {
+      "symbol": "RTX",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 207.66000366210938
+    },
+    "CRWD": {
+      "symbol": "CRWD",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 269.57000732421875
+    },
+    "SHEL": {
+      "symbol": "SHEL",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 99.26000213623047
+    },
+    "AZN": {
+      "symbol": "AZN",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 175.4499969482422
+    },
+    "TMO": {
+      "symbol": "TMO",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 720.3599853515625
+    },
+    "IBM": {
+      "symbol": "IBM",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 279.2200012207031
+    },
+    "HSBC": {
+      "symbol": "HSBC",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 76.93000030517578
+    },
+    "TM": {
+      "symbol": "TM",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 222.22999572753906
+    },
+    "CAT": {
+      "symbol": "CAT",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 567.739990234375
+    },
+    "TXN": {
+      "symbol": "TXN",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 283.6199951171875
+    },
+    "NFLX": {
+      "symbol": "NFLX",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 62.34000015258789
+    },
+    "MS": {
+      "symbol": "MS",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 163.47000122070312
+    },
+    "AMGN": {
+      "symbol": "AMGN",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 470.3299865722656
+    },
+    "RY": {
+      "symbol": "RY",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 179.60000610351562
     },
     "SAP": {
       "symbol": "SAP",
@@ -3969,7 +3972,15 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 199.27999877929688
+      "lastPrice": 205.24000549316406
+    },
+    "WFC": {
+      "symbol": "WFC",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 78.05999755859375
     },
     "GS": {
       "symbol": "GS",
@@ -3977,7 +3988,15 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 790.6400146484375
+      "lastPrice": 797.02001953125
+    },
+    "LIN": {
+      "symbol": "LIN",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 499.1199951171875
     },
     "DIS": {
       "symbol": "DIS",
@@ -3985,63 +4004,23 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 132.41000366210938
+      "lastPrice": 133.1199951171875
     },
-    "LRCX": {
-      "symbol": "LRCX",
+    "AMAT": {
+      "symbol": "AMAT",
       "us_listed": true,
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 177.8699951171875
+      "lastPrice": 286.239990234375
     },
-    "MUFG": {
-      "symbol": "MUFG",
+    "DELL": {
+      "symbol": "DELL",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 19.299999237060547
-    },
-    "BABA": {
-      "symbol": "BABA",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 85.29000091552734
-    },
-    "GILD": {
-      "symbol": "GILD",
-      "us_listed": true,
-      "exchange": "NMS",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 169.38999938964844
-    },
-    "AXP": {
-      "symbol": "AXP",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 302.17999267578125
-    },
-    "MCD": {
-      "symbol": "MCD",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 283.32000732421875
-    },
-    "VZ": {
-      "symbol": "VZ",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 48.0099983215332
+      "lastPrice": 357.6000061035156
     },
     "SHOP": {
       "symbol": "SHOP",
@@ -4049,31 +4028,31 @@
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 146.1999969482422
+      "lastPrice": 172.11000061035156
     },
-    "BHP": {
-      "symbol": "BHP",
+    "LRCX": {
+      "symbol": "LRCX",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 172.2899932861328
+    },
+    "VZ": {
+      "symbol": "VZ",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 73.83999633789062
+      "lastPrice": 51.15999984741211
     },
-    "TTE": {
-      "symbol": "TTE",
+    "MUFG": {
+      "symbol": "MUFG",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 85.81999969482422
-    },
-    "WELL": {
-      "symbol": "WELL",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 250.75999450683594
+      "lastPrice": 18.780000686645508
     },
     "GEV": {
       "symbol": "GEV",
@@ -4081,39 +4060,47 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 691.760009765625
+      "lastPrice": 796.6799926757812
     },
-    "PEP": {
-      "symbol": "PEP",
+    "BABA": {
+      "symbol": "BABA",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 82.19000244140625
+    },
+    "MCD": {
+      "symbol": "MCD",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 288.54998779296875
+    },
+    "GILD": {
+      "symbol": "GILD",
       "us_listed": true,
       "exchange": "NMS",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 134.1699981689453
+      "lastPrice": 163.83999633789062
     },
-    "APH": {
-      "symbol": "APH",
+    "AXP": {
+      "symbol": "AXP",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 73.26000213623047
+      "lastPrice": 298.7900085449219
     },
-    "C": {
-      "symbol": "C",
+    "BHP": {
+      "symbol": "BHP",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 108.98999786376953
-    },
-    "TD": {
-      "symbol": "TD",
-      "us_listed": true,
-      "exchange": "NYQ",
-      "currency": "USD",
-      "quoteType": "EQUITY",
-      "lastPrice": 110.69000244140625
+      "lastPrice": 75.66000366210938
     },
     "ABT": {
       "symbol": "ABT",
@@ -4121,15 +4108,63 @@
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 103.18000030517578
+      "lastPrice": 110.01000213623047
     },
-    "NVO": {
-      "symbol": "NVO",
+    "PEP": {
+      "symbol": "PEP",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 139.25999450683594
+    },
+    "WELL": {
+      "symbol": "WELL",
       "us_listed": true,
       "exchange": "NYQ",
       "currency": "USD",
       "quoteType": "EQUITY",
-      "lastPrice": 40.56999969482422
+      "lastPrice": 257.010009765625
+    },
+    "APH": {
+      "symbol": "APH",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 76.04000091552734
+    },
+    "TTE": {
+      "symbol": "TTE",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 84.97000122070312
+    },
+    "ARM": {
+      "symbol": "ARM",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 171.55999755859375
+    },
+    "C": {
+      "symbol": "C",
+      "us_listed": true,
+      "exchange": "NYQ",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 109.69999694824219
+    },
+    "TMUS": {
+      "symbol": "TMUS",
+      "us_listed": true,
+      "exchange": "NMS",
+      "currency": "USD",
+      "quoteType": "EQUITY",
+      "lastPrice": 168.82000732421875
     }
   },
   "cmc_failures": {}
